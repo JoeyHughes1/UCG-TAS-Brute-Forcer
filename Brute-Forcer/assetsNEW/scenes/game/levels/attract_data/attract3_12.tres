@@ -1,0 +1,97 @@
+[gd_resource type="Resource" script_class="AttractData" load_steps=15 format=3 uid="uid://bayk7afw5ntb"]
+
+[ext_resource type="Script" uid="uid://d4g15foydi3ji" path="res://assetsNEW/scenes/game/levels/attract_data/attract_inputs.gd" id="1_kikp4"]
+[ext_resource type="Script" uid="uid://b7vyaqdu815hj" path="res://assetsNEW/scenes/game/levels/attract_data/attract_data.gd" id="2_8j03a"]
+
+[sub_resource type="Resource" id="Resource_kikp4"]
+script = ExtResource("1_kikp4")
+wait_time = 60
+power = 875.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_8j03a"]
+script = ExtResource("1_kikp4")
+wait_time = 30
+power = 875.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_q8lld"]
+script = ExtResource("1_kikp4")
+wait_time = 60
+power = 875.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_gn7ur"]
+script = ExtResource("1_kikp4")
+wait_time = 30
+power = 875.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_ir31r"]
+script = ExtResource("1_kikp4")
+wait_time = 15
+power = 875.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_m7f7p"]
+script = ExtResource("1_kikp4")
+wait_time = 15
+power = 400.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_4hd14"]
+script = ExtResource("1_kikp4")
+wait_time = 0
+power = 875.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_r5chn"]
+script = ExtResource("1_kikp4")
+wait_time = 30
+power = 875.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_uih1q"]
+script = ExtResource("1_kikp4")
+wait_time = 30
+power = 875.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_oaat6"]
+script = ExtResource("1_kikp4")
+wait_time = 30
+power = 875.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_16x0w"]
+script = ExtResource("1_kikp4")
+wait_time = 30
+power = 875.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_e6605"]
+script = ExtResource("1_kikp4")
+wait_time = 30
+power = 875.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[resource]
+script = ExtResource("2_8j03a")
+world_ID = 3
+level_ID = 11
+inputs = Array[ExtResource("1_kikp4")]([SubResource("Resource_kikp4"), SubResource("Resource_8j03a"), SubResource("Resource_q8lld"), SubResource("Resource_gn7ur"), SubResource("Resource_ir31r"), SubResource("Resource_m7f7p"), SubResource("Resource_4hd14"), SubResource("Resource_r5chn"), SubResource("Resource_uih1q"), SubResource("Resource_oaat6"), SubResource("Resource_16x0w"), SubResource("Resource_e6605")])
+demo_time = 1140
+credit = "fogwaves"
+metadata/_custom_type_script = "uid://b7vyaqdu815hj"

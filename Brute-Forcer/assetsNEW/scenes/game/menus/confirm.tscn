@@ -1,0 +1,64 @@
+[gd_scene load_steps=5 format=3 uid="uid://ctu1dvev0sftv"]
+
+[ext_resource type="Script" uid="uid://cd8kd7tes2i6a" path="res://assetsNEW/scenes/game/menus/confirm.gd" id="1_d5scl"]
+[ext_resource type="FontFile" uid="uid://byi3u2fpwlxph" path="res://assetsNEW/fonts/Square 721 Extended Bold.otf" id="2_itep3"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="3_d5scl"]
+[ext_resource type="Script" uid="uid://cn76vskr26ryr" path="res://assetsNEW/scenes/utils/menu_sound_player.gd" id="4_mwta8"]
+
+[node name="Confirm" type="Node2D"]
+script = ExtResource("1_d5scl")
+metadata/_custom_type_script = "uid://yukmj3h2g7wj"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 30
+
+[node name="Polygon2D" type="Polygon2D" parent="CanvasLayer"]
+color = Color(0, 0, 0, 0.666667)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="SneakyMouseBlocker" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 768.0
+offset_bottom = 512.0
+
+[node name="Header" type="Label" parent="CanvasLayer"]
+offset_left = 256.0
+offset_top = 32.0
+offset_right = 768.0
+offset_bottom = 192.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("2_itep3")
+text = "CONFIRMATION PROMPT?"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="YesButton" type="Button" parent="CanvasLayer"]
+offset_left = 320.0
+offset_top = 448.0
+offset_right = 448.0
+offset_bottom = 480.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_d5scl")
+text = "MENU_Yes"
+
+[node name="NoButton" type="Button" parent="CanvasLayer"]
+offset_left = 576.0
+offset_top = 448.0
+offset_right = 704.0
+offset_bottom = 480.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_d5scl")
+text = "MENU_No"
+
+[node name="MenuSoundPlayer" type="Node" parent="."]
+script = ExtResource("4_mwta8")
+metadata/_custom_type_script = "uid://cn76vskr26ryr"
+
+[connection signal="pressed" from="CanvasLayer/YesButton" to="." method="_on_yes_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/YesButton" to="MenuSoundPlayer" method="play_select"]
+[connection signal="pressed" from="CanvasLayer/NoButton" to="." method="_on_no_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/NoButton" to="MenuSoundPlayer" method="play_back"]

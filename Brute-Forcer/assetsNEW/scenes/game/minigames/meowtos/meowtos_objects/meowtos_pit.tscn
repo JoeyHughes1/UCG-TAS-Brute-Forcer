@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3mpwvu1fbcn1"]
+
+[ext_resource type="Script" uid="uid://xw4rrg6wc81e" path="res://assetsNEW/scenes/game/minigames/meowtos/meowtos_objects/meowtos_pit.gd" id="1_3clfp"]
+
+[node name="MotosPit" type="Area2D"]
+collision_layer = 8
+collision_mask = 16
+script = ExtResource("1_3clfp")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

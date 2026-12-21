@@ -1,0 +1,38 @@
+[gd_scene load_steps=4 format=3 uid="uid://b2lru767xadec"]
+
+[ext_resource type="Script" uid="uid://ctlc16jngpfvg" path="res://assetsNEW/scenes/menu_objects/house_list_item.gd" id="1_nxvh8"]
+[ext_resource type="Texture2D" uid="uid://bqs3glto7nk0k" path="res://assetsNEW/graphics/menu/extras/objective_icons.png" id="2_7q5ij"]
+[ext_resource type="FontFile" uid="uid://c27pecmqdqiop" path="res://assetsNEW/fonts/Thunderman.ttf" id="3_0hrbu"]
+
+[node name="HouseListItem" type="HBoxContainer" node_paths=PackedStringArray("_unlock_label", "_description_label", "_status_icon")]
+offset_right = 448.0
+offset_bottom = 64.0
+script = ExtResource("1_nxvh8")
+_unlock_label = NodePath("VBoxContainer/Unlock")
+_description_label = NodePath("VBoxContainer/Description")
+_status_icon = NodePath("Icon/Status")
+
+[node name="Icon" type="Control" parent="."]
+clip_contents = true
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="Status" type="Sprite2D" parent="Icon"]
+position = Vector2(16, 16)
+texture = ExtResource("2_7q5ij")
+hframes = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Unlock" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_0hrbu")
+text = "???"
+
+[node name="Description" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_0hrbu")
+text = "TO UNLOCK..."

@@ -1,0 +1,86 @@
+[gd_scene load_steps=20 format=3 uid="uid://cgxvw8e7qnxbs"]
+
+[ext_resource type="Script" uid="uid://d3mgg1xmwxdmf" path="res://assetsNEW/scenes/menu_objects/bobmunculua.gd" id="1_34w1t"]
+[ext_resource type="SpriteFrames" uid="uid://cvvh5g1sywffi" path="res://assetsNEW/graphics/menu/credits_people/bob.tres" id="2_xgngg"]
+[ext_resource type="AudioStream" uid="uid://hh058uklr42n" path="res://assetsNEW/sounds/menu/credits_person_talk1.ogg" id="3_2rweb"]
+[ext_resource type="AudioStream" uid="uid://bq2wonxa1dt78" path="res://assetsNEW/sounds/menu/credits_person_talk2.ogg" id="4_clv51"]
+[ext_resource type="AudioStream" uid="uid://3phpu78bllbe" path="res://assetsNEW/sounds/menu/credits_person_talk3.ogg" id="5_y0bhx"]
+[ext_resource type="AudioStream" uid="uid://wt61ippq4n0o" path="res://assetsNEW/sounds/menu/credits_person_talk4.ogg" id="6_8713a"]
+[ext_resource type="AudioStream" uid="uid://b1o5mnllvk0qo" path="res://assetsNEW/sounds/menu/credits_person_talk5.ogg" id="7_bd5i7"]
+[ext_resource type="AudioStream" uid="uid://dpwbkr7xpt21i" path="res://assetsNEW/sounds/menu/credits_person_hurt1.ogg" id="8_1361k"]
+[ext_resource type="AudioStream" uid="uid://bf4crko2pc8xq" path="res://assetsNEW/sounds/menu/credits_person_hurt2.ogg" id="9_cpa68"]
+[ext_resource type="AudioStream" uid="uid://chku280rxr0f1" path="res://assetsNEW/sounds/menu/credits_person_hurt3.ogg" id="10_4wjjp"]
+[ext_resource type="AudioStream" uid="uid://dh8xrkrm5s3s" path="res://assetsNEW/sounds/menu/credits_person_hurt4.ogg" id="11_7gucp"]
+[ext_resource type="AudioStream" uid="uid://byrq0nx5ncwee" path="res://assetsNEW/sounds/menu/credits_person_hurt5.ogg" id="12_3avqi"]
+[ext_resource type="AudioStream" uid="uid://cpj5vr0geddiw" path="res://assetsNEW/sounds/menu/credits_person_hurt6.ogg" id="13_iit3u"]
+[ext_resource type="AudioStream" uid="uid://cbxbccjdn1l7q" path="res://assetsNEW/sounds/menu/credits_person_hurt7.ogg" id="14_ubwg3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u43qg"]
+radius = 48.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ysk3t"]
+radius = 17.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qda7n"]
+radius = 18.0
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_eheuf"]
+streams_count = 5
+stream_0/stream = ExtResource("3_2rweb")
+stream_1/stream = ExtResource("4_clv51")
+stream_2/stream = ExtResource("5_y0bhx")
+stream_3/stream = ExtResource("6_8713a")
+stream_4/stream = ExtResource("7_bd5i7")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_vnxto"]
+streams_count = 7
+stream_0/stream = ExtResource("8_1361k")
+stream_1/stream = ExtResource("9_cpa68")
+stream_2/stream = ExtResource("10_4wjjp")
+stream_3/stream = ExtResource("11_7gucp")
+stream_4/stream = ExtResource("12_3avqi")
+stream_5/stream = ExtResource("13_iit3u")
+stream_6/stream = ExtResource("14_ubwg3")
+
+[node name="CreditsPerson" type="Area2D" node_paths=PackedStringArray("_sprite")]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_34w1t")
+_sprite = NodePath("Sprite2D")
+metadata/_custom_type_script = "uid://vpryyk7hh00l"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_u43qg")
+debug_color = Color(1.54018e-06, 0.641526, 0.33289, 0.42)
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -32)
+sprite_frames = ExtResource("2_xgngg")
+animation = &"Idle"
+frame_progress = 0.139922
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("CircleShape2D_ysk3t")
+
+[node name="OuchDetector" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="OuchDetector"]
+shape = SubResource("CircleShape2D_qda7n")
+debug_color = Color(0.864, 0, 0.013, 0)
+
+[node name="Talk" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_eheuf")
+pitch_scale = 0.17
+
+[node name="Hurt" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_vnxto")
+pitch_scale = 0.2
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="Sprite2D" to="." method="_on_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="OuchDetector" to="." method="_on_ouch_detector_body_entered"]

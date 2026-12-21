@@ -1,0 +1,119 @@
+[gd_scene load_steps=18 format=3 uid="uid://c0vgg11xdulcd"]
+
+[ext_resource type="Script" uid="uid://bxc1mrgojsf80" path="res://assetsNEW/scenes/objects/gimmicks/dog_goal.gd" id="1_adis4"]
+[ext_resource type="Texture2D" uid="uid://ds33n781bybe" path="res://assetsNEW/graphics/gimmicks/doghouse.png" id="2_8sh40"]
+[ext_resource type="AudioStream" uid="uid://b18i6obeisyp1" path="res://assetsNEW/sounds/gimmicks/dog_goal.ogg" id="3_0j821"]
+[ext_resource type="AudioStream" uid="uid://ygpho46eguru" path="res://assetsNEW/sounds/gimmicks/dog.ogg" id="4_w6jq2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8mum7"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(0, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pp64p"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(100, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6t7xd"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(200, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a5ytb"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(300, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxldn"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(400, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rwuh"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(500, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n6vuv"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(600, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5i2nj"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(700, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kbrbh"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(800, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhjf1"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(900, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pnct1"]
+atlas = ExtResource("2_8sh40")
+region = Rect2(1000, 0, 100, 100)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ube43"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8mum7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pp64p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6t7xd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a5ytb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cxldn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rwuh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n6vuv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5i2nj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kbrbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhjf1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pnct1")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k81ww"]
+radius = 16.0
+
+[node name="DogGoal" type="Area2D"]
+collision_layer = 32
+collision_mask = 64
+script = ExtResource("1_adis4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(4.00001, -4)
+scale = Vector2(0.88, 0.88)
+sprite_frames = SubResource("SpriteFrames_ube43")
+autoplay = "default"
+frame_progress = 0.555745
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_k81ww")
+
+[node name="DogWin" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_0j821")
+bus = &"Sound"
+
+[node name="Dog" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_w6jq2")
+volume_db = 4.0
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

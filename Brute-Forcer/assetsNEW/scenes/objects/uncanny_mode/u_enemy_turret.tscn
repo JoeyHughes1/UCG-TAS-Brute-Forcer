@@ -1,0 +1,71 @@
+[gd_scene load_steps=7 format=3 uid="uid://cajgqjnxqhcxg"]
+
+[ext_resource type="Script" uid="uid://wtpjimmnq7a2" path="res://assetsNEW/scenes/objects/uncanny_mode/u_enemy_turret.gd" id="1_xs161"]
+[ext_resource type="Texture2D" uid="uid://b0dllysrtktof" path="res://assetsNEW/graphics/editor/smiley_coin.png" id="2_7hu38"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xs161"]
+radius = 16.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ubb42"]
+radius = 256.125
+
+[sub_resource type="Animation" id="Animation_xs161"]
+resource_name = "Shoot"
+length = 1.3
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.4, 0.8, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"values": [{
+"args": [0.0],
+"method": &"fire_volley"
+}, {
+"args": [0.393],
+"method": &"fire_volley"
+}, {
+"args": [0.0],
+"method": &"fire_volley"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7hu38"]
+_data = {
+&"Shoot": SubResource("Animation_xs161")
+}
+
+[node name="UEnemyTurret" type="CharacterBody2D"]
+script = ExtResource("1_xs161")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.260163, 0.260163)
+texture = ExtResource("2_7hu38")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -64.0
+offset_top = 16.0
+offset_right = 133.0
+offset_bottom = 39.0
+text = "needs movement pattern"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_xs161")
+
+[node name="Detector" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Detector"]
+shape = SubResource("CircleShape2D_ubb42")
+debug_color = Color(0.67, 0.502, 0, 0.074)
+
+[node name="Anim" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_7hu38")
+}
+
+[connection signal="animation_finished" from="Anim" to="." method="_on_anim_animation_finished"]

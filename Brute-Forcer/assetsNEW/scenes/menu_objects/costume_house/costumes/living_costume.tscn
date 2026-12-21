@@ -1,0 +1,213 @@
+[gd_scene load_steps=12 format=3 uid="uid://bnk8ltg4l47wp"]
+
+[ext_resource type="Script" uid="uid://cpr43icxqbfvj" path="res://assetsNEW/scenes/menu_objects/costume_house/costumes/living_costume.gd" id="1_lwig5"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="2_yx58m"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="3_12e3e"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_12e3e"]
+light_mode = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_12e3e"]
+draw_center = false
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xcejb"]
+draw_center = false
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.835667, 0.42, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ehj64"]
+
+[sub_resource type="Animation" id="Animation_xcejb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Graphics/CostumeSprite:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Graphics/CostumeSprite:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_ehj64"]
+resource_name = "still"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Graphics/CostumeSprite:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Graphics/CostumeSprite:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1.45519e-11, -1.45519e-11)]
+}
+
+[sub_resource type="Animation" id="Animation_12e3e"]
+resource_name = "walk"
+loop_mode = 1
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Graphics/CostumeSprite:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.25, 0.75),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-0.0872665, 0.0872665]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Graphics/CostumeSprite:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-1.45519e-11, -8), Vector2(-1.45519e-11, -1.45519e-11), Vector2(-1.45519e-11, -8)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xcejb"]
+_data = {
+&"RESET": SubResource("Animation_xcejb"),
+&"still": SubResource("Animation_ehj64"),
+&"walk": SubResource("Animation_12e3e")
+}
+
+[node name="LivingCostume" type="Node2D" node_paths=PackedStringArray("button", "_graphics", "_sprite", "_sound", "_name", "_animation") groups=["costume_house_unlocks"]]
+script = ExtResource("1_lwig5")
+button = NodePath("Graphics/ButtonPivot/Button")
+_graphics = NodePath("Graphics")
+_sprite = NodePath("Graphics/CostumeSprite")
+_sound = NodePath("Sound")
+_name = NodePath("Graphics/Name")
+_animation = NodePath("AnimationPlayer")
+
+[node name="Graphics" type="Node2D" parent="."]
+
+[node name="CostumeSprite" type="Sprite2D" parent="Graphics"]
+scale = Vector2(0.0938, 0.0938)
+texture = ExtResource("2_yx58m")
+offset = Vector2(-1.45519e-11, -256)
+
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="Graphics/CostumeSprite"]
+remote_path = NodePath("../../ButtonPivot")
+update_scale = false
+
+[node name="Name" type="Label" parent="Graphics"]
+visible = false
+z_index = 50
+material = SubResource("CanvasItemMaterial_12e3e")
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -128.0
+offset_top = -88.0
+offset_right = 128.0
+offset_bottom = -56.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_12e3e")
+theme_override_font_sizes/font_size = 20
+text = "Canny"
+horizontal_alignment = 1
+
+[node name="ButtonPivot" type="Node2D" parent="Graphics"]
+scale = Vector2(0.999999, 0.999999)
+
+[node name="Button" type="Button" parent="Graphics/ButtonPivot"]
+material = SubResource("CanvasItemMaterial_12e3e")
+custom_minimum_size = Vector2(48, 48)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -48.0
+offset_right = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+focus_mode = 0
+theme_override_styles/hover = SubResource("StyleBoxFlat_12e3e")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xcejb")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ehj64")
+toggle_mode = true
+action_mode = 0
+
+[node name="Sound" type="AudioStreamPlayer" parent="."]
+bus = &"Sound"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_xcejb")
+}
+
+[node name="Sounds" type="Node2D" parent="."]
+position = Vector2(-128, -1.45519e-11)
+
+[connection signal="mouse_entered" from="Graphics/ButtonPivot/Button" to="." method="_on_button_mouse_entered"]
+[connection signal="mouse_exited" from="Graphics/ButtonPivot/Button" to="." method="_on_button_mouse_exited"]
+[connection signal="pressed" from="Graphics/ButtonPivot/Button" to="." method="_on_button_pressed"]

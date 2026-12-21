@@ -1,0 +1,89 @@
+[gd_scene load_steps=11 format=3 uid="uid://cb82e5pctot0b"]
+
+[ext_resource type="Script" uid="uid://bcoygw4n8myn5" path="res://assetsNEW/scenes/HUD/pause_minigame.gd" id="1_653q5"]
+[ext_resource type="Script" uid="uid://dtpfj8vi5f1r0" path="res://assetsNEW/scenes/menu_objects/buttons/pause_button.gd" id="2_653q5"]
+[ext_resource type="FontFile" uid="uid://bo3wtasr7gjdr" path="res://assetsNEW/fonts/CherryCreamSoda.ttf" id="2_mxu2n"]
+[ext_resource type="AudioStream" uid="uid://bkbtbk1q0l5wg" path="res://assetsNEW/sounds/menu/pause_mini.ogg" id="4_qypko"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tf85j"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ykp2p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6wcof"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m1uss"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r7qm6"]
+
+[sub_resource type="Theme" id="Theme_mxu2n"]
+default_font = ExtResource("2_mxu2n")
+default_font_size = 20
+Button/colors/font_color = Color(0.85, 0.85, 0.85, 1)
+Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+Button/colors/font_focus_color = Color(0.85, 0.85, 0.85, 1)
+Button/colors/font_hover_color = Color(0.5525, 0.85, 0.85, 1)
+Button/colors/font_hover_pressed_color = Color(1, 1, 0, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 0, 1)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
+Button/colors/icon_focus_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 1)
+Button/colors/icon_pressed_color = Color(1, 1, 1, 1)
+Button/constants/h_separation = 4
+Button/constants/icon_max_width = 0
+Button/constants/outline_size = 6
+Button/font_sizes/font_size = 20
+Button/fonts/font = ExtResource("2_mxu2n")
+Button/styles/disabled = SubResource("StyleBoxEmpty_tf85j")
+Button/styles/focus = SubResource("StyleBoxEmpty_ykp2p")
+Button/styles/hover = SubResource("StyleBoxEmpty_6wcof")
+Button/styles/normal = SubResource("StyleBoxEmpty_m1uss")
+Button/styles/pressed = SubResource("StyleBoxEmpty_r7qm6")
+
+[node name="PauseMinigame" type="Node2D"]
+script = ExtResource("1_653q5")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="a" type="Polygon2D" parent="CanvasLayer"]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 768, 0, 768, 512, 256, 512)
+
+[node name="Header" type="Label" parent="CanvasLayer"]
+offset_left = 256.0
+offset_top = 192.0
+offset_right = 768.0
+offset_bottom = 224.0
+theme = SubResource("Theme_mxu2n")
+text = "- MINIGAME PAUSED -"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PauseButtons" type="Node2D" parent="CanvasLayer"]
+
+[node name="Resume" type="Button" parent="CanvasLayer/PauseButtons"]
+offset_left = 256.0
+offset_top = 256.0
+offset_right = 768.0
+offset_bottom = 288.0
+theme = SubResource("Theme_mxu2n")
+text = "Resume"
+script = ExtResource("2_653q5")
+does_back = true
+
+[node name="ToMenu" type="Button" parent="CanvasLayer/PauseButtons"]
+offset_left = 256.0
+offset_top = 288.0
+offset_right = 768.0
+offset_bottom = 320.0
+theme = SubResource("Theme_mxu2n")
+text = "Quit to Menu"
+script = ExtResource("2_653q5")
+GO_TO = 13
+
+[node name="sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_qypko")
+bus = &"Sound"

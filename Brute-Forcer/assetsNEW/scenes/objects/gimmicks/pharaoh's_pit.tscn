@@ -1,0 +1,60 @@
+[gd_scene load_steps=8 format=3 uid="uid://d3cphag2cyji2"]
+
+[ext_resource type="Script" uid="uid://bwq24u4k08o77" path="res://assetsNEW/scenes/objects/gimmicks/sand_pit.gd" id="1_1qifx"]
+[ext_resource type="Texture2D" uid="uid://2kylyfusldxy" path="res://assetsNEW/graphics/gimmicks/sand.png" id="2_00y5k"]
+[ext_resource type="Texture2D" uid="uid://d1lnyovffqiun" path="res://assetsNEW/graphics/HUD/peak_sparkle.png" id="3_00y5k"]
+[ext_resource type="AudioStream" uid="uid://f5jpo5enl5td" path="res://assetsNEW/sounds/gimmicks/the_curse.ogg" id="4_sn4h0"]
+
+[sub_resource type="Curve" id="Curve_sn4h0"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.411843, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -3.08945, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_0b4ra"]
+colors = PackedColorArray(0.661604, 0.40633, 0.102893, 1, 0.937255, 0.698039, 0.294118, 1)
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_sn4h0"]
+random_pitch = 1.25
+streams_count = 1
+stream_0/stream = ExtResource("4_sn4h0")
+
+[node name="Pharaoh\'s Pit" type="Area2D"]
+z_index = -2
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_1qifx")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+texture_repeat = 2
+color = Color(1, 0.862478, 0.482881, 1)
+texture = ExtResource("2_00y5k")
+texture_scale = Vector2(4, 4)
+polygon = PackedVector2Array(-8192, -8192, 8192, -8192, 8192, 8192, -8192, 8192)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+
+[node name="Sandstorm" type="CPUParticles2D" parent="."]
+z_index = 5
+z_as_relative = false
+amount = 300
+texture = ExtResource("3_00y5k")
+lifetime = 2.0
+preprocess = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(512, 512)
+direction = Vector2(0, 1)
+spread = 180.0
+gravity = Vector2(-300, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 100.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_sn4h0")
+color_initial_ramp = SubResource("Gradient_0b4ra")
+
+[node name="TheCurse" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_sn4h0")
+autoplay = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

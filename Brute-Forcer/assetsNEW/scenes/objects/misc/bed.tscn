@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://dg3panloqu2dx"]
+
+[ext_resource type="Texture2D" uid="uid://ms2uokdhx4h0" path="res://assetsNEW/graphics/stage/deco/W4/bed.png" id="1_ts5q2"]
+[ext_resource type="Script" uid="uid://thtc4q0tjo4g" path="res://assetsNEW/scenes/objects/misc/bed.gd" id="1_tssxa"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tssxa"]
+radius = 8.0
+height = 80.0
+
+[node name="Bed" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_tssxa")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.55, 0.482)
+texture = ExtResource("1_ts5q2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_tssxa")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

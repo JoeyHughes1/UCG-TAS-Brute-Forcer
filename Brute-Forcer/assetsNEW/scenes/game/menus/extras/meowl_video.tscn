@@ -1,0 +1,197 @@
+[gd_scene load_steps=11 format=3 uid="uid://dc8m0nhjc8kcj"]
+
+[ext_resource type="Script" uid="uid://dapttj2f4rwhq" path="res://assetsNEW/scenes/game/menus/extras/meowl_video.gd" id="1_hbup1"]
+[ext_resource type="VideoStream" uid="uid://dpwjmlhug8sp3" path="res://assetsNEW/graphics/menu/extras/slideshow.ogv" id="1_rw0jt"]
+[ext_resource type="AudioStream" uid="uid://1orgrdn8myjh" path="res://assetsNEW/sounds/menu/meowls_presentation.ogg" id="2_p7mb3"]
+[ext_resource type="AudioStream" uid="uid://bt23jnmud8lx8" path="res://assetsNEW/sounds/gimmicks/tickle.ogg" id="3_0sby2"]
+[ext_resource type="Texture2D" uid="uid://bca1gsvxsayp7" path="res://assetsNEW/graphics/gimmicks/little_buddy_hat.png" id="4_mf140"]
+[ext_resource type="Texture2D" uid="uid://bla802a7pyha6" path="res://assetsNEW/graphics/minigames/meowl/meowl.png" id="5_hbup1"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="7_4skg5"]
+
+[sub_resource type="Animation" id="Animation_rw0jt"]
+resource_name = "Play"
+length = 505.0
+step = 0.0416667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AudioStreamPlayer:playing")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Polygon2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.5, 496.833),
+"transitions": PackedFloat32Array(1, 0, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VideoStreamPlayer:paused")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 22.2083, 26.2083, 40.4167, 47.75, 73.4167, 76.25, 77.5417, 84.2917, 107.875, 111.042, 114.792, 121.708, 133.792, 138.417, 144.083, 147.667, 183.458, 188.917, 200.292, 204.667, 228.167, 231.625, 256.75, 266.167, 344.958, 353.625, 373.667, 380.708, 431.375, 436.875, 475.708, 481.833),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node2D:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.25, 503.583, 504.125),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AudioStreamPlayer2:playing")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(504.125),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_p7mb3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AudioStreamPlayer:playing")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Polygon2D:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VideoStreamPlayer:paused")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node2D:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AudioStreamPlayer2:playing")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_p7mb3"]
+_data = {
+&"Play": SubResource("Animation_rw0jt"),
+&"RESET": SubResource("Animation_p7mb3")
+}
+
+[node name="MeowlVideo" type="Node2D"]
+script = ExtResource("1_hbup1")
+music = -2
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+offset_left = 256.0
+offset_right = 768.0
+offset_bottom = 512.0
+stream = ExtResource("1_rw0jt")
+volume_db = -80.0
+autoplay = true
+expand = true
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_p7mb3")
+}
+autoplay = "Play"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_p7mb3")
+bus = &"Sound"
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_0sby2")
+bus = &"Sound"
+
+[node name="Node2D" type="Node2D" parent="."]
+visible = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="Node2D"]
+position = Vector2(363, 421)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("5_hbup1")
+hframes = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D"]
+position = Vector2(358, 361)
+texture = ExtResource("4_mf140")
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("7_4skg5")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 20
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

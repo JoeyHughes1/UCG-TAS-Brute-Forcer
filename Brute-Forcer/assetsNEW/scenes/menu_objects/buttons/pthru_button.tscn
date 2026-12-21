@@ -1,0 +1,76 @@
+[gd_scene load_steps=7 format=3 uid="uid://cxvxd5nrc7rj1"]
+
+[ext_resource type="Theme" uid="uid://crjv5fv10tx15" path="res://assetsNEW/graphics/themes/button_1.tres" id="1_b5a26"]
+[ext_resource type="Script" uid="uid://cwrpaepbghxuc" path="res://assetsNEW/scenes/menu_objects/buttons/pthru_button.gd" id="2_qgynk"]
+[ext_resource type="FontFile" uid="uid://bayy88gke8rk2" path="res://assetsNEW/fonts/SuperBubble-Rpaj3.ttf" id="3_xbv53"]
+[ext_resource type="FontFile" uid="uid://bo3wtasr7gjdr" path="res://assetsNEW/fonts/CherryCreamSoda.ttf" id="4_uq3ns"]
+[ext_resource type="Texture2D" uid="uid://d1lnyovffqiun" path="res://assetsNEW/graphics/HUD/peak_sparkle.png" id="5_5blnw"]
+
+[sub_resource type="Curve" id="Curve_n5kvr"]
+_data = [Vector2(0, 0), 0.0, 2.0, 0, 1, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -2.0, 0.0, 1, 0]
+point_count = 3
+
+[node name="PthruButton" type="Button" node_paths=PackedStringArray("completion", "pthru_name", "player_name", "peak_sparkles")]
+custom_minimum_size = Vector2(320, 80)
+offset_right = 320.0
+offset_bottom = 80.0
+theme = ExtResource("1_b5a26")
+script = ExtResource("2_qgynk")
+completion = NodePath("CompletionPercent")
+pthru_name = NodePath("Prthu")
+player_name = NodePath("Player")
+peak_sparkles = NodePath("PeakSparkles")
+peaked_modulate = Color(1, 0.945098, 0.34902, 1)
+
+[node name="CompletionPercent" type="Label" parent="."]
+layout_mode = 0
+offset_left = 212.0
+offset_top = 34.0
+offset_right = 302.0
+offset_bottom = 64.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_xbv53")
+theme_override_font_sizes/font_size = 32
+text = "100%"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Prthu" type="Label" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 304.0
+offset_bottom = 40.0
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("4_uq3ns")
+theme_override_font_sizes/font_size = 0
+text = "\"Playthrough Name\""
+clip_text = true
+
+[node name="Player" type="Label" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 40.0
+offset_right = 216.0
+offset_bottom = 64.0
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("4_uq3ns")
+text = "Player Name"
+clip_text = true
+
+[node name="PeakSparkles" type="CPUParticles2D" parent="."]
+position = Vector2(160, 40)
+emitting = false
+amount = 4
+texture = ExtResource("5_5blnw")
+lifetime = 0.75
+emission_shape = 3
+emission_rect_extents = Vector2(160, 40)
+gravity = Vector2(0, 0)
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_n5kvr")
+color = Color(1, 0.98, 0.76, 1)

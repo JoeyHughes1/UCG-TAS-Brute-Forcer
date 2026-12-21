@@ -1,0 +1,34 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://b4tvrvwoikar"]
+
+[ext_resource type="Texture2D" uid="uid://bkaythytf1i2o" path="res://assetsNEW/graphics/menu/credits_people/deco/pomni.png" id="1_fs6se"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jd8lx"]
+atlas = ExtResource("1_fs6se")
+region = Rect2(0, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jd8lx")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jd8lx")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jd8lx")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

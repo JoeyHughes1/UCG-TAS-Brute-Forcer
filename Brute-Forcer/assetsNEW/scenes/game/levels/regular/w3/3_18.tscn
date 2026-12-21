@@ -1,0 +1,2446 @@
+[gd_scene load_steps=141 format=4 uid="uid://dtnqnu0hy2wkb"]
+
+[ext_resource type="Script" uid="uid://cuelgros0yw5s" path="res://assetsNEW/scenes/game/levels/level.gd" id="1_yp0td"]
+[ext_resource type="TileSet" uid="uid://dosw4yluxwxbp" path="res://assetsNEW/scenes/tiles/default_tiles.tres" id="2_ek4cv"]
+[ext_resource type="Shader" uid="uid://dcgchtiy6vm57" path="res://assetsNEW/graphics/shaders/colorswap.gdshader" id="2_sn0l2"]
+[ext_resource type="PackedScene" uid="uid://bbp84ahibwsn3" path="res://assetsNEW/scenes/objects/important/goal.tscn" id="2_y0hhb"]
+[ext_resource type="Texture2D" uid="uid://c58tt1uy47jdv" path="res://assetsNEW/graphics/gimmicks/coaster_ghost_warning.png" id="3_0fu2f"]
+[ext_resource type="PackedScene" uid="uid://b68tiqag02djh" path="res://assetsNEW/scenes/objects/player/player.tscn" id="3_q8bhe"]
+[ext_resource type="Shader" uid="uid://c7c78shyru4yi" path="res://assetsNEW/graphics/shaders/coaster_bend.gdshader" id="3_uade5"]
+[ext_resource type="Texture2D" uid="uid://dgdsc5gjd8o35" path="res://assetsNEW/graphics/stage/deco/W3/coaster_tracks.png" id="4_2rm23"]
+[ext_resource type="Texture2D" uid="uid://dyv61cdsom01a" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_tiles.png" id="4_si4hh"]
+[ext_resource type="Texture2D" uid="uid://bqyvex5vurixi" path="res://assetsNEW/graphics/gimmicks/roller_coaster.png" id="5_g4sq5"]
+[ext_resource type="Texture2D" uid="uid://cq0dpm1bdy3g5" path="res://assetsNEW/graphics/stage/goal/winconfetti.png" id="5_mu2de"]
+[ext_resource type="PackedScene" uid="uid://bk4dby1mblf28" path="res://assetsNEW/scenes/HUD/level_hud.tscn" id="6_4il30"]
+[ext_resource type="Texture2D" uid="uid://bvnckakmk0td5" path="res://assetsNEW/graphics/gimmicks/roller_coaster_top.png" id="7_xtul5"]
+[ext_resource type="Script" uid="uid://bxbgcsp10tw0p" path="res://assetsNEW/scenes/objects/deco/coin_sign.gd" id="8_plvdw"]
+[ext_resource type="Texture2D" uid="uid://by1o6w4avw6w3" path="res://assetsNEW/graphics/gimmicks/coaster_coins_display.png" id="9_hbt1p"]
+[ext_resource type="PackedScene" uid="uid://ncp8lhbtcowq" path="res://assetsNEW/scenes/objects/gimmicks/custom_events/coaster_starter.tscn" id="9_okgn7"]
+[ext_resource type="Texture2D" uid="uid://db6vt36o3si6h" path="res://assetsNEW/graphics/gimmicks/coaster_coins_digits.png" id="9_wkxsr"]
+[ext_resource type="PackedScene" uid="uid://denvhvkuckadw" path="res://assetsNEW/scenes/objects/gimmicks/coaster_3d_bg.tscn" id="11_07od5"]
+[ext_resource type="Script" uid="uid://c75vck8cnk2ww" path="res://assetsNEW/scenes/objects/gimmicks/oncoming_warnings.gd" id="12_8al2x"]
+[ext_resource type="Script" uid="uid://w2obdfva5qjd" path="res://assetsNEW/scenes/objects/gimmicks/moving_thing.gd" id="12_dnflm"]
+[ext_resource type="Texture2D" uid="uid://8qhs3hpdtko" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_start.png" id="13_3j7pp"]
+[ext_resource type="Texture2D" uid="uid://cak5c5oms1jre" path="res://assetsNEW/graphics/gimmicks/coaster_money_warning.png" id="13_ms5yr"]
+[ext_resource type="Script" uid="uid://b1u34c3u6hghp" path="res://assetsNEW/scenes/objects/gimmicks/coaster_oncoming.gd" id="14_31qlc"]
+[ext_resource type="Texture2D" uid="uid://bkwnn1mbhxbpo" path="res://assetsNEW/graphics/stage/deco/W3/coaster_poster_3.png" id="14_drdye"]
+[ext_resource type="Texture2D" uid="uid://ct85owt3kgp8u" path="res://assetsNEW/graphics/stage/deco/W3/rusty_fence.png" id="15_eg72j"]
+[ext_resource type="Texture2D" uid="uid://bhi10mr04ibkq" path="res://assetsNEW/graphics/stage/deco/W3/coaster_barricade.png" id="15_i2ikv"]
+[ext_resource type="Texture2D" uid="uid://c31buij7xnvmu" path="res://assetsNEW/graphics/stage/deco/W3/coaster_poster_1.png" id="15_i7s3o"]
+[ext_resource type="Script" uid="uid://cde38vrel0p8f" path="res://assetsNEW/scenes/objects/gimmicks/spawn_sequence.gd" id="15_lq462"]
+[ext_resource type="Texture2D" uid="uid://bqu02md071y30" path="res://assetsNEW/graphics/stage/deco/W3/trespassing_sign.png" id="16_eg72j"]
+[ext_resource type="Texture2D" uid="uid://bxwf3n7h4ruou" path="res://assetsNEW/graphics/stage/deco/W3/coaster_stairs.png" id="16_fig58"]
+[ext_resource type="Texture2D" uid="uid://s651dnfkh4lv" path="res://assetsNEW/graphics/stage/deco/W3/coaster_poster_2.png" id="16_mqdtj"]
+[ext_resource type="PackedScene" uid="uid://x3mtyoq3osrw" path="res://assetsNEW/scenes/objects/gimmicks/jump_pad.tscn" id="17_01phd"]
+[ext_resource type="Script" uid="uid://fw5nnwtykgyp" path="res://assetsNEW/scenes/objects/gimmicks/spawn_sequence_object.gd" id="17_2pnqt"]
+[ext_resource type="Texture2D" uid="uid://b54at25dlsde1" path="res://assetsNEW/graphics/stage/deco/W3/coaster_poster_4.png" id="17_xctlc"]
+[ext_resource type="PackedScene" uid="uid://jhi2biw666ad" path="res://assetsNEW/scenes/objects/collectibles/coaster_coin.tscn" id="18_2pnqt"]
+[ext_resource type="Texture2D" uid="uid://xp4tke14wmf4" path="res://assetsNEW/graphics/stage/deco/W3/coaster_poster_5.png" id="18_i7s3o"]
+[ext_resource type="Texture2D" uid="uid://bs1k04bv8bbjx" path="res://assetsNEW/graphics/stage/deco/W3/coaster_safety_sign.png" id="19_mqdtj"]
+[ext_resource type="AudioStream" uid="uid://c8kpqrw0xys3n" path="res://assetsNEW/sounds/gimmicks/coaster.ogg" id="22_7veey"]
+[ext_resource type="PackedScene" uid="uid://08vv3rni7plr" path="res://assetsNEW/scenes/objects/ghost/coaster_ghost.tscn" id="22_plvdw"]
+[ext_resource type="AudioStream" uid="uid://lmodwobfyyve" path="res://assetsNEW/sounds/gimmicks/wind.ogg" id="23_0vhtb"]
+[ext_resource type="AudioStream" uid="uid://4psvy6p22hkw" path="res://assetsNEW/sounds/gimmicks/coaster_indicator_coin.ogg" id="23_wkqx0"]
+[ext_resource type="AudioStream" uid="uid://t6cjgh5r3sc8" path="res://assetsNEW/sounds/gimmicks/coaster_indicator_ghost.ogg" id="24_3j7pp"]
+[ext_resource type="AudioStream" uid="uid://b2e25jvnwttfi" path="res://assetsNEW/sounds/gimmicks/coaster_indicator_coin2.ogg" id="24_i2ikv"]
+[ext_resource type="AudioStream" uid="uid://dfjrepg0ln8cw" path="res://assetsNEW/sounds/gimmicks/coaster_indicator_coin3.ogg" id="25_fig58"]
+[ext_resource type="Shader" uid="uid://cfq5tnf21ph7c" path="res://assetsNEW/graphics/shaders/moving_texture_special.gdshader" id="38_i2ikv"]
+
+[sub_resource type="Animation" id="Animation_0fu2f"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = false
+tracks/0/path = NodePath("SubViewportContainer:material:shader_parameter/stretch_max")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_uade5"]
+resource_name = "coaster_curves"
+length = 20.0
+loop_mode = 1
+step = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = false
+tracks/0/path = NodePath("SubViewportContainer:material:shader_parameter/stretch_max")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5, 5.5, 7.5, 8, 11.5, 12.5, 13.5, 15, 16, 18, 19, 20),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1), Vector2(1.75, 2), Vector2(1.75, 2), Vector2(0.75, 0.5), Vector2(0.75, 0.5), Vector2(1, 1), Vector2(0.75, 0.5), Vector2(0.75, 0.5), Vector2(1.75, 2), Vector2(1.75, 2), Vector2(1, 1), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ms5yr"]
+_data = {
+&"RESET": SubResource("Animation_0fu2f"),
+&"coaster_curves": SubResource("Animation_uade5")
+}
+
+[sub_resource type="Curve" id="Curve_dnflm"]
+_data = [Vector2(0, 1), 0.0, -17.6102, 0, 0, Vector2(0.160509, 0), -0.591227, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_uade5"]
+width = 128
+curve = SubResource("Curve_dnflm")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0fu2f"]
+resource_local_to_scene = true
+shader = ExtResource("3_uade5")
+shader_parameter/stretch_curve = SubResource("CurveTexture_uade5")
+shader_parameter/stretch_min = Vector2(1, 1)
+shader_parameter/stretch_max = Vector2(1.25, 1)
+shader_parameter/stretch_scale = 1.0
+
+[sub_resource type="Gradient" id="Gradient_v7wmy"]
+offsets = PackedFloat32Array(0.0140845, 1)
+colors = PackedColorArray(0.85, 0.8415, 0.748, 1, 0.85, 0.7055, 0.818692, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_q0ut0"]
+resource_local_to_scene = true
+seed = 800
+frequency = 0.004
+fractal_weighted_strength = 0.5
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_si4hh"]
+resource_local_to_scene = true
+seamless = true
+color_ramp = SubResource("Gradient_v7wmy")
+noise = SubResource("FastNoiseLite_q0ut0")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sbrdm"]
+shader = ExtResource("2_sn0l2")
+shader_parameter/HighShade = Color(1, 0.9825, 0.79, 1)
+shader_parameter/MidShade = Color(0.76, 0.7467, 0.6004, 1)
+shader_parameter/LowShade = Color(0.53, 0.518517, 0.3922, 1)
+shader_parameter/ExtraShade = Color(0, 0, 0, 1)
+shader_parameter/alpha = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5qqeq"]
+shader = ExtResource("2_sn0l2")
+shader_parameter/HighShade = Color(0.83, 0.747, 0.774667, 1)
+shader_parameter/MidShade = Color(0.55, 0.495, 0.513333, 1)
+shader_parameter/LowShade = Color(0.25, 0.225, 0.233333, 1)
+shader_parameter/ExtraShade = Color(0, 0, 0, 1)
+shader_parameter/alpha = 1.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_01phd"]
+size = Vector2(224, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i2ikv"]
+size = Vector2(640, 312)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fig58"]
+size = Vector2(640, 152)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bajs3"]
+size = Vector2(392, 176)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2a0gt"]
+size = Vector2(40, 176)
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_bajs3"]
+random_pitch = 1.4
+streams_count = 3
+stream_0/stream = ExtResource("23_wkqx0")
+stream_1/stream = ExtResource("24_i2ikv")
+stream_2/stream = ExtResource("25_fig58")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_2a0gt"]
+random_pitch = 1.2
+streams_count = 1
+stream_0/stream = ExtResource("24_3j7pp")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_okgn7"]
+size = Vector2(128, 88)
+
+[sub_resource type="Animation" id="Animation_plvdw"]
+resource_name = "CoasterEnd"
+length = 3.0
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../SubViewportContainer/SubViewport/Offsetter/Scroll:autoscroll")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(-1200, 0), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Coaster/CoasterCollision/CollisionPolygon2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(3),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Coaster/CoasterOutside:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(3),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CoasterStarter/CollisionShape2D:disabled")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(3),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("EndTiles:autoscroll")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(-1200, 0), Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("../Deco/Background/BackgroundViewport/CoasterBG:travel_speed")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [30.0, 0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("CoasterSound:volume_db")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 2.25, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-16.0, -16.0, -80.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("CoasterSound:pitch_scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.7, 0.01]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Coaster/AntiJump:collision_layer")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [65536, 0]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("EndTiles/FenceCollision/Stairs:z_index")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [10, 6]
+}
+
+[sub_resource type="Animation" id="Animation_dnflm"]
+resource_name = "CoasterLeave"
+length = 2.0
+step = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../SubViewportContainer/SubViewport/Offsetter/Scroll:autoscroll")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-800, 0), Vector2(-2400, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../Deco/Background/BackgroundViewport/CoasterBG:travel_speed")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [10.0, 80.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CoasterStarter:persistent_pitch")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 1.5]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CoasterSound:pitch_scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.1, 2.5]
+}
+
+[sub_resource type="Animation" id="Animation_0vhtb"]
+resource_name = "CoasterSlow"
+length = 3.0
+step = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../SubViewportContainer/SubViewport/Offsetter/Scroll:autoscroll")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-2400, 0), Vector2(-1200, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../Deco/Background/BackgroundViewport/CoasterBG:travel_speed")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [100.0, 30.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CoasterStarter:music_volume")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CoasterStarter:persistent_pitch")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.5, 0.5]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("UncannyWind1:playing")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("UncannyWind1:volume_db")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-80.0, -15.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("CoasterSound:pitch_scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2.5, 0.7]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("CoasterSound:volume_db")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 2.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-6.0, -16.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("../Clouds:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_si4hh"]
+resource_name = "CoasterStart"
+length = 3.0
+step = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = false
+tracks/0/path = NodePath("StartTiles:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(3, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-1152, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../SubViewportContainer/SubViewport/Offsetter/Scroll:autoscroll")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-800, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Coaster/CoasterCollision/CollisionPolygon2D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Coaster/CoasterOutside:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../SubViewportContainer/SubViewport/Offsetter/Scroll/ScrollTiles:enabled")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1.73333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("CoasterStarter/CollisionShape2D:disabled")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("StartTiles:autoscroll")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-800, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("../Deco/Background/BackgroundViewport/CoasterBG:travel_speed")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [0.0, 10.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("StartWall:autoscroll")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-640, 0)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Coaster/AntiJump:collision_layer")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [65536]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Sprite2D:autoscroll")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-1000, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_okgn7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("StartTiles:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../SubViewportContainer/SubViewport/Offsetter/Scroll:autoscroll")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Coaster/CoasterCollision/CollisionPolygon2D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Coaster/CoasterOutside:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../SubViewportContainer/SubViewport/Offsetter/Scroll/ScrollTiles:enabled")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("CoasterStarter/CollisionShape2D:disabled")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("StartTiles:autoscroll")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("../Deco/Background/BackgroundViewport/CoasterBG:travel_speed")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("StartWall:autoscroll")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("EndTiles:autoscroll")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("CoasterStarter:persistent_pitch")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("UncannyWind1:playing")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("UncannyWind1:volume_db")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-80.0]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("CoasterSound:pitch_scale")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.2]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("CoasterSound:volume_db")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-80.0]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("../Clouds:modulate")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Coaster/AntiJump:collision_layer")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("EndTiles/FenceCollision/Stairs:z_index")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [10]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_okgn7"]
+_data = {
+&"CoasterEnd": SubResource("Animation_plvdw"),
+&"CoasterLeave": SubResource("Animation_dnflm"),
+&"CoasterSlow": SubResource("Animation_0vhtb"),
+&"CoasterStart": SubResource("Animation_si4hh"),
+&"RESET": SubResource("Animation_okgn7")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ms5yr"]
+atlas = ExtResource("3_0fu2f")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0uf32"]
+atlas = ExtResource("3_0fu2f")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_31qlc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ms5yr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0uf32")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31qlc"]
+atlas = ExtResource("13_ms5yr")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8x5dk"]
+atlas = ExtResource("13_ms5yr")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lq462"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31qlc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8x5dk")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xsywa"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnbeu"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7y3t3"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j1pws"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6t65c"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2048, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x5mg4"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2560, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cs56q"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3072, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kmkoc"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3584, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_il7mp"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4096, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8sml"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4608, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6wkm4"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5120, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_seclm"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5632, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bm20l"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2wty"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnb51"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pe14l"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j24xf"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2048, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_di8st"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2560, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ha5e6"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3072, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0jk8"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3584, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0t57"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4096, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7hoqk"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4608, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xirvt"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5120, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atlbl"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5632, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mtw2"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(0, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vjy5s"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(512, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pg5xh"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1024, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qar3"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1536, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x5yls"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2048, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7rcj4"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2560, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5sjnb"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3072, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhl58"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3584, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o35wo"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4096, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g318m"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4608, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wsld"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5120, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xsyp4"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5632, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q2qre"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(0, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rk5x6"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(512, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcqbi"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1024, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ej22i"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1536, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hhdnb"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2048, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_exl4o"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2560, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2eq7q"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3072, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_647ot"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3584, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4buuy"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4096, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hr7ed"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4608, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bpehh"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5120, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_phdo0"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5632, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sn3x8"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(0, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cuyka"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(512, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxcoq"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1024, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1xlae"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(1536, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e583e"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2048, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ioqno"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(2560, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31f8f"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3072, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ddvrn"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(3584, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_joneo"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4096, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1hdj0"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(4608, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hj2bc"]
+atlas = ExtResource("5_mu2de")
+region = Rect2(5120, 2048, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wfb02"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xsywa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnbeu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7y3t3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j1pws")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6t65c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x5mg4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cs56q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kmkoc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_il7mp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8sml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6wkm4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_seclm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bm20l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2wty")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnb51")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pe14l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j24xf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_di8st")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ha5e6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0jk8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0t57")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7hoqk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xirvt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atlbl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1mtw2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vjy5s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pg5xh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qar3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x5yls")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7rcj4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5sjnb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bhl58")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o35wo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g318m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wsld")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xsyp4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q2qre")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rk5x6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcqbi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ej22i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hhdnb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_exl4o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2eq7q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_647ot")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4buuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hr7ed")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bpehh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_phdo0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sn3x8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cuyka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxcoq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1xlae")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e583e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ioqno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31f8f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ddvrn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_joneo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1hdj0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hj2bc")
+}],
+"loop": true,
+"name": &"default",
+"speed": 25.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fig58"]
+shader = ExtResource("38_i2ikv")
+shader_parameter/direction = Vector2(2.5, -0.5)
+shader_parameter/speed = 0.2
+
+[sub_resource type="Gradient" id="Gradient_bajs3"]
+colors = PackedColorArray(1, 1, 1, 0.278431, 1, 1, 1, 0.505882)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_h40ei"]
+resource_local_to_scene = true
+seed = 800
+frequency = 0.004
+fractal_weighted_strength = 0.5
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_2a0gt"]
+resource_local_to_scene = true
+seamless = true
+color_ramp = SubResource("Gradient_bajs3")
+noise = SubResource("FastNoiseLite_h40ei")
+
+[node name="3-18" type="Node2D" node_paths=PackedStringArray("HUD", "camera", "player", "uncannies", "win_confetti")]
+script = ExtResource("1_yp0td")
+ID = "3-18"
+lvl_author = "fogwaves + CelestialAmber + SH2K + mbx8_rt + greenhead352"
+music = 5
+bounds = 320
+par = 35
+on_time = 120.0
+rank_reqs = Array[int]([0, 1, 5000, 10000, 15000, 20000])
+unlock_on_skip = true
+unlocks = Array[StringName]([&"minigame_bartbash"])
+HUD = NodePath("LevelHUD")
+camera = NodePath("Camera2D")
+player = NodePath("Player/Player")
+uncannies = NodePath("Uncannies")
+win_confetti = NodePath("WinConfetti")
+
+[node name="LevelHUD" parent="." instance=ExtResource("6_4il30")]
+visible = false
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="CurveAnimator" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ms5yr")
+}
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="."]
+z_as_relative = false
+material = SubResource("ShaderMaterial_0fu2f")
+offset_left = -512.0
+offset_top = -32.0
+offset_right = 512.0
+offset_bottom = 320.0
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer"]
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+size = Vector2i(1024, 352)
+render_target_update_mode = 4
+
+[node name="Offsetter" type="Node2D" parent="SubViewportContainer/SubViewport"]
+position = Vector2(0, 32)
+
+[node name="Scroll" type="Parallax2D" parent="SubViewportContainer/SubViewport/Offsetter"]
+scroll_offset = Vector2(-320, -320)
+repeat_size = Vector2(640, 0)
+repeat_times = 3
+
+[node name="BG" type="Polygon2D" parent="SubViewportContainer/SubViewport/Offsetter/Scroll"]
+z_index = -1
+texture_repeat = 2
+position = Vector2(320, 320)
+texture = SubResource("NoiseTexture2D_si4hh")
+polygon = PackedVector2Array(-320, 0, 320, 0, 320, 640, -320, 640)
+
+[node name="Checkerboard" type="Polygon2D" parent="SubViewportContainer/SubViewport/Offsetter/Scroll"]
+modulate = Color(1, 1, 1, 0.470588)
+z_index = -1
+texture_repeat = 2
+position = Vector2(320, 320)
+texture = ExtResource("4_si4hh")
+texture_scale = Vector2(2, 2)
+polygon = PackedVector2Array(-320, 0, 320, 0, 320, 640, -320, 640)
+
+[node name="Polygon2D2" type="Polygon2D" parent="SubViewportContainer/SubViewport/Offsetter/Scroll"]
+color = Color(0, 0, 0, 0.196078)
+polygon = PackedVector2Array(320, 320, 320, 512, 960, 512, 960, 320)
+
+[node name="Polygon2D" type="Polygon2D" parent="SubViewportContainer/SubViewport/Offsetter/Scroll"]
+texture_repeat = 2
+position = Vector2(320, 352)
+texture = ExtResource("4_2rm23")
+polygon = PackedVector2Array(-320, 0, -320, 128, 320, 128, 320, 0)
+
+[node name="ScrollTiles" type="TileMapLayer" parent="SubViewportContainer/SubViewport/Offsetter/Scroll"]
+material = SubResource("ShaderMaterial_sbrdm")
+position = Vector2(320, 320)
+tile_map_data = PackedByteArray("AADs/wwAAQAAAAEAAADs/w0AAQAAAAMAAADt/wwAAQACAAEAAADt/w0AAQACAAMAAADu/wwAAQABAAEAAADu/w0AAQABAAMAAADv/wwAAQABAAEAAADv/w0AAQABAAMAAADw/wwAAQABAAEAAADw/w0AAQABAAMAAADx/wwAAQABAAEAAADx/w0AAQABAAMAAADy/wwAAQABAAEAAADy/w0AAQABAAMAAADz/wwAAQABAAEAAADz/w0AAQABAAMAAAD0/wwAAQAAAAEAAAD0/w0AAQAAAAMAAAD1/wwAAQACAAEAAAD1/w0AAQACAAMAAAD2/wwAAQABAAEAAAD2/w0AAQABAAMAAAD3/wwAAQABAAEAAAD3/w0AAQABAAMAAAD4/wwAAQABAAEAAAD4/w0AAQABAAMAAAD5/wwAAQABAAEAAAD5/w0AAQABAAMAAAD6/wwAAQABAAEAAAD6/w0AAQABAAMAAAD7/wwAAQABAAEAAAD7/w0AAQABAAMAAAD8/wwAAQAAAAEAAAD8/w0AAQAAAAMAAAD9/wwAAQACAAEAAAD9/w0AAQACAAMAAAD+/wwAAQABAAEAAAD+/w0AAQABAAMAAAD//wwAAQABAAEAAAD//w0AAQABAAMAAAAAAAwAAQABAAEAAAAAAA0AAQABAAMAAAABAAwAAQABAAEAAAABAA0AAQABAAMAAAACAAwAAQABAAEAAAACAA0AAQABAAMAAAADAAwAAQABAAEAAAADAA0AAQABAAMAAAAEAAwAAQAAAAEAAAAEAA0AAQAAAAMAAAAFAAwAAQACAAEAAAAFAA0AAQACAAMAAAAGAAwAAQABAAEAAAAGAA0AAQABAAMAAAAHAAwAAQABAAEAAAAHAA0AAQABAAMAAAAIAAwAAQABAAEAAAAIAA0AAQABAAMAAAAJAAwAAQABAAEAAAAJAA0AAQABAAMAAAAKAAwAAQABAAEAAAAKAA0AAQABAAMAAAALAAwAAQABAAEAAAALAA0AAQABAAMAAAAMAAwAAQAAAAEAAAAMAA0AAQAAAAMAAAANAAwAAQACAAEAAAANAA0AAQACAAMAAAAOAAwAAQABAAEAAAAOAA0AAQABAAMAAAAPAAwAAQABAAEAAAAPAA0AAQABAAMAAAAQAAwAAQABAAEAAAAQAA0AAQABAAMAAAARAAwAAQABAAEAAAARAA0AAQABAAMAAAASAAwAAQABAAEAAAASAA0AAQABAAMAAAATAAwAAQABAAEAAAATAA0AAQABAAMAAAA=")
+enabled = false
+tile_set = ExtResource("2_ek4cv")
+
+[node name="ScrollTilesPermanent" type="TileMapLayer" parent="SubViewportContainer/SubViewport/Offsetter/Scroll"]
+material = SubResource("ShaderMaterial_sbrdm")
+position = Vector2(320, 320)
+tile_map_data = PackedByteArray("AAAKAP//AQABAAMAAAALAP//AQABAAMAAAAMAP//AQAAAAMAAAANAP//AQACAAMAAAAOAP//AQABAAMAAAAPAP//AQABAAMAAAAQAP//AQABAAMAAAARAP//AQABAAMAAAASAP//AQABAAMAAAASAP7/AQABAAEAAAARAP7/AQABAAEAAAAQAP7/AQABAAEAAAAPAP7/AQABAAEAAAAOAP7/AQABAAEAAAANAP7/AQACAAEAAAAMAP7/AQAAAAEAAAALAP7/AQABAAEAAAAKAP7/AQABAAEAAAATAP7/AQABAAEAAAATAP//AQABAAMAAADs//7/AQAAAAEAAADs////AQAAAAMAAADt//7/AQACAAEAAADt////AQACAAMAAADu//7/AQABAAEAAADu////AQABAAMAAADv//7/AQABAAEAAADv////AQABAAMAAADw//7/AQABAAEAAADw////AQABAAMAAADx//7/AQABAAEAAADx////AQABAAMAAAD0//7/AQAAAAEAAAD0////AQAAAAMAAAD1//7/AQACAAEAAAD1////AQACAAMAAAD2//7/AQABAAEAAAD2////AQABAAMAAAD3//7/AQABAAEAAAD3////AQABAAMAAAD4//7/AQABAAEAAAD4////AQABAAMAAAD5//7/AQABAAEAAAD5////AQABAAMAAAD6//7/AQABAAEAAAD6////AQABAAMAAAD7//7/AQABAAEAAAD7////AQABAAMAAAD8//7/AQAAAAEAAAD8////AQAAAAMAAAD9//7/AQACAAEAAAD9////AQACAAMAAAD+//7/AQABAAEAAAD+////AQABAAMAAAD///7/AQABAAEAAAD/////AQABAAMAAAAAAP7/AQABAAEAAAAAAP//AQABAAMAAAABAP7/AQABAAEAAAABAP//AQABAAMAAAACAP7/AQABAAEAAAACAP//AQABAAMAAAADAP7/AQABAAEAAAADAP//AQABAAMAAAAEAP7/AQAAAAEAAAAEAP//AQAAAAMAAAAFAP7/AQACAAEAAAAFAP//AQACAAMAAAAGAP7/AQABAAEAAAAGAP//AQABAAMAAAAHAP7/AQABAAEAAAAHAP//AQABAAMAAAAIAP7/AQABAAEAAAAIAP//AQABAAMAAAAJAP7/AQABAAEAAAAJAP//AQABAAMAAADy//7/AQABAAEAAADy////AQABAAMAAADz//7/AQABAAEAAADz////AQABAAMAAAA=")
+tile_set = ExtResource("2_ek4cv")
+
+[node name="Tiles" type="Node2D" parent="."]
+
+[node name="NTiles1" type="TileMapLayer" parent="Tiles"]
+tile_map_data = PackedByteArray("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")
+tile_set = ExtResource("2_ek4cv")
+
+[node name="Deco" type="Node2D" parent="."]
+
+[node name="CoinSign" type="Node2D" parent="Deco" node_paths=PackedStringArray("coaster_starter", "digit_1", "digit_2")]
+z_index = 10
+position = Vector2(-130, 233)
+script = ExtResource("8_plvdw")
+coaster_starter = NodePath("../../Gimmicks/CoasterStarter")
+digit_1 = NodePath("Digit1")
+digit_2 = NodePath("Digit2")
+
+[node name="Display" type="Sprite2D" parent="Deco/CoinSign"]
+position = Vector2(9, -85)
+texture = ExtResource("9_hbt1p")
+
+[node name="Digit1" type="Sprite2D" parent="Deco/CoinSign"]
+position = Vector2(3, -85)
+texture = ExtResource("9_wkxsr")
+hframes = 5
+vframes = 2
+
+[node name="Digit2" type="Sprite2D" parent="Deco/CoinSign"]
+position = Vector2(15, -85)
+texture = ExtResource("9_wkxsr")
+hframes = 5
+vframes = 2
+
+[node name="Background" type="SubViewportContainer" parent="Deco"]
+z_index = -50
+offset_left = -320.0
+offset_top = -320.0
+offset_right = 320.0
+offset_bottom = -32.0
+stretch = true
+stretch_shrink = 2
+
+[node name="BackgroundViewport" type="SubViewport" parent="Deco/Background"]
+handle_input_locally = false
+size = Vector2i(320, 144)
+render_target_update_mode = 4
+
+[node name="CoasterBG" parent="Deco/Background/BackgroundViewport" instance=ExtResource("11_07od5")]
+
+[node name="Gimmicks" type="Node2D" parent="."]
+
+[node name="StartWall" type="Node2D" parent="Gimmicks"]
+script = ExtResource("12_dnflm")
+
+[node name="Sprite2D" type="Sprite2D" parent="Gimmicks/StartWall"]
+position = Vector2(40, -176)
+texture = ExtResource("13_3j7pp")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Gimmicks/StartWall/Sprite2D"]
+position = Vector2(-184, -72)
+texture = ExtResource("14_drdye")
+centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Gimmicks/StartWall/Sprite2D"]
+position = Vector2(32, -80)
+texture = ExtResource("15_i7s3o")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="Gimmicks/StartWall/Sprite2D"]
+position = Vector2(-64, 0)
+texture = ExtResource("16_mqdtj")
+centered = false
+
+[node name="Sprite2D4" type="Sprite2D" parent="Gimmicks/StartWall/Sprite2D"]
+position = Vector2(-158, -4)
+texture = ExtResource("17_xctlc")
+centered = false
+
+[node name="Sprite2D5" type="Sprite2D" parent="Gimmicks/StartWall/Sprite2D"]
+position = Vector2(-360, -8)
+texture = ExtResource("18_i7s3o")
+centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Gimmicks"]
+position = Vector2(-224, -240)
+texture = ExtResource("19_mqdtj")
+script = ExtResource("12_dnflm")
+
+[node name="StartTiles" type="TileMapLayer" parent="Gimmicks"]
+material = SubResource("ShaderMaterial_sbrdm")
+tile_map_data = PackedByteArray("AADu/wwAAQAAAAAAAADv/wsAAQAAAAAAAADv/wwAAQAAAAAAAAD3/wsAAQAAAAAAAAD3/wwAAQAAAAAAAAD4/wsAAQAAAAAAAAD4/wwAAQAAAAAAAADs/w0AAQAAAAAAAADt/w0AAQAAAAAAAADu/w0AAQAAAAAAAADv/w0AAQAAAAAAAAD3/w0AAQAAAAAAAAD4/w0AAQAAAAAAAAD5/w0AAQAAAAAAAAD6/w0AAQAAAAAAAAD7/w0AAQAAAAAAAAD8/w0AAQAAAAAAAAD9/w0AAQAAAAAAAAD+/w0AAQAAAAAAAAD//w0AAQAAAAAAAAAAAA0AAQAAAAAAAAABAA0AAQAAAAAAAAACAA0AAQAAAAAAAAADAA0AAQAAAAAAAAAEAA0AAQAAAAAAAAAFAA0AAQAAAAAAAAAGAA0AAQAAAAAAAAAHAA0AAQAAAAAAAAAIAA0AAQAAAAAAAAAJAA0AAQAAAAAAAAAKAA0AAQAAAAAAAAALAA0AAQAAAAAAAAAMAA0AAQAAAAAAAAANAA0AAQAAAAAAAAAOAA0AAQAAAAAAAAAPAA0AAQAAAAAAAAAQAA0AAQAAAAAAAAARAA0AAQAAAAAAAAASAA0AAQAAAAAAAAATAA0AAQAAAAAAAAAUAA0AAQAAAAAAAAAVAA0AAQAAAAAAAAAWAA0AAQAAAAAAAAAXAA0AAQAAAAAAAAAYAA0AAQAAAAAAAAAZAA0AAQAAAAAAAAAaAA0AAQAAAAAAAAAbAA0AAQAAAAAAAAAcAA0AAQAAAAAAAAAdAA0AAQAAAAAAAAAeAA0AAQAAAAAAAAAfAA0AAQAAAAAAAAAgAA0AAQAAAAAAAAAhAA0AAQAAAAAAAAAiAA0AAQAAAAAAAADs/wwAAQAAAAAAAADt/wwAAQAAAAAAAAD5/wwAAQAAAAAAAAD6/wwAAQAAAAAAAAD7/wwAAQAAAAAAAAD8/wwAAQAAAAAAAAD9/wwAAQAAAAAAAAD+/wwAAQAAAAAAAAD//wwAAQAAAAAAAAAAAAwAAQAAAAAAAAABAAwAAQAAAAAAAAACAAwAAQAAAAAAAAADAAwAAQAAAAAAAAAEAAwAAQAAAAAAAAAFAAwAAQAAAAAAAAAGAAwAAQAAAAAAAAAHAAwAAQAAAAAAAAAIAAwAAQAAAAAAAAAJAAwAAQAAAAAAAAAKAAwAAQAAAAAAAAALAAwAAQAAAAAAAAAMAAwAAQAAAAAAAAANAAwAAQAAAAAAAAAOAAwAAQAAAAAAAAAPAAwAAQAAAAAAAAAQAAwAAQAAAAAAAAARAAwAAQAAAAAAAAASAAwAAQAAAAAAAAATAAwAAQAAAAAAAAAUAAwAAQAAAAAAAAAVAAwAAQAAAAAAAAAWAAwAAQAAAAAAAAAXAAwAAQAAAAAAAAAYAAwAAQAAAAAAAAAZAAwAAQAAAAAAAAAaAAwAAQAAAAAAAAAbAAwAAQAAAAAAAAAcAAwAAQAAAAAAAAAdAAwAAQAAAAAAAAAeAAwAAQAAAAAAAAAfAAwAAQAAAAAAAAAgAAwAAQAAAAAAAAAhAAwAAQAAAAAAAAAiAAwAAQAAAAAAAADv/woAAQAAAAAAAAD3/woAAQAAAAAAAAD4/woAAQAAAAAAAADw/w0AAQAAAAAAAADw/wwAAQAAAAAAAADw/wsAAQAAAAAAAADw/woAAQAAAAAAAAA=")
+tile_set = ExtResource("2_ek4cv")
+script = ExtResource("12_dnflm")
+
+[node name="EndTiles" type="Node2D" parent="Gimmicks"]
+material = SubResource("ShaderMaterial_5qqeq")
+position = Vector2(1156, 0)
+script = ExtResource("12_dnflm")
+
+[node name="EndColTiles" type="TileMapLayer" parent="Gimmicks/EndTiles"]
+visible = false
+material = SubResource("ShaderMaterial_sbrdm")
+tile_map_data = PackedByteArray("AADg/wwAAQAAAAAAAADh/wwAAQAAAAAAAADi/wwAAQAAAAAAAADj/wwAAQAAAAAAAADk/wwAAQAAAAAAAADl/wwAAQAAAAAAAADm/wwAAQAAAAAAAADn/wwAAQAAAAAAAADo/wwAAQAAAAAAAADp/wwAAQAAAAAAAADq/wwAAQAAAAAAAADr/wwAAQAAAAAAAADs/wwAAQAAAAAAAADt/wwAAQAAAAAAAADu/wwAAQAAAAAAAADv/wwAAQAAAAAAAADw/wwAAQAAAAAAAADx/wwAAQAAAAAAAADy/wwAAQAAAAAAAAD6/wwAAQAAAAAAAAD7/wwAAQAAAAAAAAD8/wwAAQAAAAAAAAD9/wwAAQAAAAAAAAD+/wwAAQAAAAAAAAD//wwAAQAAAAAAAAAAAAwAAQAAAAAAAAABAAwAAQAAAAAAAAACAAwAAQAAAAAAAAADAAwAAQAAAAAAAAAEAAwAAQAAAAAAAAAFAAwAAQAAAAAAAAAGAAwAAQAAAAAAAAAHAAwAAQAAAAAAAAAIAAwAAQAAAAAAAAAJAAwAAQAAAAAAAAAKAAwAAQAAAAAAAAALAAwAAQAAAAAAAAAMAAwAAQAAAAAAAAANAAwAAQAAAAAAAAAOAAwAAQAAAAAAAAAPAAwAAQAAAAAAAAAQAAwAAQAAAAAAAAARAAwAAQAAAAAAAAASAAwAAQAAAAAAAAATAAwAAQAAAAAAAAAUAAwAAQAAAAAAAAAVAAwAAQAAAAAAAAAWAAwAAQAAAAAAAAAXAAwAAQAAAAAAAAAYAAwAAQAAAAAAAAAZAAwAAQAAAAAAAAAaAAwAAQAAAAAAAAAbAAwAAQAAAAAAAAAcAAwAAQAAAAAAAAAdAAwAAQAAAAAAAAAeAAwAAQAAAAAAAAAfAAwAAQAAAAAAAAAgAAwAAQAAAAAAAAAhAAwAAQAAAAAAAAAiAAwAAQAAAAAAAAAjAAwAAQAAAAAAAAAkAAwAAQAAAAAAAAAlAAwAAQAAAAAAAAAmAAwAAQAAAAAAAAAnAAwAAQAAAAAAAAAoAAwAAQAAAAAAAAApAAwAAQAAAAAAAADg/w0AAQAAAAAAAADh/w0AAQAAAAAAAADi/w0AAQAAAAAAAADj/w0AAQAAAAAAAADk/w0AAQAAAAAAAADl/w0AAQAAAAAAAADm/w0AAQAAAAAAAADn/w0AAQAAAAAAAADo/w0AAQAAAAAAAADp/w0AAQAAAAAAAADq/w0AAQAAAAAAAADr/w0AAQAAAAAAAADs/w0AAQAAAAAAAADt/w0AAQAAAAAAAADu/w0AAQAAAAAAAADv/w0AAQAAAAAAAADw/w0AAQAAAAAAAADx/w0AAQAAAAAAAADy/w0AAQAAAAAAAAD6/w0AAQAAAAAAAAD7/w0AAQAAAAAAAAD8/w0AAQAAAAAAAAD9/w0AAQAAAAAAAAD+/w0AAQAAAAAAAAD//w0AAQAAAAAAAAAAAA0AAQAAAAAAAAABAA0AAQAAAAAAAAACAA0AAQAAAAAAAAADAA0AAQAAAAAAAAAEAA0AAQAAAAAAAAAFAA0AAQAAAAAAAAAGAA0AAQAAAAAAAAAHAA0AAQAAAAAAAAAIAA0AAQAAAAAAAAAJAA0AAQAAAAAAAAAKAA0AAQAAAAAAAAALAA0AAQAAAAAAAAAMAA0AAQAAAAAAAAANAA0AAQAAAAAAAAAOAA0AAQAAAAAAAAAPAA0AAQAAAAAAAAAQAA0AAQAAAAAAAAARAA0AAQAAAAAAAAASAA0AAQAAAAAAAAATAA0AAQAAAAAAAAAUAA0AAQAAAAAAAAAVAA0AAQAAAAAAAAAWAA0AAQAAAAAAAAAXAA0AAQAAAAAAAAAYAA0AAQAAAAAAAAAZAA0AAQAAAAAAAAAaAA0AAQAAAAAAAAAbAA0AAQAAAAAAAAAcAA0AAQAAAAAAAAAdAA0AAQAAAAAAAAAeAA0AAQAAAAAAAAAfAA0AAQAAAAAAAAAgAA0AAQAAAAAAAAAhAA0AAQAAAAAAAAAiAA0AAQAAAAAAAAAjAA0AAQAAAAAAAAAkAA0AAQAAAAAAAAAlAA0AAQAAAAAAAAAmAA0AAQAAAAAAAAAnAA0AAQAAAAAAAAAoAA0AAQAAAAAAAAApAA0AAQAAAAAAAADf/wwAAQAAAAAAAADe/wwAAQAAAAAAAADd/wwAAQAAAAAAAADc/wwAAQAAAAAAAADb/wwAAQAAAAAAAADa/wwAAQAAAAAAAADZ/wwAAQAAAAAAAADY/wwAAQAAAAAAAADX/wwAAQAAAAAAAADW/wwAAQAAAAAAAADV/wwAAQAAAAAAAADU/wwAAQAAAAAAAADT/wwAAQAAAAAAAADS/wwAAQAAAAAAAADe/w0AAQAAAAAAAADf/w0AAQAAAAAAAADd/w0AAQAAAAAAAADc/w0AAQAAAAAAAADb/w0AAQAAAAAAAADa/w0AAQAAAAAAAADZ/w0AAQAAAAAAAADY/w0AAQAAAAAAAADX/w0AAQAAAAAAAADW/w0AAQAAAAAAAADV/w0AAQAAAAAAAADU/w0AAQAAAAAAAADT/w0AAQAAAAAAAADS/w0AAQAAAAAAAADR/w0AAQAAAAAAAAD7/wsAAQAAAAAAAAD6/wsAAQAAAAAAAAA=")
+tile_set = ExtResource("2_ek4cv")
+script = ExtResource("12_dnflm")
+
+[node name="Goal" parent="Gimmicks/EndTiles" instance=ExtResource("2_y0hhb")]
+visible = false
+position = Vector2(148, -128)
+
+[node name="FenceCollision" type="StaticBody2D" parent="Gimmicks/EndTiles"]
+position = Vector2(-124, 80)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Gimmicks/EndTiles/FenceCollision"]
+position = Vector2(104, 0)
+rotation = -1.57079
+shape = SubResource("RectangleShape2D_01phd")
+one_way_collision = true
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Gimmicks/EndTiles/FenceCollision"]
+position = Vector2(-96, 0)
+rotation = 1.57079
+shape = SubResource("RectangleShape2D_01phd")
+one_way_collision = true
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Gimmicks/EndTiles/FenceCollision"]
+position = Vector2(8, -88)
+rotation = 9.42476
+shape = SubResource("RectangleShape2D_01phd")
+one_way_collision = true
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Gimmicks/EndTiles/FenceCollision"]
+position = Vector2(144, 88)
+rotation = 6.28318
+shape = SubResource("RectangleShape2D_01phd")
+one_way_collision = true
+
+[node name="Stopper" type="Sprite2D" parent="Gimmicks/EndTiles/FenceCollision"]
+position = Vector2(160, -16)
+texture = ExtResource("15_i2ikv")
+
+[node name="Stairs" type="Sprite2D" parent="Gimmicks/EndTiles/FenceCollision"]
+z_index = 10
+position = Vector2(-28, 128)
+texture = ExtResource("16_fig58")
+
+[node name="Fence" type="Sprite2D" parent="Gimmicks/EndTiles"]
+visible = false
+z_index = 5
+texture_repeat = 2
+position = Vector2(176, 160)
+scale = Vector2(0.063, 0.063)
+texture = ExtResource("15_eg72j")
+region_enabled = true
+region_rect = Rect2(0, 0, 3584, 1024)
+
+[node name="Sprite2D" type="Sprite2D" parent="Gimmicks/EndTiles/Fence"]
+position = Vector2(0, 0.000242203)
+scale = Vector2(7.93651, 7.93651)
+texture = ExtResource("16_eg72j")
+
+[node name="JumpPad" parent="Gimmicks/EndTiles" node_paths=PackedStringArray("level") instance=ExtResource("17_01phd")]
+position = Vector2(148, 264)
+direction = -1.5708
+speed_granted = 875.0
+level = NodePath("../../..")
+
+[node name="Coaster" type="Node2D" parent="Gimmicks"]
+
+[node name="CoasterInside" type="Sprite2D" parent="Gimmicks/Coaster"]
+position = Vector2(-163.5, 60.5)
+scale = Vector2(1.09766, 1.09766)
+texture = ExtResource("5_g4sq5")
+
+[node name="CoasterOutside" type="Sprite2D" parent="Gimmicks/Coaster"]
+visible = false
+z_index = 9
+position = Vector2(-163.5, 60.5)
+scale = Vector2(1.09766, 1.09766)
+texture = ExtResource("7_xtul5")
+
+[node name="CoasterCollision" type="StaticBody2D" parent="Gimmicks/Coaster"]
+z_index = 1
+position = Vector2(-48, 32)
+collision_mask = 0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Gimmicks/Coaster/CoasterCollision"]
+polygon = PackedVector2Array(-232, -40, -208, -40, -24, -40, -24, -24, -24, 120, -32, 120, -32, -24, -208, -24, -208, 120, -24, 120, -24, 136, -232, 136)
+disabled = true
+
+[node name="AntiJump" type="StaticBody2D" parent="Gimmicks/Coaster"]
+collision_layer = 0
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Gimmicks/Coaster/AntiJump"]
+position = Vector2(0, -164)
+shape = SubResource("RectangleShape2D_i2ikv")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Gimmicks/Coaster/AntiJump"]
+position = Vector2(0, 244)
+shape = SubResource("RectangleShape2D_fig58")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Gimmicks/Coaster/AntiJump"]
+position = Vector2(124, 80)
+shape = SubResource("RectangleShape2D_bajs3")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Gimmicks/Coaster/AntiJump"]
+position = Vector2(-300, 80)
+shape = SubResource("RectangleShape2D_2a0gt")
+
+[node name="UncannyWind1" type="AudioStreamPlayer" parent="Gimmicks"]
+stream = ExtResource("23_0vhtb")
+volume_db = -80.0
+pitch_scale = 0.75
+bus = &"Sound"
+
+[node name="CoasterSound" type="AudioStreamPlayer" parent="Gimmicks"]
+stream = ExtResource("22_7veey")
+volume_db = -80.0
+pitch_scale = 0.2
+bus = &"Sound"
+parameters/looping = true
+
+[node name="CoinWarning" type="AudioStreamPlayer" parent="Gimmicks"]
+stream = SubResource("AudioStreamRandomizer_bajs3")
+volume_db = -15.0
+bus = &"Sound"
+
+[node name="GhostWarning" type="AudioStreamPlayer" parent="Gimmicks"]
+stream = SubResource("AudioStreamRandomizer_2a0gt")
+volume_db = -2.0
+bus = &"Sound"
+
+[node name="CoasterStarter" parent="Gimmicks" node_paths=PackedStringArray("anim", "curve_anim", "spawn_sequence", "coaster_bg") instance=ExtResource("9_okgn7")]
+anim = NodePath("../CoasterAnimate")
+curve_anim = NodePath("../../CurveAnimator")
+spawn_sequence = NodePath("../SpawnSequence")
+coaster_bg = NodePath("../../Deco/Background/BackgroundViewport/CoasterBG")
+coins_to_exit = 25
+music_volume = 1.0
+music_pitch = 1.5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Gimmicks/CoasterStarter"]
+position = Vector2(-168, 84)
+shape = SubResource("RectangleShape2D_okgn7")
+
+[node name="CoasterAnimate" type="AnimationPlayer" parent="Gimmicks"]
+libraries = {
+&"": SubResource("AnimationLibrary_okgn7")
+}
+
+[node name="Warnings" type="Node2D" parent="Gimmicks" node_paths=PackedStringArray("oncoming", "ghosts", "coins")]
+position = Vector2(-8, -8)
+script = ExtResource("12_8al2x")
+oncoming = NodePath("../Oncoming")
+ghosts = NodePath("Ghosts")
+coins = NodePath("Coins")
+
+[node name="Ghosts" type="Node2D" parent="Gimmicks/Warnings"]
+position = Vector2(32, 96)
+
+[node name="Ghost1" type="AnimatedSprite2D" parent="Gimmicks/Warnings/Ghosts"]
+position = Vector2(0, -56)
+sprite_frames = SubResource("SpriteFrames_31qlc")
+autoplay = "default"
+frame_progress = 0.897856
+
+[node name="Ghost2" type="AnimatedSprite2D" parent="Gimmicks/Warnings/Ghosts"]
+position = Vector2(0, -18.667)
+sprite_frames = SubResource("SpriteFrames_31qlc")
+autoplay = "default"
+
+[node name="Ghost3" type="AnimatedSprite2D" parent="Gimmicks/Warnings/Ghosts"]
+position = Vector2(0, 18.667)
+sprite_frames = SubResource("SpriteFrames_31qlc")
+autoplay = "default"
+
+[node name="Ghost4" type="AnimatedSprite2D" parent="Gimmicks/Warnings/Ghosts"]
+position = Vector2(0, 56)
+sprite_frames = SubResource("SpriteFrames_31qlc")
+autoplay = "default"
+
+[node name="Coins" type="Node2D" parent="Gimmicks/Warnings"]
+position = Vector2(0, 96)
+
+[node name="Coin1" type="AnimatedSprite2D" parent="Gimmicks/Warnings/Coins"]
+position = Vector2(0, -56)
+sprite_frames = SubResource("SpriteFrames_lq462")
+autoplay = "default"
+frame_progress = 0.989645
+
+[node name="Coin2" type="AnimatedSprite2D" parent="Gimmicks/Warnings/Coins"]
+position = Vector2(0, -18.667)
+sprite_frames = SubResource("SpriteFrames_lq462")
+autoplay = "default"
+
+[node name="Coin3" type="AnimatedSprite2D" parent="Gimmicks/Warnings/Coins"]
+position = Vector2(0, 18.667)
+sprite_frames = SubResource("SpriteFrames_lq462")
+autoplay = "default"
+
+[node name="Coin4" type="AnimatedSprite2D" parent="Gimmicks/Warnings/Coins"]
+position = Vector2(0, 56)
+sprite_frames = SubResource("SpriteFrames_lq462")
+autoplay = "default"
+
+[node name="Oncoming" type="Node2D" parent="Gimmicks" node_paths=PackedStringArray("level", "coaster_starter")]
+z_index = 4
+position = Vector2(0, 80)
+script = ExtResource("14_31qlc")
+speed = -800.0
+spawn_offset = 1200.0
+screen_edge = 320.0
+kill_edge = -400.0
+level = NodePath("../..")
+coaster_starter = NodePath("../CoasterStarter")
+
+[node name="Slot1" type="Node2D" parent="Gimmicks/Oncoming"]
+position = Vector2(0, -56)
+
+[node name="Slot2" type="Node2D" parent="Gimmicks/Oncoming"]
+position = Vector2(0, -18.667)
+
+[node name="Slot3" type="Node2D" parent="Gimmicks/Oncoming"]
+position = Vector2(0, 18.667)
+
+[node name="Slot4" type="Node2D" parent="Gimmicks/Oncoming"]
+position = Vector2(0, 56)
+
+[node name="SpawnSequence" type="Node" parent="Gimmicks" node_paths=PackedStringArray("oncoming")]
+script = ExtResource("15_lq462")
+oncoming = NodePath("../Oncoming")
+
+[node name="CoinLine" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 2.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SpawnSequenceObject2" type="Node" parent="Gimmicks/SpawnSequence/CoinLine"]
+script = ExtResource("17_2pnqt")
+slot = 1
+delay = 0.15
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SpawnSequenceObject3" type="Node" parent="Gimmicks/SpawnSequence/CoinLine"]
+script = ExtResource("17_2pnqt")
+slot = 2
+delay = 0.15
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SpawnSequenceObject4" type="Node" parent="Gimmicks/SpawnSequence/CoinLine"]
+script = ExtResource("17_2pnqt")
+slot = 3
+delay = 0.15
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="CoinLine2" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 3
+delay = 2.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SpawnSequenceObject2" type="Node" parent="Gimmicks/SpawnSequence/CoinLine2"]
+script = ExtResource("17_2pnqt")
+slot = 2
+delay = 0.15
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SpawnSequenceObject3" type="Node" parent="Gimmicks/SpawnSequence/CoinLine2"]
+script = ExtResource("17_2pnqt")
+slot = 1
+delay = 0.15
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SpawnSequenceObject4" type="Node" parent="Gimmicks/SpawnSequence/CoinLine2"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 0.15
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Slalom" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 2.0
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny1" type="Node" parent="Gimmicks/SpawnSequence/Slalom"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/Slalom"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Slalom2" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 2
+delay = 2.0
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny1" type="Node" parent="Gimmicks/SpawnSequence/Slalom2"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/Slalom2"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Slalom3" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 2.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/Slalom3"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny1" type="Node" parent="Gimmicks/SpawnSequence/Slalom3"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/Slalom3"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Slalom4" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 2
+delay = 2.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/Slalom4"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny1" type="Node" parent="Gimmicks/SpawnSequence/Slalom4"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/Slalom4"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Slalom5" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 2.0
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny1" type="Node" parent="Gimmicks/SpawnSequence/Slalom5"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/Slalom5"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Slalom6" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 2
+delay = 2.0
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny1" type="Node" parent="Gimmicks/SpawnSequence/Slalom6"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/Slalom6"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="RandomCoinWave" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+delay = 1.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin3" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SplitUncannies3" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies3"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies3"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies3"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SplitUncannies4" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 1
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies4"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies4"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies4"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SplitUncannies7" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies7"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies7"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies7"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SplitUncannies8" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 1
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies8"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies8"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies8"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="RandomJumbleWave" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+delay = 1.5
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 1.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 1.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin3" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 1.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny3" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin4" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 1.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny4" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin5" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 1.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny5" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin6" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 1.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny6" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin7" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 1.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny7" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin8" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 1.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny8" type="Node" parent="Gimmicks/SpawnSequence/RandomJumbleWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SplitUncannies6" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 1
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies6"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies6"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SplitUncannies" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SplitUncannies2" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 1
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies2"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies2"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="SplitUncannies5" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+slot = 0
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies5"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/SplitUncannies5"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="RandomUncannyWave" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+delay = 2.0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/RandomUncannyWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.75
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/RandomUncannyWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.75
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny3" type="Node" parent="Gimmicks/SpawnSequence/RandomUncannyWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.75
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny4" type="Node" parent="Gimmicks/SpawnSequence/RandomUncannyWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.75
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny5" type="Node" parent="Gimmicks/SpawnSequence/RandomUncannyWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.75
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny6" type="Node" parent="Gimmicks/SpawnSequence/RandomUncannyWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.75
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny7" type="Node" parent="Gimmicks/SpawnSequence/RandomUncannyWave"]
+script = ExtResource("17_2pnqt")
+delay = 0.75
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="RandomCoinWave2" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+delay = 2.0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave2"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin2" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave2"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin3" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave2"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin4" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave2"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin5" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave2"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin6" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave2"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin7" type="Node" parent="Gimmicks/SpawnSequence/RandomCoinWave2"]
+script = ExtResource("17_2pnqt")
+delay = 0.5
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="NeedleThread" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+delay = 2.5
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny3" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="NeedleThread2" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+delay = 2.5
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread2"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread2"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread2"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny3" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread2"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="NeedleThread3" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+delay = 2.5
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread3"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread3"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread3"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny3" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread3"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="NeedleThread4" type="Node" parent="Gimmicks/SpawnSequence"]
+script = ExtResource("17_2pnqt")
+delay = 2.5
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread4"]
+script = ExtResource("17_2pnqt")
+slot = 0
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny2" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread4"]
+script = ExtResource("17_2pnqt")
+slot = 1
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Uncanny3" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread4"]
+script = ExtResource("17_2pnqt")
+slot = 2
+object = ExtResource("22_plvdw")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Coin" type="Node" parent="Gimmicks/SpawnSequence/NeedleThread4"]
+script = ExtResource("17_2pnqt")
+slot = 3
+object = ExtResource("18_2pnqt")
+metadata/_custom_type_script = "uid://fw5nnwtykgyp"
+
+[node name="Blocks" type="Node2D" parent="."]
+
+[node name="Collectibles" type="Node2D" parent="."]
+
+[node name="Baddies" type="Node2D" parent="."]
+
+[node name="Player" type="Node2D" parent="."]
+
+[node name="Player" parent="Player" instance=ExtResource("3_q8bhe")]
+z_index = 7
+position = Vector2(-192, 256)
+
+[node name="Uncannies" type="Node2D" parent="."]
+
+[node name="WinConfetti" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_wfb02")
+
+[node name="Clouds" type="Polygon2D" parent="."]
+modulate = Color(1, 1, 1, 0)
+z_index = 16
+texture_repeat = 2
+material = SubResource("ShaderMaterial_fig58")
+texture = SubResource("NoiseTexture2D_2a0gt")
+polygon = PackedVector2Array(-336, -336, 336, -336, 336, 336, -336, 336)
+
+[connection signal="chuckle_park_left" from="Deco/Background/BackgroundViewport/CoasterBG" to="Gimmicks/CoasterAnimate" method="play" binds= [&"CoasterSlow"]]
+[connection signal="frontier_reached" from="Deco/Background/BackgroundViewport/CoasterBG" to="Gimmicks/CoasterAnimate" method="play" binds= [&"CoasterEnd"]]

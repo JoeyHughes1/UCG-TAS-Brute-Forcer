@@ -1,0 +1,87 @@
+[gd_resource type="SpriteFrames" load_steps=8 format=3 uid="uid://cvijd7tr3kids"]
+
+[ext_resource type="Texture2D" uid="uid://crol5vturd0qn" path="res://assetsNEW/graphics/menu/credits_people/credits_hyphen.png" id="1_fb2s4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqn7x"]
+atlas = ExtResource("1_fb2s4")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w6vhg"]
+atlas = ExtResource("1_fb2s4")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dagwm"]
+atlas = ExtResource("1_fb2s4")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_upl6v"]
+atlas = ExtResource("1_fb2s4")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fb2s4"]
+atlas = ExtResource("1_fb2s4")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dh8tx"]
+atlas = ExtResource("1_fb2s4")
+region = Rect2(320, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_lqn7x")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 15.0,
+"texture": SubResource("AtlasTexture_w6vhg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dagwm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upl6v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dagwm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upl6v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dagwm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upl6v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dagwm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upl6v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dagwm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upl6v")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fb2s4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dh8tx")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

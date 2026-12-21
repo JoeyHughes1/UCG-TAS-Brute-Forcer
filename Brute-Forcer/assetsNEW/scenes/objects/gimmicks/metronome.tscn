@@ -1,0 +1,327 @@
+[gd_scene load_steps=26 format=3 uid="uid://mmcuvgos8x3a"]
+
+[ext_resource type="Texture2D" uid="uid://dyivi84nyqu6j" path="res://assetsNEW/graphics/gimmicks/metronome.png" id="1_6hr08"]
+[ext_resource type="Script" uid="uid://cn31lfnxig2ev" path="res://assetsNEW/scenes/objects/gimmicks/metronome.gd" id="1_wexgl"]
+[ext_resource type="Shader" uid="uid://df38ratkiffip" path="res://assetsNEW/graphics/shaders/outline.gdshader" id="2_opwp1"]
+[ext_resource type="Texture2D" uid="uid://pr43gqihuuhw" path="res://assetsNEW/graphics/gimmicks/metronome_stick.png" id="2_tals3"]
+[ext_resource type="Texture2D" uid="uid://cxfqmvgqi4004" path="res://assetsNEW/graphics/gimmicks/blockpoof1.png" id="5_cb7ms"]
+[ext_resource type="AudioStream" uid="uid://brcero6qfwdcy" path="res://assetsNEW/sounds/gimmicks/metronome.ogg" id="5_pqrio"]
+[ext_resource type="FontFile" uid="uid://bayy88gke8rk2" path="res://assetsNEW/fonts/SuperBubble-Rpaj3.ttf" id="7_cens3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1fb3i"]
+shader = ExtResource("2_opwp1")
+shader_parameter/width = 8
+shader_parameter/outline_color = Color(0, 0, 0, 1)
+shader_parameter/flickering_speed = 0.0
+shader_parameter/minimal_flickering_alpha = 0.9
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_783yt"]
+shader = ExtResource("2_opwp1")
+shader_parameter/width = 8
+shader_parameter/outline_color = Color(0, 0, 0, 1)
+shader_parameter/flickering_speed = 0.0
+shader_parameter/minimal_flickering_alpha = 0.9
+
+[sub_resource type="Animation" id="Animation_ybd5n"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/Metronome:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.113335, 0.113335)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/Metronome/MetronomeStick:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Metronome/MetronomeStick:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(8.84972, -123.809)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CanvasLayer/Label:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(544, 480)]
+}
+
+[sub_resource type="Animation" id="Animation_itfaq"]
+resource_name = "l"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/Metronome:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.266667),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0.113, 0.105), Vector2(0.113, 0.113)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/Metronome/MetronomeStick:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.266667),
+"transitions": PackedFloat32Array(0.5, 0.5),
+"update": 0,
+"values": [1.5708, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Metronome/MetronomeStick:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.266667),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(28.5706, -99.2832), Vector2(-8.84897, -123.894)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CanvasLayer/Label:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.266667),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(544, 475), Vector2(544, 480)]
+}
+
+[sub_resource type="Animation" id="Animation_iyltv"]
+resource_name = "r"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/Metronome:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.266667),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0.113, 0.105), Vector2(0.113, 0.113)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/Metronome/MetronomeStick:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.266667),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [0.0, 1.5708]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/Metronome/MetronomeStick:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.266667),
+"transitions": PackedFloat32Array(0.5, 0.5),
+"update": 0,
+"values": [Vector2(-8.84897, -123.894), Vector2(28.5706, -99.2832)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CanvasLayer/Label:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.266667),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(544, 475), Vector2(544, 480)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_caok4"]
+_data = {
+&"RESET": SubResource("Animation_ybd5n"),
+&"l": SubResource("Animation_itfaq"),
+&"r": SubResource("Animation_iyltv")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x8n8k"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(0, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3emq"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(243, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gstn2"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(486, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tdpi5"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(729, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k3gwf"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(972, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcmfl"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(1215, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cw5cb"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(1458, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uoxar"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(1701, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8umt3"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(1944, 0, 243, 152)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wr2ka"]
+atlas = ExtResource("5_cb7ms")
+region = Rect2(2187, 0, 243, 152)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uvbr6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x8n8k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a3emq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gstn2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tdpi5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k3gwf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcmfl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cw5cb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uoxar")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8umt3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wr2ka")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_k16kw"]
+font = ExtResource("7_cens3")
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="Metronome" type="Node2D" node_paths=PackedStringArray("_graphic", "_label", "_beat_sound", "_trigger_sound", "_poof", "_anim")]
+script = ExtResource("1_wexgl")
+_graphic = NodePath("CanvasLayer/Metronome")
+_label = NodePath("CanvasLayer/Label")
+_beat_sound = NodePath("BeatSound")
+_trigger_sound = NodePath("TriggerSound")
+_poof = NodePath("CanvasLayer/Poof")
+_anim = NodePath("CanvasLayer/AnimationPlayer")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Metronome" type="Sprite2D" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_1fb3i")
+position = Vector2(736, 504)
+scale = Vector2(0.113335, 0.113335)
+texture = ExtResource("1_6hr08")
+offset = Vector2(0, -141.174)
+
+[node name="MetronomeStick" type="Sprite2D" parent="CanvasLayer/Metronome"]
+material = SubResource("ShaderMaterial_783yt")
+position = Vector2(8.84972, -123.809)
+texture = ExtResource("2_tals3")
+offset = Vector2(-66.936, -57.7222)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer"]
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_caok4")
+}
+autoplay = "r"
+
+[node name="Poof" type="AnimatedSprite2D" parent="CanvasLayer"]
+visible = false
+position = Vector2(734, 480)
+scale = Vector2(0.358193, 0.358193)
+sprite_frames = SubResource("SpriteFrames_uvbr6")
+autoplay = "default"
+frame = 7
+frame_progress = 0.57126
+speed_scale = 3.0
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 544.0
+offset_top = 475.0
+offset_right = 722.0
+offset_bottom = 498.0
+text = "Beat the beat!"
+label_settings = SubResource("LabelSettings_k16kw")
+horizontal_alignment = 2
+
+[node name="BeatSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_pqrio")
+volume_db = 11.0
+bus = &"Sound"
+
+[node name="TriggerSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_pqrio")
+bus = &"Sound"
+
+[connection signal="animation_finished" from="CanvasLayer/Poof" to="." method="_on_poof_animation_finished"]

@@ -1,0 +1,66 @@
+[gd_scene load_steps=7 format=3 uid="uid://bcexxs55qagjs"]
+
+[ext_resource type="Script" uid="uid://5gv1ahnbqqlo" path="res://assetsNEW/scenes/menu_objects/costume_house/house_item.gd" id="1_r6w5m"]
+[ext_resource type="Texture2D" uid="uid://kayfnyqdmefr" path="res://assetsNEW/graphics/costume_house/sign.tres" id="2_olwl1"]
+[ext_resource type="Texture2D" uid="uid://dey6nwadj7bhs" path="res://assetsNEW/graphics/costume_house/sign_outline.png" id="3_mqv41"]
+[ext_resource type="BitMap" uid="uid://d0neql2lbs21d" path="res://assetsNEW/graphics/costume_house/sign_mask.png" id="4_u0fhk"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="5_mqv41"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_u0fhk"]
+light_mode = 1
+
+[node name="HouseMailbox" type="Node2D" node_paths=PackedStringArray("button", "default_visual", "locked_visual", "label")]
+script = ExtResource("1_r6w5m")
+switch_scene = true
+go_to = 45
+button = NodePath("TextureButton")
+default_visual = NodePath("Default")
+locked_visual = NodePath("Locked")
+label = NodePath("Name")
+
+[node name="TextureButton" type="TextureButton" parent="."]
+light_mask = 2
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -75.0
+offset_right = 50.0
+offset_bottom = 75.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("2_olwl1")
+texture_pressed = ExtResource("2_olwl1")
+texture_hover = ExtResource("3_mqv41")
+texture_click_mask = ExtResource("4_u0fhk")
+
+[node name="Default" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Default"]
+light_mask = 2
+texture = ExtResource("2_olwl1")
+
+[node name="Locked" type="Node2D" parent="."]
+
+[node name="Name" type="Label" parent="."]
+visible = false
+z_index = 50
+material = SubResource("CanvasItemMaterial_u0fhk")
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -128.0
+offset_top = -104.0
+offset_right = 128.0
+offset_bottom = -72.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_mqv41")
+theme_override_font_sizes/font_size = 20
+text = "Villa Checklist"
+horizontal_alignment = 1

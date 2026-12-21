@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://chnu06tuubpwj"]
+
+[ext_resource type="SpriteFrames" uid="uid://cb4l8bduel7u2" path="res://assetsNEW/graphics/stage/deco/W2/billboards/billboards.tres" id="1_0r1ro"]
+[ext_resource type="Script" uid="uid://dmna37l87m6ii" path="res://assetsNEW/scenes/objects/deco/glowstick_billboard.gd" id="1_wpvuo"]
+[ext_resource type="PackedScene" uid="uid://bl36wfyj200ad" path="res://assetsNEW/scenes/objects/deco/screen_overlay.tscn" id="2_fxaww"]
+
+[node name="GlowstickBillboard" type="Node2D"]
+script = ExtResource("1_wpvuo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(2.38419e-06, 4.76837e-07)
+sprite_frames = ExtResource("1_0r1ro")
+animation = &"1"
+
+[node name="Screen Overlay" parent="." instance=ExtResource("2_fxaww")]
+polygon = PackedVector2Array(-64, -56, 64, -56, 64, 56, -64, 56)

@@ -1,0 +1,101 @@
+[gd_scene load_steps=15 format=3 uid="uid://cehngxn2lr5nk"]
+
+[ext_resource type="Script" uid="uid://o48qmqjjgv5c" path="res://assetsNEW/scenes/objects/ghost/red_demon.gd" id="1_62e1b"]
+[ext_resource type="Script" uid="uid://cggy4j6njo1gn" path="res://assetsNEW/scenes/objects/ghost/afterimage.gd" id="2_2h3b4"]
+[ext_resource type="Shader" uid="uid://b4seq0dqta3dg" path="res://assetsNEW/graphics/shaders/red_demon_fear_inducing_anger_shake_the_terror.gdshader" id="2_6gayn"]
+[ext_resource type="Texture2D" uid="uid://7ici141r0frn" path="res://assetsNEW/graphics/misc/fake_light_test.png" id="2_7ocqm"]
+[ext_resource type="Texture2D" uid="uid://bb2gwfxhpy1lp" path="res://assetsNEW/graphics/player/redDemon.png" id="2_62e1b"]
+[ext_resource type="Texture2D" uid="uid://bfapalie2d4gv" path="res://assetsNEW/graphics/stage/deco/W6/light.png" id="6_elkds"]
+[ext_resource type="AudioStream" uid="uid://djkv3gql71vfy" path="res://assetsNEW/sounds/ghost/redDemonAppear.ogg" id="7_p3rdp"]
+
+[sub_resource type="Curve" id="Curve_2h3b4"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_elkds"]
+curve = SubResource("Curve_2h3b4")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_p3rdp"]
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+spread = 180.0
+initial_velocity_min = 4.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.1
+scale_max = 0.6
+color = Color(0, 0, 0, 0.203922)
+alpha_curve = SubResource("CurveTexture_elkds")
+turbulence_enabled = true
+turbulence_noise_strength = 14.04
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_egh3s"]
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+spread = 180.0
+initial_velocity_min = 4.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.1
+scale_max = 0.6
+color = Color(1, 0, 0, 0.313726)
+alpha_curve = SubResource("CurveTexture_elkds")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7ocqm"]
+shader = ExtResource("2_6gayn")
+shader_parameter/shake_amplitude = Vector2(64, 64)
+shader_parameter/shake_rate = Vector2(24, 21)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_62e1b"]
+radius = 16.2788
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6gayn"]
+radius = 12.1655
+
+[node name="RedDemon" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_62e1b")
+afterimageScript = ExtResource("2_2h3b4")
+speed = 65
+
+[node name="black" type="GPUParticles2D" parent="."]
+amount = 32
+texture = ExtResource("2_7ocqm")
+process_material = SubResource("ParticleProcessMaterial_p3rdp")
+
+[node name="red" type="GPUParticles2D" parent="."]
+amount = 32
+texture = ExtResource("2_7ocqm")
+process_material = SubResource("ParticleProcessMaterial_egh3s")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_7ocqm")
+scale = Vector2(0.064, 0.064)
+texture = ExtResource("2_62e1b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_62e1b")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("CircleShape2D_6gayn")
+debug_color = Color(0.751513, 0.458596, 1.92523e-07, 0.42)
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+color = Color(1, 0, 0, 1)
+energy = 2.0
+texture = ExtResource("6_elkds")
+texture_scale = 2.0
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="appear" type="AudioStreamPlayer" parent="."]
+process_mode = 3
+stream = ExtResource("7_p3rdp")
+bus = &"Music"
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

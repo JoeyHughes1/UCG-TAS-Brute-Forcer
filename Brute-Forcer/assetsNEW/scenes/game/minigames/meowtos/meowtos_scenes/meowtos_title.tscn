@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://dosfg8jxannoa"]
+
+[ext_resource type="AudioStream" uid="uid://clowwmjtd374j" path="res://assetsNEW/sounds/minigame/sfxMeowtos/sfxCredit.ogg" id="1_8ejw7"]
+[ext_resource type="AudioStream" uid="uid://hrtgt07f62rn" path="res://assetsNEW/sounds/minigame/sfxMeowtos/sfxOSTAttract.ogg" id="1_jli1g"]
+[ext_resource type="Script" uid="uid://cn8be8mh3rqfe" path="res://assetsNEW/scenes/game/minigames/meowtos/meowtos_scenes/meowtos_title.gd" id="1_wj55b"]
+[ext_resource type="Texture2D" uid="uid://dq8dgmkcfd7tt" path="res://assetsNEW/graphics/minigames/meowtos/title.png" id="3_67s76"]
+[ext_resource type="FontFile" uid="uid://ctfksye0kw1g6" path="res://assetsNEW/fonts/novem___.ttf" id="4_j28cx"]
+
+[node name="MeowtosTitle" type="Node2D"]
+script = ExtResource("1_wj55b")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="title" type="Sprite2D" parent="."]
+position = Vector2(512, 96)
+scale = Vector2(0.987654, 0.977099)
+texture = ExtResource("3_67s76")
+
+[node name="howtoplay" type="Node2D" parent="."]
+
+[node name="credit" type="Label" parent="."]
+offset_left = 384.0
+offset_top = 448.0
+offset_right = 640.0
+offset_bottom = 480.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_j28cx")
+theme_override_font_sizes/font_size = 20
+text = "Credits 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="musTitleTheme" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("1_jli1g")
+bus = &"Sound"
+
+[node name="sfxStart" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("1_8ejw7")
+bus = &"Sound"
+
+[connection signal="finished" from="Sounds/sfxStart" to="." method="_on_sfx_start_finished"]

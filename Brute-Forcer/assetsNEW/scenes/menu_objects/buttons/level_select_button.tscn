@@ -1,0 +1,130 @@
+[gd_scene load_steps=14 format=3 uid="uid://bnq0mfm6mkpo"]
+
+[ext_resource type="Theme" uid="uid://crjv5fv10tx15" path="res://assetsNEW/graphics/themes/button_1.tres" id="1_cm5np"]
+[ext_resource type="FontFile" uid="uid://byi3u2fpwlxph" path="res://assetsNEW/fonts/Square 721 Extended Bold.otf" id="1_pcx5m"]
+[ext_resource type="Texture2D" uid="uid://h8sxxw5c6y" path="res://assetsNEW/graphics/menu/icon_lock.png" id="3_55aif"]
+[ext_resource type="Script" uid="uid://pthpjebbfmou" path="res://assetsNEW/scenes/menu_objects/buttons/level_select_button.gd" id="3_n6h7k"]
+[ext_resource type="PackedScene" uid="uid://cibao28efuu6s" path="res://assetsNEW/scenes/menu_objects/buttons/prism.tscn" id="4_3vvn1"]
+[ext_resource type="Shader" uid="uid://csk8vh8ji8jsj" path="res://assetsNEW/scenes/menu_objects/buttons/blackout.gdshader" id="5_14sb3"]
+[ext_resource type="Texture2D" uid="uid://d1lnyovffqiun" path="res://assetsNEW/graphics/HUD/peak_sparkle.png" id="7_2bvpc"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_afwhf"]
+resource_local_to_scene = true
+shader = ExtResource("5_14sb3")
+shader_parameter/blacked_out = false
+shader_parameter/mixed = false
+shader_parameter/color = Color(0.12, 0.12, 0.12, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sjctd"]
+resource_local_to_scene = true
+shader = ExtResource("5_14sb3")
+shader_parameter/blacked_out = false
+shader_parameter/mixed = false
+shader_parameter/color = Color(0.12, 0.12, 0.12, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_laduj"]
+resource_local_to_scene = true
+shader = ExtResource("5_14sb3")
+shader_parameter/blacked_out = false
+shader_parameter/mixed = false
+shader_parameter/color = Color(0.12, 0.12, 0.12, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jclu3"]
+resource_local_to_scene = true
+shader = ExtResource("5_14sb3")
+shader_parameter/blacked_out = false
+shader_parameter/mixed = false
+shader_parameter/color = Color(0.12, 0.12, 0.12, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7urkh"]
+resource_local_to_scene = true
+shader = ExtResource("5_14sb3")
+shader_parameter/blacked_out = false
+shader_parameter/mixed = false
+shader_parameter/color = Color(0.12, 0.12, 0.12, 1)
+
+[sub_resource type="Curve" id="Curve_iur84"]
+_data = [Vector2(0, 0), 0.0, 2.0, 0, 1, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -2.0, 0.0, 1, 0]
+point_count = 3
+
+[node name="LevelSelectButton" type="Button" node_paths=PackedStringArray("level_num", "prisms", "locked", "peak_sparkles")]
+custom_minimum_size = Vector2(64, 64)
+offset_right = 64.0
+offset_bottom = 64.0
+mouse_filter = 1
+theme = ExtResource("1_cm5np")
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("1_pcx5m")
+theme_override_font_sizes/font_size = 25
+alignment = 0
+script = ExtResource("3_n6h7k")
+level_num = NodePath("LevelNum")
+prisms = NodePath("Prisms")
+locked = NodePath("Locked")
+peak_sparkles = NodePath("PeakSparkles")
+peaked_modulate = Color(1, 0.945833, 0.35, 1)
+
+[node name="LevelNum" type="Label" parent="."]
+layout_mode = 0
+offset_top = 9.0
+offset_right = 64.0
+offset_bottom = 41.0
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_pcx5m")
+theme_override_font_sizes/font_size = 15
+text = "9-99"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Prisms" type="Node2D" parent="."]
+
+[node name="Prism" parent="Prisms" instance=ExtResource("4_3vvn1")]
+material = SubResource("ShaderMaterial_afwhf")
+position = Vector2(8, 44)
+scale = Vector2(0.65, 0.65)
+
+[node name="Prism2" parent="Prisms" instance=ExtResource("4_3vvn1")]
+material = SubResource("ShaderMaterial_sjctd")
+position = Vector2(20, 52)
+scale = Vector2(0.65, 0.65)
+
+[node name="Prism3" parent="Prisms" instance=ExtResource("4_3vvn1")]
+material = SubResource("ShaderMaterial_laduj")
+position = Vector2(32, 44)
+scale = Vector2(0.65, 0.65)
+
+[node name="Prism4" parent="Prisms" instance=ExtResource("4_3vvn1")]
+material = SubResource("ShaderMaterial_jclu3")
+position = Vector2(44, 52)
+scale = Vector2(0.65, 0.65)
+
+[node name="Prism5" parent="Prisms" instance=ExtResource("4_3vvn1")]
+material = SubResource("ShaderMaterial_7urkh")
+position = Vector2(56, 44)
+scale = Vector2(0.65, 0.65)
+
+[node name="Locked" type="Node2D" parent="."]
+visible = false
+z_index = 10
+
+[node name="Lock" type="Sprite2D" parent="Locked"]
+position = Vector2(32, 32)
+scale = Vector2(0.349188, 0.361379)
+texture = ExtResource("3_55aif")
+
+[node name="PeakSparkles" type="CPUParticles2D" parent="."]
+position = Vector2(32, 32)
+emitting = false
+amount = 1
+texture = ExtResource("7_2bvpc")
+lifetime = 0.75
+emission_shape = 3
+emission_rect_extents = Vector2(32, 32)
+gravity = Vector2(0, 0)
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_iur84")
+color = Color(1, 0.98, 0.76, 1)

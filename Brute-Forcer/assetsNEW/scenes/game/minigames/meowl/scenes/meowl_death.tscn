@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2bvw1lupq8x2"]
+
+[ext_resource type="Script" uid="uid://c7ey2y5pgwu1l" path="res://assetsNEW/scenes/game/minigames/meowl/scenes/meowl_death.gd" id="1_6yia0"]
+[ext_resource type="Texture2D" uid="uid://ckhwh7s0t2716" path="res://assetsNEW/graphics/minigames/meowl/meowl_og_monochrome.png" id="2_k13m5"]
+
+[node name="MeowlDeath" type="Node2D"]
+script = ExtResource("1_6yia0")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="Meowl" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(600, 328)
+scale = Vector2(0.829942, 0.727388)
+texture = ExtResource("2_k13m5")

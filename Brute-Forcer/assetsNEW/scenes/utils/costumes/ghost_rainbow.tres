@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=8 format=3 uid="uid://ckbqfsip8d30u"]
+
+[ext_resource type="Texture2D" uid="uid://bu4dwr7l6pwcv" path="res://assetsNEW/graphics/player/costume_uncanny.png" id="1_1ihpy"]
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="2_cjjfs"]
+[ext_resource type="Shader" uid="uid://bn45b554osq7o" path="res://assetsNEW/graphics/shaders/rainbow_fuckery.gdshader" id="2_jqfnn"]
+[ext_resource type="AudioStream" uid="uid://bsxx085a8pdtt" path="res://assetsNEW/sounds/ghost/defaultJumpscare.ogg" id="3_1ihpy"]
+
+[sub_resource type="Gradient" id="Gradient_je0cr"]
+interpolation_mode = 2
+interpolation_color_space = 2
+offsets = PackedFloat32Array(0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1)
+colors = PackedColorArray(1, 0.502698, 0.700648, 1, 1, 0.54529, 0.432223, 1, 1, 0.560978, 0.218967, 1, 0.983301, 0.843603, 0.27307, 1, 0.46256, 0.98, 0.2744, 1, 0.2744, 0.70952, 0.98, 1, 0.45144, 0.3564, 0.99, 1, 0.767902, 0.339243, 1, 1, 1, 0.501961, 0.701961, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ggyff"]
+gradient = SubResource("Gradient_je0cr")
+width = 64
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w0w35"]
+shader = ExtResource("2_jqfnn")
+shader_parameter/scroll_speed = 0.5
+shader_parameter/gradient = SubResource("GradientTexture1D_ggyff")
+
+[resource]
+script = ExtResource("2_cjjfs")
+name = "UNLOCK_costume_rainbow_ghost"
+graphic = ExtResource("1_1ihpy")
+material = SubResource("ShaderMaterial_w0w35")
+sound = ExtResource("3_1ihpy")
+ghost_costume = &"uncanny"

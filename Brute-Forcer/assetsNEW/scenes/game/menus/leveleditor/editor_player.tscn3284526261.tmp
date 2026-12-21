@@ -1,0 +1,268 @@
+[gd_scene load_steps=25 format=3 uid="uid://n75sg8wc4lxq"]
+
+[ext_resource type="Script" uid="uid://b8hskvpsiq7gi" path="res://assetsNEW/scenes/game/menus/leveleditor/editor_player.gd" id="1_2jx88"]
+[ext_resource type="FontFile" uid="uid://bel3uqkt55264" path="res://assetsNEW/fonts/yoshisst.ttf" id="2_bht4y"]
+[ext_resource type="Shader" uid="uid://dmbrwrubpjdp0" path="res://assetsNEW/graphics/shaders/earthbound.gdshader" id="2_kg0nm"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="2_mrokj"]
+[ext_resource type="Texture2D" uid="uid://dmenhq4hggo4c" path="res://assetsNEW/graphics/stage/deco/W1/floor_editor.png" id="3_kg0nm"]
+[ext_resource type="PackedScene" uid="uid://ba3f1x135kcyv" path="res://assetsNEW/scenes/menu_objects/buttons/main_menu_button.tscn" id="5_1vu1t"]
+[ext_resource type="Theme" uid="uid://cp1wf13dk1bj5" path="res://assetsNEW/scenes/game/menus/leveleditor/editorTheme.tres" id="6_1jd7b"]
+[ext_resource type="FontFile" uid="uid://bo3wtasr7gjdr" path="res://assetsNEW/fonts/CherryCreamSoda.ttf" id="6_8iyhc"]
+[ext_resource type="Script" uid="uid://c31snn5dw3sdp" path="res://assetsNEW/scenes/menu_objects/buttons/levelButton.gd" id="7_dcm7j"]
+[ext_resource type="Texture2D" uid="uid://doysfyt0ulu1h" path="res://assetsNEW/graphics/menu/main_menu/icon_main_extra.png" id="8_1jd7b"]
+[ext_resource type="FontFile" uid="uid://ut6pykptcdlj" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="8_mjhk4"]
+[ext_resource type="FontFile" uid="uid://bayy88gke8rk2" path="res://assetsNEW/fonts/SuperBubble-Rpaj3.ttf" id="10_e25au"]
+[ext_resource type="Texture2D" uid="uid://cmxsq6jjvafcm" path="res://assetsNEW/graphics/editor/norank.png" id="12_1yl8l"]
+[ext_resource type="Script" uid="uid://c78etigcjew41" path="res://assetsNEW/scenes/game/menus/leveleditor/sub_level.gd" id="12_u4ylc"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="13_1yl8l"]
+[ext_resource type="Texture2D" uid="uid://bof3fw2ra7fe8" path="res://assetsNEW/graphics/menu/level_select_button.png" id="14_whq8r"]
+[ext_resource type="Texture2D" uid="uid://cqxrnsoeff5ip" path="res://assetsNEW/graphics/menu/level_select_button_pressed.png" id="15_u4ylc"]
+[ext_resource type="FontFile" uid="uid://d2lt34t0wpe25" path="res://assetsNEW/fonts/Omnes Pro Bold.otf" id="16_dcm7j"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_niajq"]
+shader = ExtResource("2_kg0nm")
+shader_parameter/snes_transparency = false
+shader_parameter/gba_transparency = true
+shader_parameter/horizontal_scan_line = false
+shader_parameter/vertical_scan_line = false
+shader_parameter/enable_palette_cycling = false
+shader_parameter/sprite_scroll_direction = Vector2(0, 0)
+shader_parameter/sprite_scroll_speed = 0.01
+shader_parameter/gba_transparency_scroll_direction = Vector2(0, 0)
+shader_parameter/gba_transparency_scroll_speed = 0.01
+shader_parameter/gba_transparency_value = 0.5
+shader_parameter/horizontal_wave_amplitude = 1.0
+shader_parameter/horizontal_wave_frequency = 2.0
+shader_parameter/horizontal_wave_speed = 0.06
+shader_parameter/vertical_wave_amplitude = 0.01
+shader_parameter/vertical_wave_frequency = 0.01
+shader_parameter/vertical_wave_speed = 1.0
+shader_parameter/horizontal_deform_amplitude = 0.0
+shader_parameter/horizontal_deform_frequency = 0.0
+shader_parameter/horizontal_deform_speed = 1.0
+shader_parameter/vertical_deform_amplitude = 0.0
+shader_parameter/vertical_deform_frequency = 0.0
+shader_parameter/vertical_deform_speed = 1.0
+shader_parameter/width = 0.0
+shader_parameter/height = 0.0
+shader_parameter/palette_cycling_speed = 0.1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1yl8l"]
+bg_color = Color(0, 0, 0, 0.517647)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dcm7j"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+expand_margin_left = 4.0
+expand_margin_right = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t3sdq"]
+bg_color = Color(0.741385, 0.741385, 0.741385, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.122252, 0.122252, 0.122252, 1)
+expand_margin_left = 4.0
+expand_margin_right = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mjhk4"]
+bg_color = Color(0.54099, 0.54099, 0.54099, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 4.0
+expand_margin_right = 4.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_t3sdq"]
+font = ExtResource("13_1yl8l")
+font_size = 8
+outline_size = 2
+outline_color = Color(0, 0, 0, 1)
+
+[node name="editorPlayer" type="Node2D"]
+script = ExtResource("1_2jx88")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_niajq")
+offset_left = 256.0
+offset_right = 1280.0
+offset_bottom = 1024.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_kg0nm")
+stretch_mode = 1
+
+[node name="Label" type="Label" parent="."]
+offset_left = 400.0
+offset_top = 8.0
+offset_right = 752.0
+offset_bottom = 41.0
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_bht4y")
+theme_override_font_sizes/font_size = 24
+text = "MENU_EditorPlayer"
+horizontal_alignment = 2
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ReferenceRect" type="ReferenceRect" parent="."]
+offset_left = 256.0
+offset_right = 768.0
+offset_bottom = 512.0
+border_width = 4.0
+metadata/_edit_lock_ = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+clip_children = 1
+custom_minimum_size = Vector2(0, 120)
+offset_left = 272.0
+offset_top = 48.0
+offset_right = 752.0
+offset_bottom = 504.0
+theme = ExtResource("6_1jd7b")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer"]
+visible = false
+custom_minimum_size = Vector2(0, 148)
+layout_mode = 2
+
+[node name="levelButton" parent="ScrollContainer/VBoxContainer/Control" instance=ExtResource("5_1vu1t")]
+layout_mode = 2
+offset_top = 4.0
+offset_right = 472.0
+offset_bottom = 144.0
+script = ExtResource("7_dcm7j")
+
+[node name="Sprite2D" parent="ScrollContainer/VBoxContainer/Control/levelButton" index="0"]
+position = Vector2(32, 28)
+texture = ExtResource("8_1jd7b")
+
+[node name="Text" parent="ScrollContainer/VBoxContainer/Control/levelButton" index="1"]
+offset_left = 64.0
+offset_top = 1.0
+offset_right = 352.0
+offset_bottom = 25.0
+text = "Untitled"
+
+[node name="Subtext" parent="ScrollContainer/VBoxContainer/Control/levelButton" index="2"]
+visible = false
+offset_left = 64.0
+offset_top = 24.0
+offset_right = 448.0
+text = ""
+clip_text = true
+
+[node name="Panel" type="Panel" parent="ScrollContainer/VBoxContainer/Control/levelButton"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 28.0
+offset_right = 448.0
+offset_bottom = 92.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1yl8l")
+
+[node name="Desc" type="RichTextLabel" parent="ScrollContainer/VBoxContainer/Control/levelButton"]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 28.0
+offset_right = 445.0
+offset_bottom = 92.0
+mouse_filter = 2
+theme = ExtResource("6_1jd7b")
+theme_override_constants/outline_size = 2
+theme_override_fonts/normal_font = ExtResource("8_mjhk4")
+theme_override_font_sizes/normal_font_size = 12
+bbcode_enabled = true
+text = "No description."
+
+[node name="Author" type="Label" parent="ScrollContainer/VBoxContainer/Control/levelButton"]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 4.0
+offset_right = 464.0
+offset_bottom = 36.0
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_8iyhc")
+theme_override_font_sizes/font_size = 10
+text = "by "
+horizontal_alignment = 2
+autowrap_mode = 3
+
+[node name="levelsPicker" type="HBoxContainer" parent="ScrollContainer/VBoxContainer/Control"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 101.0
+offset_right = 464.0
+offset_bottom = 141.0
+mouse_filter = 2
+theme = ExtResource("6_1jd7b")
+
+[node name="subLevel" type="Button" parent="ScrollContainer/VBoxContainer/Control/levelsPicker"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("10_e25au")
+theme_override_styles/focus = SubResource("StyleBoxFlat_dcm7j")
+theme_override_styles/hover = SubResource("StyleBoxFlat_t3sdq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mjhk4")
+theme_override_styles/normal = SubResource("StyleBoxFlat_mjhk4")
+text = "1-1"
+icon = ExtResource("12_1yl8l")
+script = ExtResource("12_u4ylc")
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/Control/levelsPicker/subLevel"]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 27.0
+offset_right = 61.0
+offset_bottom = 39.0
+text = "Score: 0"
+label_settings = SubResource("LabelSettings_t3sdq")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("2_mrokj")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 26
+
+[node name="LevelStart" type="TextureButton" parent="."]
+visible = false
+offset_left = 696.0
+offset_top = 440.0
+offset_right = 760.0
+offset_bottom = 504.0
+texture_normal = ExtResource("14_whq8r")
+texture_pressed = ExtResource("15_u4ylc")
+
+[node name="Label" type="Label" parent="LevelStart"]
+layout_mode = 0
+offset_left = -16.0
+offset_right = 80.0
+offset_bottom = 56.0
+theme_override_fonts/font = ExtResource("16_dcm7j")
+theme_override_font_sizes/font_size = 20
+text = "GO!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[editable path="ScrollContainer/VBoxContainer/Control/levelButton"]

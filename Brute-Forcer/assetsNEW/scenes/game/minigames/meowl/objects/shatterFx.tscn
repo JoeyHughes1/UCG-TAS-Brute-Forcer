@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3 uid="uid://bbe4i2kji0620"]
+
+[ext_resource type="Texture2D" uid="uid://wt44prgalbvh" path="res://assetsNEW/graphics/minigames/meowl/beer_bottle.png" id="1_h0b67"]
+[ext_resource type="Script" uid="uid://c30o6jtmgqgvj" path="res://assetsNEW/scenes/game/minigames/meowl/objects/shatter_fx.gd" id="2_8sy3b"]
+[ext_resource type="AudioStream" uid="uid://clb8jos4mr2cu" path="res://assetsNEW/sounds/minigame/meowl_break.ogg" id="3_5kopm"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_8sy3b"]
+particles_animation = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 4
+particles_anim_loop = false
+
+[sub_resource type="Curve" id="Curve_5kopm"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.769231, 0.637908), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_b5052"]
+curve = SubResource("Curve_5kopm")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_gn5c7"]
+lifetime_randomness = 0.74
+particle_flag_disable_z = true
+angle_min = -194.4
+angle_max = 176.3
+initial_velocity_min = 34.25
+initial_velocity_max = 265.3
+gravity = Vector3(0, 98, 0)
+scale_min = 0.26
+scale_max = 0.6
+scale_curve = SubResource("CurveTexture_b5052")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_b5052"]
+random_pitch = 1.4
+streams_count = 1
+stream_0/stream = ExtResource("3_5kopm")
+
+[node name="ShatterFx" type="GPUParticles2D"]
+material = SubResource("CanvasItemMaterial_8sy3b")
+emitting = false
+texture = ExtResource("1_h0b67")
+lifetime = 2.0
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_gn5c7")
+script = ExtResource("2_8sy3b")
+
+[node name="sfx_break" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_b5052")
+volume_db = -2.5
+pitch_scale = 1.6
+bus = &"Sound"
+
+[connection signal="finished" from="." to="." method="_on_finished"]

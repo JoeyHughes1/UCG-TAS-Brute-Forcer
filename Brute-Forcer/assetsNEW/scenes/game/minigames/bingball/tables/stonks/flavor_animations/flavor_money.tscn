@@ -1,0 +1,104 @@
+[gd_scene load_steps=8 format=3 uid="uid://ydbr877l658u"]
+
+[ext_resource type="Texture2D" uid="uid://cak5c5oms1jre" path="res://assetsNEW/graphics/gimmicks/coaster_money_warning.png" id="1_idoo2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1vc2"]
+atlas = ExtResource("1_idoo2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ulnu"]
+atlas = ExtResource("1_idoo2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6b6pf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b1vc2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ulnu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_an63q"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Scrolled:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_osh1u"]
+resource_name = "scroll"
+length = 0.5
+loop_mode = 1
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Scrolled:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-16, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_egphv"]
+_data = {
+&"RESET": SubResource("Animation_an63q"),
+&"scroll": SubResource("Animation_osh1u")
+}
+
+[node name="Money" type="Node2D"]
+
+[node name="Reference" type="ColorRect" parent="."]
+visible = false
+offset_right = 48.0
+offset_bottom = 20.0
+metadata/_edit_lock_ = true
+
+[node name="Scrolled" type="Node2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Scrolled"]
+position = Vector2(9, 10)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_6b6pf")
+autoplay = "default"
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="Scrolled"]
+position = Vector2(25, 10)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_6b6pf")
+autoplay = "default"
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="Scrolled"]
+position = Vector2(41, 10)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_6b6pf")
+autoplay = "default"
+
+[node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="Scrolled"]
+position = Vector2(57, 10)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_6b6pf")
+autoplay = "default"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_egphv")
+}
+autoplay = "scroll"

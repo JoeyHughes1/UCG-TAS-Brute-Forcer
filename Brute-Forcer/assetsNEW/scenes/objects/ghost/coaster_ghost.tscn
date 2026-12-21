@@ -1,0 +1,96 @@
+[gd_scene load_steps=11 format=3 uid="uid://08vv3rni7plr"]
+
+[ext_resource type="Script" uid="uid://c2m1sofivmphn" path="res://assetsNEW/scenes/objects/ghost/ghost.gd" id="1_sl4as"]
+[ext_resource type="Texture2D" uid="uid://bu4dwr7l6pwcv" path="res://assetsNEW/graphics/player/costume_uncanny.png" id="2_6br78"]
+[ext_resource type="Texture2D" uid="uid://dv74muuqfeiy0" path="res://assetsNEW/graphics/HUD/r_uncanny.png" id="3_6hhqq"]
+[ext_resource type="AudioStream" uid="uid://yabij81vkxx5" path="res://assetsNEW/sounds/menu/presenting_sweep.ogg" id="4_bxf1s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6lof2"]
+radius = 16.2788
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8j3li"]
+radius = 4.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rsk6a"]
+radius = 24.0
+
+[sub_resource type="Curve" id="Curve_g24ns"]
+_data = [Vector2(0, 0.5), 0.0, 0.0, 0, 0, Vector2(1, 0), -2.01542, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_g24ns"]
+width = 32
+curve = SubResource("Curve_g24ns")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_v1wdp"]
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(16, 0, 0)
+angle_min = 1.07288e-05
+angle_max = 360.0
+spread = 180.0
+initial_velocity_min = 9.5
+initial_velocity_max = 14.5
+gravity = Vector3(0, 0, 0)
+scale_min = 0.01
+scale_max = 0.01
+scale_curve = SubResource("CurveTexture_g24ns")
+
+[node name="Ghost" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_sl4as")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.064, 0.064)
+texture = ExtResource("2_6br78")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_6lof2")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("CircleShape2D_8j3li")
+debug_color = Color(0.751513, 0.458596, 1.92523e-07, 0.42)
+
+[node name="GrazeDetector" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GrazeDetector"]
+shape = SubResource("CircleShape2D_rsk6a")
+debug_color = Color(0.751513, 0.458596, 1.92523e-07, 0.42)
+
+[node name="OffscreenIndicator" type="Node2D" parent="."]
+visible = false
+z_index = 100
+
+[node name="Sprite" type="Sprite2D" parent="OffscreenIndicator"]
+scale = Vector2(0.032, 0.032)
+texture = ExtResource("2_6br78")
+
+[node name="Arrow" type="Polygon2D" parent="OffscreenIndicator"]
+color = Color(1, 0, 0, 1)
+polygon = PackedVector2Array(9, -3, 10, 0, 9, 3, 14, 0)
+
+[node name="GrazeParticles" type="GPUParticles2D" parent="."]
+unique_name_in_owner = true
+emitting = false
+amount = 16
+texture = ExtResource("3_6hhqq")
+lifetime = 0.75
+process_material = SubResource("ParticleProcessMaterial_v1wdp")
+
+[node name="GrazeSound" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("4_bxf1s")
+volume_db = -10.0
+pitch_scale = 2.0
+bus = &"Sound"
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
+[connection signal="body_entered" from="GrazeDetector" to="." method="_on_graze_detector_body_entered"]
+[connection signal="body_exited" from="GrazeDetector" to="." method="_on_graze_detector_body_exited"]

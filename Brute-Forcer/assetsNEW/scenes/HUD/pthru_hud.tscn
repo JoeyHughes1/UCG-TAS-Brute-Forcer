@@ -1,0 +1,171 @@
+[gd_scene load_steps=18 format=3 uid="uid://btldeni7oupaw"]
+
+[ext_resource type="Script" uid="uid://dn03k31h6wodi" path="res://assetsNEW/scenes/HUD/pthru_hud.gd" id="1_bnqpk"]
+[ext_resource type="FontFile" uid="uid://b81yjagt2wxnx" path="res://assetsNEW/fonts/Omnes Pro Bold.otf" id="2_61ubh"]
+[ext_resource type="Texture2D" uid="uid://cm56tgnrryitb" path="res://assetsNEW/graphics/menu/prism.png" id="3_n1oji"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="4_h2f1x"]
+[ext_resource type="FontFile" uid="uid://cep5kfn2ih83v" path="res://assetsNEW/fonts/impact.ttf" id="5_m70js"]
+[ext_resource type="FontFile" uid="uid://byi3u2fpwlxph" path="res://assetsNEW/fonts/Square 721 Extended Bold.otf" id="6_50ty8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vkee"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_284mv"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nutr"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rp3an"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7jcbk"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6aajl"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7wt5"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rsb1o"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7gmu"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqkpj"]
+atlas = ExtResource("3_n1oji")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j5ajr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7vkee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_284mv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3nutr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rp3an")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7jcbk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6aajl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7wt5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rsb1o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r7gmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nqkpj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="PthruHUD" type="CanvasLayer"]
+process_mode = 3
+layer = 6
+script = ExtResource("1_bnqpk")
+
+[node name="TotalScoreHeader" type="Label" parent="."]
+offset_top = 144.0
+offset_right = 48.0
+offset_bottom = 168.0
+theme_override_constants/line_spacing = -2
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_61ubh")
+theme_override_font_sizes/font_size = 10
+text = "GAME_TotalScore"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="TotalScore" type="RichTextLabel" parent="."]
+offset_left = 40.0
+offset_top = 136.0
+offset_right = 184.0
+offset_bottom = 176.0
+theme_override_constants/outline_size = 4
+theme_override_fonts/normal_font = ExtResource("2_61ubh")
+theme_override_font_sizes/normal_font_size = 22
+bbcode_enabled = true
+text = "[wave connected=0]100000 !"
+scroll_active = false
+vertical_alignment = 1
+
+[node name="TestMode" type="RichTextLabel" parent="."]
+visible = false
+offset_left = 40.0
+offset_top = 112.0
+offset_right = 184.0
+offset_bottom = 152.0
+theme_override_colors/default_color = Color(1, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/normal_font = ExtResource("5_m70js")
+theme_override_font_sizes/normal_font_size = 22
+bbcode_enabled = true
+text = "[pulse]Test Mode!"
+vertical_alignment = 1
+
+[node name="Prism" type="AnimatedSprite2D" parent="."]
+position = Vector2(192, 152)
+sprite_frames = SubResource("SpriteFrames_j5ajr")
+autoplay = "default"
+
+[node name="TotalPrisms" type="Label" parent="."]
+offset_left = 200.0
+offset_top = 144.0
+offset_right = 240.0
+offset_bottom = 168.0
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("4_h2f1x")
+theme_override_font_sizes/font_size = 15
+text = "999"
+horizontal_alignment = 1
+
+[node name="Resets" type="Label" parent="."]
+offset_left = 184.0
+offset_top = 384.0
+offset_right = 248.0
+offset_bottom = 416.0
+theme_override_colors/font_color = Color(1, 0.35, 0.458334, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("5_m70js")
+theme_override_font_sizes/font_size = 20
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TotalTime" type="Label" parent="."]
+offset_top = 492.0
+offset_right = 256.0
+offset_bottom = 512.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("6_50ty8")
+text = "00:00:00.00"
+vertical_alignment = 1

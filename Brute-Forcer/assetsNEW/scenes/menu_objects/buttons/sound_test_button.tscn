@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3 uid="uid://qred378pxvy8"]
+
+[ext_resource type="Script" uid="uid://cloty1jag368u" path="res://assetsNEW/scenes/menu_objects/buttons/sound_test_button.gd" id="1_xdu0j"]
+[ext_resource type="FontFile" uid="uid://c27pecmqdqiop" path="res://assetsNEW/fonts/Thunderman.ttf" id="2_sc27g"]
+[ext_resource type="Texture2D" uid="uid://bopf1c46ajti2" path="res://assetsNEW/graphics/menu/extras/sound_test_play_normal.png" id="3_ifhoa"]
+[ext_resource type="Texture2D" uid="uid://bhn1j6tuyaxki" path="res://assetsNEW/graphics/menu/extras/sound_test_play_pressed.png" id="4_cm8pi"]
+
+[node name="SoundTestButton" type="Control" node_paths=PackedStringArray("label", "button")]
+custom_minimum_size = Vector2(256, 96)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 256.0
+offset_bottom = 96.0
+script = ExtResource("1_xdu0j")
+label = NodePath("Label")
+button = NodePath("Button")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_right = 192.0
+offset_bottom = 96.0
+theme_override_fonts/font = ExtResource("2_sc27g")
+theme_override_font_sizes/font_size = 15
+text = "Text"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Button" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 16.0
+offset_right = 248.0
+offset_bottom = 80.0
+texture_normal = ExtResource("3_ifhoa")
+texture_pressed = ExtResource("4_cm8pi")

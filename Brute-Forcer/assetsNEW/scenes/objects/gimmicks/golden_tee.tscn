@@ -1,0 +1,385 @@
+[gd_scene load_steps=15 format=3 uid="uid://d2e3kd2i3naf6"]
+
+[ext_resource type="Script" uid="uid://dof3cp12h2rso" path="res://assetsNEW/scenes/objects/gimmicks/golden_tee.gd" id="1_a58o1"]
+[ext_resource type="Texture2D" uid="uid://ybeo1kno0wg5" path="res://assetsNEW/graphics/stage/deco/W5/golden_tee.png" id="1_jbhdt"]
+[ext_resource type="Texture2D" uid="uid://d1lnyovffqiun" path="res://assetsNEW/graphics/HUD/peak_sparkle.png" id="2_a58o1"]
+[ext_resource type="AudioStream" uid="uid://bouyu2sb7d7tl" path="res://assetsNEW/music/musVictory.ogg" id="2_jlstj"]
+[ext_resource type="AudioStream" uid="uid://khtufb7vmaod" path="res://assetsNEW/sounds/gimmicks/golden_club_thwack.ogg" id="3_ly2gu"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="4_mj48l"]
+[ext_resource type="Texture2D" uid="uid://q6kxc6w14c8j" path="res://assetsNEW/graphics/stage/deco/W5/golden_club.png" id="5_620ce"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="7_ly2gu"]
+[ext_resource type="AudioStream" uid="uid://e7gm10shjhg5" path="res://assetsNEW/sounds/player/wallBump.ogg" id="8_ly2gu"]
+
+[sub_resource type="Animation" id="Animation_620ce"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pivot/AnimatedPos:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -32)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pivot:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("FakePlayer:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.064, 0.064)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:_animation_ratio")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".:_player_velocity")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SubViewportContainer/SubViewport/Club:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.799361, 0.324631, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("CanvasLayer/ColorRect:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Music:playing")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("ClubHit:playing")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_mj48l"]
+resource_name = "attract"
+length = 20.0
+step = 0.1
+capture_included = true
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pivot/AnimatedPos:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 12),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -32), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pivot:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 12),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 100.531]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("FakePlayer:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 12, 18, 18.6, 19),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.064, 0.064), Vector2(0.048, 0.048), Vector2(0.048, 0.048), Vector2(0.048, 0.048), Vector2(1.2, 1.2)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:_animation_ratio")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".:_player_velocity")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 2,
+"values": [Vector2(0, 0)]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(19.5),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_win_level"
+}]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SubViewportContainer/SubViewport/Club:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(18.25, 18.75),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(2.34223, 0, 0), Vector3(-0.799361, 0.324631, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("CanvasLayer/ColorRect:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(18.6, 19),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Music:playing")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("ClubHit:playing")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(18.6),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dnhpd"]
+_data = {
+&"RESET": SubResource("Animation_620ce"),
+&"attract": SubResource("Animation_mj48l")
+}
+
+[sub_resource type="Curve" id="Curve_6wdnu"]
+_data = [Vector2(0, 0), 0.0, 2.0, 0, 1, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -2.0, 0.0, 1, 0]
+point_count = 3
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_w8ksv"]
+radius = 40.0
+
+[node name="GoldenTee" type="Area2D" node_paths=PackedStringArray("_anims", "_fake_player", "_animated_pos", "_music", "_skipping")]
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+script = ExtResource("1_a58o1")
+_anims = NodePath("AnimationPlayer")
+_fake_player = NodePath("FakePlayer")
+_animated_pos = NodePath("Pivot/AnimatedPos")
+_music = NodePath("Music")
+_skipping = NodePath("CanvasLayer/Skipping")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_dnhpd")
+}
+
+[node name="Tee" type="Sprite2D" parent="."]
+position = Vector2(0, 8)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_jbhdt")
+offset = Vector2(0, 2)
+
+[node name="PeakSparkles" type="CPUParticles2D" parent="."]
+position = Vector2(0, 7)
+amount = 2
+texture = ExtResource("2_a58o1")
+lifetime = 0.75
+emission_shape = 3
+emission_rect_extents = Vector2(8, 16)
+gravity = Vector2(0, 0)
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_min = 0.5
+scale_amount_max = 1.5
+scale_amount_curve = SubResource("Curve_6wdnu")
+color = Color(1, 0.98, 0.76, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_w8ksv")
+
+[node name="FakePlayer" type="Sprite2D" parent="."]
+visible = false
+z_index = 1
+scale = Vector2(0.064, 0.064)
+texture = ExtResource("4_mj48l")
+
+[node name="Pivot" type="Node2D" parent="."]
+
+[node name="AnimatedPos" type="Marker2D" parent="Pivot"]
+position = Vector2(0, -32)
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="."]
+offset_left = -256.0
+offset_top = -256.0
+offset_right = 256.0
+offset_bottom = 128.0
+stretch = true
+stretch_shrink = 2
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer"]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(256, 192)
+render_target_update_mode = 4
+
+[node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.40043)
+
+[node name="Club" type="Node3D" parent="SubViewportContainer/SubViewport"]
+transform = Transform3D(0.947768, -0.228665, 0.222367, 0, 0.697165, 0.716911, -0.318959, -0.679465, 0.660751, 1.638, 1.99, 0.136)
+
+[node name="Sprite3D" type="Sprite3D" parent="SubViewportContainer/SubViewport/Club"]
+offset = Vector2(-100, -128)
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("5_620ce")
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_jlstj")
+bus = &"Music"
+
+[node name="ClubHit" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_ly2gu")
+bus = &"Sound"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(512, 512)
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Skipping" type="Label" parent="CanvasLayer"]
+visible = false
+z_index = 15
+offset_left = 320.0
+offset_top = 480.0
+offset_right = 752.0
+offset_bottom = 512.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("7_ly2gu")
+theme_override_font_sizes/font_size = 18
+text = "GAME_CutsceneFF"
+horizontal_alignment = 2
+
+[node name="sfxLand" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_ly2gu")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

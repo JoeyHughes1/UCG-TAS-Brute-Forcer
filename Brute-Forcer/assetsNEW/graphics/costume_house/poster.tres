@@ -1,0 +1,8 @@
+[gd_resource type="CanvasTexture" load_steps=3 format=3 uid="uid://xt6f10goxtse"]
+
+[ext_resource type="Texture2D" uid="uid://cd2thamrg60on" path="res://assetsNEW/graphics/costume_house/poster_diffuse.png" id="1_aux7u"]
+[ext_resource type="Texture2D" uid="uid://dkks0of46e84l" path="res://assetsNEW/graphics/costume_house/poster_normal.png" id="2_leg1v"]
+
+[resource]
+diffuse_texture = ExtResource("1_aux7u")
+normal_texture = ExtResource("2_leg1v")

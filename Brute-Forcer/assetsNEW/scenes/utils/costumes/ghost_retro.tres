@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=4 format=3 uid="uid://ewrqrb12axl6"]
+
+[ext_resource type="Texture2D" uid="uid://jgu6kvxewloh" path="res://assetsNEW/graphics/player/costume_retro_ghost.png" id="1_14m8n"]
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="2_qs4ym"]
+[ext_resource type="AudioStream" uid="uid://b7merrpr5wjwf" path="res://assetsNEW/sounds/ghost/retroJumpscare.ogg" id="3_14m8n"]
+
+[resource]
+script = ExtResource("2_qs4ym")
+name = "UNLOCK_costume_retro_ghost"
+graphic = ExtResource("1_14m8n")
+sound = ExtResource("3_14m8n")
+ghost_costume = &"uncanny"

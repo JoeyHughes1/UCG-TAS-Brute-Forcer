@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=3 uid="uid://cb1ocktmt3t5p"]
+
+[ext_resource type="Script" uid="uid://blunydipfg1hw" path="res://assetsNEW/scenes/game/minigames/bingball/objects/slingshot.gd" id="1_p4gib"]
+[ext_resource type="Material" uid="uid://0sr5tnxuto6l" path="res://assetsNEW/graphics/minigames/bingball/models/materials/chrome.material" id="2_080g0"]
+[ext_resource type="AudioStream" uid="uid://c56fwbsttppc2" path="res://assetsNEW/sounds/collectibles/key.ogg" id="2_qrcxh"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_p4gib"]
+material = ExtResource("2_080g0")
+top_radius = 0.05
+bottom_radius = 0.05
+height = 1.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_080g0"]
+size = Vector3(1, 0.25, 0.2)
+
+[node name="Slingshot" type="Node3D" node_paths=PackedStringArray("scale_node", "bump_sound_player")]
+script = ExtResource("1_p4gib")
+bump_sound = ExtResource("2_qrcxh")
+scale_node = NodePath("Scale")
+bump_sound_player = NodePath("BumpSound")
+
+[node name="Scale" type="Node3D" parent="."]
+
+[node name="Bar" type="MeshInstance3D" parent="Scale"]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("CylinderMesh_p4gib")
+skeleton = NodePath("../..")
+
+[node name="BallDetector" type="Area3D" parent="Scale"]
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scale/BallDetector"]
+shape = SubResource("BoxShape3D_080g0")
+
+[node name="BumpSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_qrcxh")
+bus = &"Sound"
+
+[connection signal="body_entered" from="Scale/BallDetector" to="." method="_on_ball_detector_body_entered"]

@@ -1,0 +1,6 @@
+name,frames,fps,loops
+roomba_suck,43,20,0
+roomba1,33,60,2
+roomba2,15,60,1
+roomba_spawn,66,30,0
+another_roomba,52,30,2

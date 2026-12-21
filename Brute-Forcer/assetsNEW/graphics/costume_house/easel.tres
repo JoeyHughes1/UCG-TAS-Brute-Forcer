@@ -1,0 +1,8 @@
+[gd_resource type="CanvasTexture" load_steps=3 format=3 uid="uid://baaittt43pvpt"]
+
+[ext_resource type="Texture2D" uid="uid://b0lof2bxl4b50" path="res://assetsNEW/graphics/costume_house/easel_diffuse.png" id="1_r5hrn"]
+[ext_resource type="Texture2D" uid="uid://b4nckmhohi380" path="res://assetsNEW/graphics/costume_house/easel_normal.png" id="2_t7byw"]
+
+[resource]
+diffuse_texture = ExtResource("1_r5hrn")
+normal_texture = ExtResource("2_t7byw")

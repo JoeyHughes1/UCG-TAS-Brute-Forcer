@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3 uid="uid://bwkm60eel61ee"]
+
+[ext_resource type="Texture2D" uid="uid://bla802a7pyha6" path="res://assetsNEW/graphics/minigames/meowl/meowl.png" id="1_ihmgj"]
+[ext_resource type="Script" uid="uid://bu240bwq56lsx" path="res://assetsNEW/scenes/game/minigames/meowl/objects/meowfficer_projectile.gd" id="1_mwm6e"]
+[ext_resource type="Script" uid="uid://cggy4j6njo1gn" path="res://assetsNEW/scenes/objects/ghost/afterimage.gd" id="2_dchf6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dchf6"]
+radius = 16.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mwm6e"]
+radius = 16.0
+
+[node name="MeowfficerProjectile" type="CharacterBody2D"]
+collision_layer = 128
+collision_mask = 0
+script = ExtResource("1_mwm6e")
+afterimageScript = ExtResource("2_dchf6")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(3, 3, 0, 1)
+position = Vector2(-1.90735e-06, -1.43051e-06)
+scale = Vector2(0.106667, 0.133333)
+texture = ExtResource("1_ihmgj")
+hframes = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_dchf6")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("CircleShape2D_mwm6e")
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

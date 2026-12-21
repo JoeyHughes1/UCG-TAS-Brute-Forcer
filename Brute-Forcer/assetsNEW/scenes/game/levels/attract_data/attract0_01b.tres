@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AttractData" load_steps=3 format=3 uid="uid://bana10rk6gtqf"]
+
+[ext_resource type="Script" uid="uid://d4g15foydi3ji" path="res://assetsNEW/scenes/game/levels/attract_data/attract_inputs.gd" id="1_n81qp"]
+[ext_resource type="Script" uid="uid://b7vyaqdu815hj" path="res://assetsNEW/scenes/game/levels/attract_data/attract_data.gd" id="2_dssmo"]
+
+[resource]
+script = ExtResource("2_dssmo")
+world_ID = 0
+level_ID = 0
+inputs = Array[ExtResource("1_n81qp")]([])
+demo_time = 690
+credit = "mbx8_rt"
+metadata/_custom_type_script = "uid://b7vyaqdu815hj"

@@ -1,0 +1,486 @@
+[gd_scene load_steps=48 format=3 uid="uid://n75sg8wc4lxq"]
+
+[ext_resource type="Script" uid="uid://b8hskvpsiq7gi" path="res://assetsNEW/scenes/game/menus/leveleditor/editor_player.gd" id="1_2jx88"]
+[ext_resource type="FontFile" uid="uid://bel3uqkt55264" path="res://assetsNEW/fonts/yoshisst.ttf" id="2_bht4y"]
+[ext_resource type="Texture2D" uid="uid://bb302c5iodtjq" path="res://assetsNEW/graphics/editor/peak.png" id="2_imd4o"]
+[ext_resource type="Shader" uid="uid://dmbrwrubpjdp0" path="res://assetsNEW/graphics/shaders/earthbound.gdshader" id="2_kg0nm"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="2_mrokj"]
+[ext_resource type="Texture2D" uid="uid://nw10j7yd1jnq" path="res://assetsNEW/graphics/editor/swag.png" id="3_g03f4"]
+[ext_resource type="Texture2D" uid="uid://dmenhq4hggo4c" path="res://assetsNEW/graphics/stage/deco/W1/floor_editor.png" id="3_kg0nm"]
+[ext_resource type="Texture2D" uid="uid://bppb2bmyrm3xd" path="res://assetsNEW/graphics/editor/ok.png" id="4_51cuh"]
+[ext_resource type="PackedScene" uid="uid://ba3f1x135kcyv" path="res://assetsNEW/scenes/menu_objects/buttons/main_menu_button.tscn" id="5_1vu1t"]
+[ext_resource type="Texture2D" uid="uid://bdadlnttkjhjp" path="res://assetsNEW/graphics/editor/erm.png" id="5_dgpmu"]
+[ext_resource type="Theme" uid="uid://cp1wf13dk1bj5" path="res://assetsNEW/scenes/game/menus/leveleditor/editorTheme.tres" id="6_1jd7b"]
+[ext_resource type="FontFile" uid="uid://bo3wtasr7gjdr" path="res://assetsNEW/fonts/CherryCreamSoda.ttf" id="6_8iyhc"]
+[ext_resource type="Texture2D" uid="uid://chydkpf0u2ab6" path="res://assetsNEW/graphics/editor/atrocious.png" id="6_j32ru"]
+[ext_resource type="Script" uid="uid://c31snn5dw3sdp" path="res://assetsNEW/scenes/menu_objects/buttons/levelButton.gd" id="7_dcm7j"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="8_mjhk4"]
+[ext_resource type="Texture2D" uid="uid://cmxsq6jjvafcm" path="res://assetsNEW/graphics/editor/norank.png" id="12_1yl8l"]
+[ext_resource type="Script" uid="uid://c78etigcjew41" path="res://assetsNEW/scenes/game/menus/leveleditor/sub_level.gd" id="12_u4ylc"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="13_1yl8l"]
+[ext_resource type="Texture2D" uid="uid://bof3fw2ra7fe8" path="res://assetsNEW/graphics/menu/level_select_button.png" id="14_whq8r"]
+[ext_resource type="Texture2D" uid="uid://bc5gc4bbuid3w" path="res://assetsNEW/graphics/menu/button.png" id="15_51cuh"]
+[ext_resource type="Texture2D" uid="uid://cqxrnsoeff5ip" path="res://assetsNEW/graphics/menu/level_select_button_pressed.png" id="15_u4ylc"]
+[ext_resource type="FontFile" uid="uid://b81yjagt2wxnx" path="res://assetsNEW/fonts/Omnes Pro Bold.otf" id="16_dcm7j"]
+[ext_resource type="Texture2D" uid="uid://c3lhhxvquxc7p" path="res://assetsNEW/graphics/menu/button_focus.png" id="16_dgpmu"]
+[ext_resource type="Texture2D" uid="uid://d36c5qll61oql" path="res://assetsNEW/graphics/menu/scrollbar_handle.png" id="17_j32ru"]
+[ext_resource type="Texture2D" uid="uid://bgsh7vsao7eew" path="res://assetsNEW/graphics/menu/scrollbar.png" id="18_4xo63"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_niajq"]
+shader = ExtResource("2_kg0nm")
+shader_parameter/snes_transparency = false
+shader_parameter/gba_transparency = true
+shader_parameter/horizontal_scan_line = false
+shader_parameter/vertical_scan_line = false
+shader_parameter/enable_palette_cycling = false
+shader_parameter/sprite_scroll_direction = Vector2(0, 0)
+shader_parameter/sprite_scroll_speed = 0.01
+shader_parameter/gba_transparency_scroll_direction = Vector2(0, 0)
+shader_parameter/gba_transparency_scroll_speed = 0.01
+shader_parameter/gba_transparency_value = 0.5
+shader_parameter/horizontal_wave_amplitude = 1.0
+shader_parameter/horizontal_wave_frequency = 2.0
+shader_parameter/horizontal_wave_speed = 0.06
+shader_parameter/vertical_wave_amplitude = 0.01
+shader_parameter/vertical_wave_frequency = 0.01
+shader_parameter/vertical_wave_speed = 1.0
+shader_parameter/horizontal_deform_amplitude = 0.0
+shader_parameter/horizontal_deform_frequency = 0.0
+shader_parameter/horizontal_deform_speed = 1.0
+shader_parameter/vertical_deform_amplitude = 0.0
+shader_parameter/vertical_deform_frequency = 0.0
+shader_parameter/vertical_deform_speed = 1.0
+shader_parameter/width = 0.0
+shader_parameter/height = 0.0
+shader_parameter/palette_cycling_speed = 0.1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1yl8l"]
+bg_color = Color(0, 0, 0, 0.517647)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_esw5i"]
+texture = ExtResource("15_51cuh")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+modulate_color = Color(0.396889, 0.396889, 0.396889, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1tc1p"]
+texture = ExtResource("16_dgpmu")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ypose"]
+texture = ExtResource("15_51cuh")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+modulate_color = Color(1.5, 1.5, 1.5, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dejkn"]
+texture = ExtResource("15_51cuh")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aw4l6"]
+texture = ExtResource("15_51cuh")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+modulate_color = Color(0.74558, 0.74558, 0.74558, 1)
+
+[sub_resource type="ImageTexture" id="ImageTexture_w1hac"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ag42v"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 0.4)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rb65s"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 0.75)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y4s1i"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.75, 0.75, 0.75, 0.75)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u84t6"]
+content_margin_left = 0.0
+content_margin_top = 4.0
+content_margin_right = 0.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x73lk"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 0.75)
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ltgaw"]
+texture = ExtResource("17_j32ru")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_bottom = 2.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+region_rect = Rect2(0, 0, 8, 8)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l1hnj"]
+texture = ExtResource("17_j32ru")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_bottom = 2.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+region_rect = Rect2(8, 0, 8, 8)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g3xek"]
+texture = ExtResource("17_j32ru")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_bottom = 2.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+region_rect = Rect2(0, 0, 8, 8)
+modulate_color = Color(0.897609, 0.897609, 0.897609, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8u1le"]
+texture = ExtResource("18_4xo63")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+expand_margin_left = 2.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="Theme" id="Theme_4tnim"]
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+Button/colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
+Button/colors/icon_focus_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 1)
+Button/colors/icon_pressed_color = Color(1, 1, 1, 1)
+Button/constants/align_to_largest_stylebox = 0
+Button/constants/h_separation = 4
+Button/constants/icon_max_width = 0
+Button/constants/outline_size = 5
+Button/font_sizes/font_size = 16
+Button/fonts/font = ExtResource("8_mjhk4")
+Button/styles/disabled = SubResource("StyleBoxTexture_esw5i")
+Button/styles/focus = SubResource("StyleBoxTexture_1tc1p")
+Button/styles/hover = SubResource("StyleBoxTexture_ypose")
+Button/styles/normal = SubResource("StyleBoxTexture_dejkn")
+Button/styles/pressed = SubResource("StyleBoxTexture_aw4l6")
+HScrollBar/icons/decrement = SubResource("ImageTexture_w1hac")
+HScrollBar/icons/decrement_highlight = SubResource("ImageTexture_w1hac")
+HScrollBar/icons/decrement_pressed = SubResource("ImageTexture_w1hac")
+HScrollBar/icons/increment = SubResource("ImageTexture_w1hac")
+HScrollBar/icons/increment_highlight = SubResource("ImageTexture_w1hac")
+HScrollBar/icons/increment_pressed = SubResource("ImageTexture_w1hac")
+HScrollBar/styles/grabber = SubResource("StyleBoxFlat_ag42v")
+HScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_rb65s")
+HScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_y4s1i")
+HScrollBar/styles/scroll = SubResource("StyleBoxFlat_u84t6")
+HScrollBar/styles/scroll_focus = SubResource("StyleBoxFlat_x73lk")
+VScrollBar/styles/grabber = SubResource("StyleBoxTexture_ltgaw")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxTexture_l1hnj")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxTexture_g3xek")
+VScrollBar/styles/scroll = SubResource("StyleBoxTexture_8u1le")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dcm7j"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+expand_margin_left = 4.0
+expand_margin_right = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t3sdq"]
+bg_color = Color(0.741385, 0.741385, 0.741385, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.122252, 0.122252, 0.122252, 1)
+expand_margin_left = 4.0
+expand_margin_right = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mjhk4"]
+bg_color = Color(0.54099, 0.54099, 0.54099, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 4.0
+expand_margin_right = 4.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_t3sdq"]
+font = ExtResource("13_1yl8l")
+font_size = 8
+outline_size = 2
+outline_color = Color(0, 0, 0, 1)
+
+[node name="editorPlayer" type="Node2D"]
+script = ExtResource("1_2jx88")
+music = 1
+rank1Icon = ExtResource("2_imd4o")
+rank2Icon = ExtResource("3_g03f4")
+rank3Icon = ExtResource("4_51cuh")
+rank4Icon = ExtResource("5_dgpmu")
+rank5Icon = ExtResource("6_j32ru")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_niajq")
+offset_left = 256.0
+offset_right = 1280.0
+offset_bottom = 1024.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_kg0nm")
+stretch_mode = 1
+
+[node name="Label" type="Label" parent="."]
+offset_left = 400.0
+offset_top = 8.0
+offset_right = 752.0
+offset_bottom = 41.0
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_bht4y")
+theme_override_font_sizes/font_size = 24
+text = "MENU_EditorPlayer"
+horizontal_alignment = 2
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ReferenceRect" type="ReferenceRect" parent="."]
+offset_left = 256.0
+offset_right = 768.0
+offset_bottom = 512.0
+border_width = 4.0
+metadata/_edit_lock_ = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+clip_children = 1
+custom_minimum_size = Vector2(0, 120)
+offset_left = 272.0
+offset_top = 48.0
+offset_right = 752.0
+offset_bottom = 504.0
+theme = ExtResource("6_1jd7b")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer"]
+visible = false
+custom_minimum_size = Vector2(0, 148)
+layout_mode = 2
+
+[node name="levelButton" parent="ScrollContainer/VBoxContainer/Control" instance=ExtResource("5_1vu1t")]
+layout_mode = 2
+offset_top = 4.0
+offset_right = 472.0
+offset_bottom = 144.0
+script = ExtResource("7_dcm7j")
+
+[node name="Icon" parent="ScrollContainer/VBoxContainer/Control/levelButton" index="0"]
+position = Vector2(32, 36)
+
+[node name="Text" parent="ScrollContainer/VBoxContainer/Control/levelButton" index="2"]
+offset_left = 64.0
+offset_top = 1.0
+offset_right = 352.0
+offset_bottom = 25.0
+text = "Untitled"
+
+[node name="Subtext" parent="ScrollContainer/VBoxContainer/Control/levelButton" index="3"]
+visible = false
+offset_left = 64.0
+offset_top = 24.0
+offset_right = 448.0
+text = ""
+clip_text = true
+
+[node name="Panel" type="Panel" parent="ScrollContainer/VBoxContainer/Control/levelButton"]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 28.0
+offset_right = 448.0
+offset_bottom = 92.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_1yl8l")
+
+[node name="Desc" type="RichTextLabel" parent="ScrollContainer/VBoxContainer/Control/levelButton"]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 28.0
+offset_right = 445.0
+offset_bottom = 92.0
+theme = ExtResource("6_1jd7b")
+theme_override_constants/outline_size = 2
+theme_override_fonts/normal_font = ExtResource("8_mjhk4")
+theme_override_font_sizes/normal_font_size = 12
+bbcode_enabled = true
+text = "No description."
+
+[node name="Author" type="Label" parent="ScrollContainer/VBoxContainer/Control/levelButton"]
+layout_mode = 0
+offset_left = 280.0
+offset_top = 4.0
+offset_right = 464.0
+offset_bottom = 36.0
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_8iyhc")
+theme_override_font_sizes/font_size = 10
+text = "by "
+horizontal_alignment = 2
+autowrap_mode = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ScrollContainer/VBoxContainer/Control"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 104.0
+offset_right = 464.0
+offset_bottom = 144.0
+theme = SubResource("Theme_4tnim")
+
+[node name="levelsPicker" type="HBoxContainer" parent="ScrollContainer/VBoxContainer/Control/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme = ExtResource("6_1jd7b")
+
+[node name="subLevel" type="Button" parent="ScrollContainer/VBoxContainer/Control/ScrollContainer/levelsPicker"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("8_mjhk4")
+theme_override_styles/focus = SubResource("StyleBoxFlat_dcm7j")
+theme_override_styles/hover = SubResource("StyleBoxFlat_t3sdq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_mjhk4")
+theme_override_styles/normal = SubResource("StyleBoxFlat_mjhk4")
+text = "1-1"
+icon = ExtResource("12_1yl8l")
+script = ExtResource("12_u4ylc")
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer/Control/ScrollContainer/levelsPicker/subLevel"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -4.0
+offset_top = 21.0
+offset_right = 60.0
+offset_bottom = 33.0
+text = "No score..."
+label_settings = SubResource("LabelSettings_t3sdq")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("2_mrokj")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 26
+
+[node name="LevelStart" type="TextureButton" parent="."]
+visible = false
+offset_left = 696.0
+offset_top = 440.0
+offset_right = 760.0
+offset_bottom = 504.0
+texture_normal = ExtResource("14_whq8r")
+texture_pressed = ExtResource("15_u4ylc")
+
+[node name="Label" type="Label" parent="LevelStart"]
+layout_mode = 0
+offset_left = -16.0
+offset_right = 80.0
+offset_bottom = 56.0
+theme_override_fonts/font = ExtResource("16_dcm7j")
+theme_override_font_sizes/font_size = 20
+text = "GO!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[editable path="ScrollContainer/VBoxContainer/Control/levelButton"]

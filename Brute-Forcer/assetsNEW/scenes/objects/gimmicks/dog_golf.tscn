@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://gam8ay0mjyoy"]
+
+[ext_resource type="Texture2D" uid="uid://mot2juxpr0qc" path="res://assetsNEW/graphics/player/costume_dog.png" id="1_bopxq"]
+[ext_resource type="Script" uid="uid://dx5g7h2f54rh2" path="res://assetsNEW/scenes/objects/gimmicks/dog_golf.gd" id="1_d4qjx"]
+[ext_resource type="AudioStream" uid="uid://e7gm10shjhg5" path="res://assetsNEW/sounds/player/wallBump.ogg" id="3_0v8hr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5h6se"]
+radius = 15.8
+
+[node name="DogGolf" type="CharacterBody2D"]
+collision_layer = 65
+collision_mask = 9
+script = ExtResource("1_d4qjx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.064, 0.064)
+texture = ExtResource("1_bopxq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_5h6se")
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="WallBump" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("3_0v8hr")
+bus = &"Sound"

@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://cc7nsfx7q7sp5"
+path="res://.godot/imported/gramophone_mask.png-38781fe3c66255845c48ea1bec4fa679.res"
+
+[deps]
+
+source_file="res://assetsNEW/graphics/costume_house/gramophone_mask.png"
+dest_files=["res://.godot/imported/gramophone_mask.png-38781fe3c66255845c48ea1bec4fa679.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

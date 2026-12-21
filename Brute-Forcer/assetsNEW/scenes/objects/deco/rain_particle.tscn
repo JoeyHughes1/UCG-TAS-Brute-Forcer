@@ -1,0 +1,60 @@
+[gd_scene load_steps=9 format=3 uid="uid://cacymdgtvnrs1"]
+
+[ext_resource type="Script" uid="uid://dcduloq054t4h" path="res://assetsNEW/scenes/objects/deco/rain_particle.gd" id="1_rkjy5"]
+
+[sub_resource type="Gradient" id="Gradient_b3n3s"]
+offsets = PackedFloat32Array(0, 0.194805, 1)
+colors = PackedColorArray(0.2736, 0.36252, 0.57, 0, 0.293867, 0.42465, 0.675159, 0.487013, 0.162769, 0.467746, 0.635807, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rkjy5"]
+gradient = SubResource("Gradient_b3n3s")
+width = 2
+height = 32
+fill_to = Vector2(0, 1)
+
+[sub_resource type="Gradient" id="Gradient_rkjy5"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0.164706, 0.466667, 0.635294, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_v6nvs"]
+gradient = SubResource("Gradient_rkjy5")
+width = 2
+height = 2
+
+[sub_resource type="Curve" id="Curve_qrms6"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -2.80934, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_q30ad"]
+width = 32
+curve = SubResource("Curve_qrms6")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_8u02x"]
+particle_flag_disable_z = true
+direction = Vector3(0, -1, 0)
+spread = 75.0
+initial_velocity_min = 32.0
+initial_velocity_max = 64.0
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_q30ad")
+
+[node name="RainParticle" type="Node2D"]
+script = ExtResource("1_rkjy5")
+
+[node name="DropletClipper" type="Polygon2D" parent="."]
+clip_children = 1
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, -2048, -16, -2048)
+
+[node name="Droplet" type="Sprite2D" parent="DropletClipper"]
+unique_name_in_owner = true
+texture = SubResource("GradientTexture2D_rkjy5")
+
+[node name="Splash" type="GPUParticles2D" parent="."]
+emitting = false
+amount = 6
+texture = SubResource("GradientTexture2D_v6nvs")
+lifetime = 0.4
+one_shot = true
+explosiveness = 0.75
+process_material = SubResource("ParticleProcessMaterial_8u02x")

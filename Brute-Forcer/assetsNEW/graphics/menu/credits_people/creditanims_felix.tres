@@ -1,0 +1,49 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3 uid="uid://baocxclsf0rmj"]
+
+[ext_resource type="Texture2D" uid="uid://bcjsry6kxcxpf" path="res://assetsNEW/graphics/menu/credits_people/credits_felix.png" id="1_38ybm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mx65h"]
+atlas = ExtResource("1_38ybm")
+region = Rect2(0, 0, 300, 300)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xy8p6"]
+atlas = ExtResource("1_38ybm")
+region = Rect2(300, 0, 300, 300)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38ybm"]
+atlas = ExtResource("1_38ybm")
+region = Rect2(0, 300, 300, 300)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnp53"]
+atlas = ExtResource("1_38ybm")
+region = Rect2(300, 0, 300, 300)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mx65h")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xy8p6")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38ybm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnp53")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

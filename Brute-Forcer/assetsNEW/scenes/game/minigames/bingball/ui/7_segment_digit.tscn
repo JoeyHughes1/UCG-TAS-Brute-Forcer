@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://cptrslt3oitkq"]
+
+[ext_resource type="Texture2D" uid="uid://bepbeusi21808" path="res://assetsNEW/graphics/minigames/bingball/ui/7_segment_base.png" id="1_f58nc"]
+[ext_resource type="Script" uid="uid://j6h4h4s8kxty" path="res://assetsNEW/scenes/game/minigames/bingball/ui/7_segment_digit.gd" id="2_6l4el"]
+[ext_resource type="Texture2D" uid="uid://cedmclwf1vx2a" path="res://assetsNEW/graphics/minigames/bingball/ui/7_segment_digits.png" id="2_hdf5j"]
+
+[node name="SevenSegmentDigit" type="Sprite2D" node_paths=PackedStringArray("_digit_sprite")]
+texture = ExtResource("1_f58nc")
+script = ExtResource("2_6l4el")
+_digit_sprite = NodePath("Digit")
+
+[node name="Digit" type="Sprite2D" parent="."]
+texture = ExtResource("2_hdf5j")
+hframes = 5
+vframes = 2

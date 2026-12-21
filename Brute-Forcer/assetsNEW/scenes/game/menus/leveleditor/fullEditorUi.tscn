@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://b6fqpjjt4r375"]
+
+[ext_resource type="Script" uid="uid://gn8doyms76q1" path="res://assetsNEW/scenes/game/menus/leveleditor/full_editor_ui.gd" id="1_6lw7d"]
+[ext_resource type="PackedScene" uid="uid://cotob6yv8vq2w" path="res://assetsNEW/scenes/game/menus/leveleditor/level_editor.tscn" id="1_vtptl"]
+
+[node name="FullEditorUi" type="Node2D"]
+script = ExtResource("1_6lw7d")
+
+[node name="levelEditor" parent="." node_paths=PackedStringArray("fullui") instance=ExtResource("1_vtptl")]
+fullui = NodePath("..")

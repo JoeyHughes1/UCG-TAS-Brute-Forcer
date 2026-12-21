@@ -1,0 +1,520 @@
+[gd_scene load_steps=39 format=3 uid="uid://sx1rva16osfi"]
+
+[ext_resource type="Script" uid="uid://drimm71tqcx5s" path="res://assetsNEW/scenes/game/menus/extras/costume_house.gd" id="1_l4dx8"]
+[ext_resource type="AudioStream" uid="uid://sjwddaauyvso" path="res://assetsNEW/music/costume/musCostumeDrums1.ogg" id="3_ksyk0"]
+[ext_resource type="AudioStream" uid="uid://b6pqf0qntk5nu" path="res://assetsNEW/music/costume/musCostumeKeys.ogg" id="4_8hqxy"]
+[ext_resource type="AudioStream" uid="uid://u5snaip8tj8s" path="res://assetsNEW/music/costume/musCostumeBass1.ogg" id="5_lds4d"]
+[ext_resource type="AudioStream" uid="uid://i4u6rftvnkuo" path="res://assetsNEW/music/costume/musCostumeBigDrums.ogg" id="5_u4hoj"]
+[ext_resource type="AudioStream" uid="uid://b7rshb5l7j8wj" path="res://assetsNEW/music/costume/musCostumeArps.ogg" id="6_nwv2q"]
+[ext_resource type="AudioStream" uid="uid://cd7n7kri7o22j" path="res://assetsNEW/music/costume/musCostumeKicks.ogg" id="7_lds4d"]
+[ext_resource type="AudioStream" uid="uid://dke5wbgc7twv1" path="res://assetsNEW/music/costume/musCostumeDrums2.ogg" id="8_nwv2q"]
+[ext_resource type="AudioStream" uid="uid://chgdexv0we5w8" path="res://assetsNEW/music/costume/musCostumeChords.ogg" id="10_fp5u5"]
+[ext_resource type="AudioStream" uid="uid://g1gfvynw6jwm" path="res://assetsNEW/music/costume/musCostumeBass2.ogg" id="11_f2vuw"]
+[ext_resource type="AudioStream" uid="uid://dijtrtt6meg5q" path="res://assetsNEW/music/costume/musCostumeFlute.ogg" id="12_ojc73"]
+[ext_resource type="PackedScene" uid="uid://bcexxs55qagjs" path="res://assetsNEW/scenes/menu_objects/costume_house/house_mailbox.tscn" id="13_fp5u5"]
+[ext_resource type="Texture2D" uid="uid://fynctk0jqm3l" path="res://assetsNEW/graphics/stage/deco/W5/real_grass_floor.png" id="13_knhl2"]
+[ext_resource type="AudioStream" uid="uid://ch03ihxukxqnj" path="res://assetsNEW/music/costume/musCostumeGuitar.ogg" id="13_lyf2o"]
+[ext_resource type="Texture2D" uid="uid://bbuqeaikfe2fh" path="res://assetsNEW/graphics/menu/extras/dialogue_next.png" id="13_u4hoj"]
+[ext_resource type="Texture2D" uid="uid://burbxhm7fnqh5" path="res://assetsNEW/graphics/costume_house/wall.tres" id="13_vhhsm"]
+[ext_resource type="Texture2D" uid="uid://cisd324vntghh" path="res://assetsNEW/graphics/costume_house/floor.tres" id="14_a8vkx"]
+[ext_resource type="PackedScene" uid="uid://6nt2tgjo5jur" path="res://assetsNEW/scenes/menu_objects/costume_house/gramophone.tscn" id="14_f2vuw"]
+[ext_resource type="PackedScene" uid="uid://d15kfrqy1cudw" path="res://assetsNEW/scenes/menu_objects/costume_house/telephone.tscn" id="16_lyf2o"]
+[ext_resource type="Texture2D" uid="uid://fyfanaqtev8f" path="res://assetsNEW/graphics/costume_house/plywood.tres" id="16_pc6qh"]
+[ext_resource type="Texture2D" uid="uid://bd0eu3a2cnpyh" path="res://assetsNEW/graphics/costume_house/roof.tres" id="16_ur42s"]
+[ext_resource type="PackedScene" uid="uid://c50jy5bkhbqa1" path="res://assetsNEW/scenes/menu_objects/costume_house/light_bulb.tscn" id="17_7ya2t"]
+[ext_resource type="PackedScene" uid="uid://ceom8gwwu1e0h" path="res://assetsNEW/scenes/menu_objects/costume_house/ucg_poster.tscn" id="19_0ssk6"]
+[ext_resource type="Texture2D" uid="uid://cx54l53nxe60r" path="res://assetsNEW/graphics/costume_house/table_short.tres" id="19_pc6qh"]
+[ext_resource type="PackedScene" uid="uid://7cwmdfwusqex" path="res://assetsNEW/scenes/menu_objects/costume_house/bort_bash.tscn" id="22_ur42s"]
+[ext_resource type="PackedScene" uid="uid://6mnfq28ik3fi" path="res://assetsNEW/scenes/menu_objects/costume_house/easel.tscn" id="25_b4rku"]
+[ext_resource type="Texture2D" uid="uid://ia57w5dklpyc" path="res://assetsNEW/graphics/costume_house/long_table.png" id="26_hxjpo"]
+[ext_resource type="PackedScene" uid="uid://bnk8ltg4l47wp" path="res://assetsNEW/scenes/menu_objects/costume_house/costumes/living_costume.tscn" id="26_qay8d"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="26_uskrj"]
+[ext_resource type="PackedScene" uid="uid://l0sghk651wjq" path="res://assetsNEW/scenes/menu_objects/costume_house/meowls.tscn" id="29_rxu70"]
+[ext_resource type="PackedScene" uid="uid://bgilpm1av0yv6" path="res://assetsNEW/scenes/menu_objects/costume_house/dash.tscn" id="31_hxjpo"]
+
+[sub_resource type="AudioStreamSynchronized" id="AudioStreamSynchronized_qqto6"]
+stream_count = 11
+stream_0/stream = ExtResource("3_ksyk0")
+stream_0/volume = 0.0
+stream_1/stream = ExtResource("4_8hqxy")
+stream_1/volume = 0.0
+stream_2/stream = ExtResource("5_lds4d")
+stream_2/volume = 0.0
+stream_3/stream = ExtResource("6_nwv2q")
+stream_3/volume = 0.0
+stream_4/stream = ExtResource("7_lds4d")
+stream_4/volume = 0.0
+stream_5/stream = ExtResource("8_nwv2q")
+stream_5/volume = 0.0
+stream_6/stream = ExtResource("10_fp5u5")
+stream_6/volume = 0.0
+stream_7/stream = ExtResource("11_f2vuw")
+stream_7/volume = 0.0
+stream_8/stream = ExtResource("12_ojc73")
+stream_8/volume = 0.0
+stream_9/stream = ExtResource("13_lyf2o")
+stream_9/volume = 0.0
+stream_10/stream = ExtResource("5_u4hoj")
+stream_10/volume = 0.0
+
+[sub_resource type="Gradient" id="Gradient_f8ga7"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.170368, 0.651786, 1)
+colors = PackedColorArray(0.68809, 0.000903318, 0.778933, 1, 0.376471, 0.678431, 0.941176, 1, 0.727377, 0.860019, 0.984482, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ur42s"]
+gradient = SubResource("Gradient_f8ga7")
+width = 1
+fill_from = Vector2(0, 1)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="Gradient" id="Gradient_hxjpo"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.170368, 0.651786, 1)
+colors = PackedColorArray(0.303451, 0.00015693, 0.347272, 1, 0.00543103, 0.0649173, 0.124708, 1, 0.00784314, 0.0980392, 0.270588, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_kvi27"]
+gradient = SubResource("Gradient_hxjpo")
+width = 1
+fill_from = Vector2(0, 1)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="Gradient" id="Gradient_ur42s"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_7ya2t"]
+gradient = SubResource("Gradient_ur42s")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="CostumeHouse" type="Node2D"]
+script = ExtResource("1_l4dx8")
+total_objects = 29
+music = -2
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamSynchronized_qqto6")
+bus = &"Music"
+
+[node name="Background" type="CanvasLayer" parent="."]
+layer = -10
+
+[node name="Sky" type="Polygon2D" parent="Background"]
+position = Vector2(240, 0)
+scale = Vector2(0.25, 1)
+texture = SubResource("GradientTexture2D_ur42s")
+polygon = PackedVector2Array(64, 0, 64, 512, 6720, 512, 6720, 0)
+uv = PackedVector2Array(-7.62939e-06, 0, -7.62939e-06, 64, 64, 64, 64, -1.14441e-05)
+metadata/_edit_lock_ = true
+
+[node name="NightSky" type="Polygon2D" parent="Background"]
+visible = false
+position = Vector2(240, 0)
+scale = Vector2(0.25, 1)
+texture = SubResource("GradientTexture2D_kvi27")
+polygon = PackedVector2Array(64, 0, 64, 512, 6720, 512, 6720, 0)
+uv = PackedVector2Array(-7.62939e-06, 0, -7.62939e-06, 64, 64, 64, 64, -1.14441e-05)
+metadata/_edit_lock_ = true
+
+[node name="Graphics" type="Node2D" parent="."]
+
+[node name="Grass" type="Polygon2D" parent="Graphics"]
+light_mask = 2
+z_index = -20
+texture_repeat = 2
+position = Vector2(240, 0)
+scale = Vector2(0.25, 1)
+color = Color(0.724717, 0.965324, 0.334311, 1)
+texture = ExtResource("13_knhl2")
+polygon = PackedVector2Array(64, 288, 64, 512, 6720, 512, 6720, 288, 6432, 262, 6080, 248, 5752, 253, 5596, 261, 5440, 264, 5288, 265, 5160, 260, 4480, 240, 1088, 288, 532, 261, 352, 256, 192, 264, 122.455, 277.04)
+uv = PackedVector2Array(64, 288, 64, 512, 6720, 512, 6720, 288)
+metadata/_edit_lock_ = true
+
+[node name="House" type="Node2D" parent="Graphics"]
+z_index = -10
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="WallLeft" type="Polygon2D" parent="Graphics/House"]
+position = Vector2(240, 0)
+scale = Vector2(0.25, 1)
+color = Color(0.678965, 0.678965, 0.678965, 1)
+texture = ExtResource("13_vhhsm")
+polygon = PackedVector2Array(576, 64, 576, 512, 704, 320, 704, 96)
+uv = PackedVector2Array(40, -9.53674e-07, 40, 256, 144, 256, 144, -5.67137e-08)
+
+[node name="WallRight" type="Polygon2D" parent="Graphics/House"]
+position = Vector2(496, 0)
+scale = Vector2(0.25, 1)
+color = Color(0.678965, 0.678965, 0.678965, 1)
+texture = ExtResource("13_vhhsm")
+polygon = PackedVector2Array(4032, 96, 4032, 320, 4160, 512, 4160, 64)
+uv = PackedVector2Array(104, -4.76837e-07, 104, 256, 208, 256, 208, -1.90735e-06)
+
+[node name="WallBack" type="Polygon2D" parent="Graphics/House"]
+color = Color(0.927556, 0.927556, 0.927556, 1)
+texture = ExtResource("13_vhhsm")
+polygon = PackedVector2Array(416, 96, 416, 320, 1504, 320, 1504, 248.979, 1504, 96)
+
+[node name="Floor" type="Polygon2D" parent="Graphics/House"]
+texture = ExtResource("14_a8vkx")
+polygon = PackedVector2Array(416, 320, 384, 512, 1536, 512, 1504, 320)
+uv = PackedVector2Array(-384, -7.14628e-07, -384, 256, 560, 256, 560, 0)
+
+[node name="Ceiling" type="Polygon2D" parent="Graphics/House"]
+texture = ExtResource("16_pc6qh")
+polygon = PackedVector2Array(384, 64, 416, 96, 1504, 96, 1536, 64)
+uv = PackedVector2Array(-9.15527e-05, 3.8147e-06, 1.52588e-05, 128, 1856, 128, 1856, -7.28619e-08)
+
+[node name="Roof" type="Polygon2D" parent="Graphics/House"]
+light_mask = 2
+color = Color(0.928221, 0.508586, 0.486929, 1)
+texture = ExtResource("16_ur42s")
+polygon = PackedVector2Array(360, 64, 448, 0, 1472, 0, 1560, 64)
+uv = PackedVector2Array(360, 64, 448, 0, 1472, 0, 1560, 64)
+
+[node name="Lights" type="Node2D" parent="Graphics"]
+metadata/_edit_lock_ = true
+
+[node name="CanvasModulate" type="CanvasModulate" parent="Graphics/Lights"]
+color = Color(0.25, 0.25, 0.25, 1)
+
+[node name="Outside" type="Node2D" parent="Graphics/Lights"]
+
+[node name="PointLight2D" type="PointLight2D" parent="Graphics/Lights/Outside"]
+texture_filter = 2
+position = Vector2(624, -276)
+energy = 0.45
+range_item_cull_mask = 2
+shadow_enabled = true
+texture = SubResource("GradientTexture2D_7ya2t")
+texture_scale = 50.0
+height = 256.0
+
+[node name="PointLight2D3" type="PointLight2D" parent="Graphics/Lights/Outside"]
+texture_filter = 2
+position = Vector2(1235, -225)
+energy = 0.45
+range_item_cull_mask = 2
+shadow_enabled = true
+texture = SubResource("GradientTexture2D_7ya2t")
+texture_scale = 50.0
+height = 256.0
+
+[node name="Inside" type="Node2D" parent="Graphics/Lights"]
+z_index = 5
+
+[node name="LightBulb" parent="Graphics/Lights/Inside" instance=ExtResource("17_7ya2t")]
+position = Vector2(600, 80)
+
+[node name="LightBulb2" parent="Graphics/Lights/Inside" instance=ExtResource("17_7ya2t")]
+position = Vector2(984, 80)
+swing_speed = 0.25
+
+[node name="LightBulb3" parent="Graphics/Lights/Inside" instance=ExtResource("17_7ya2t")]
+position = Vector2(1336, 80)
+swing_speed = 0.15
+
+[node name="Objects" type="Node2D" parent="."]
+
+[node name="ShortTable" type="Sprite2D" parent="Objects"]
+position = Vector2(651, 317)
+texture = ExtResource("19_pc6qh")
+
+[node name="Gramophone" parent="Objects/ShortTable" instance=ExtResource("14_f2vuw")]
+position = Vector2(16, -69)
+
+[node name="HouseMailbox" parent="Objects" instance=ExtResource("13_fp5u5")]
+position = Vector2(322, 398)
+
+[node name="Telephone" parent="Objects" instance=ExtResource("16_lyf2o")]
+position = Vector2(927, 221)
+scale = Vector2(0.75, 0.75)
+
+[node name="UcgPoster" parent="Objects" instance=ExtResource("19_0ssk6")]
+position = Vector2(488, 176)
+scale = Vector2(0.5, 0.5)
+
+[node name="BortBash" parent="Objects" instance=ExtResource("22_ur42s")]
+position = Vector2(814, 294)
+
+[node name="Easel" parent="Objects" instance=ExtResource("25_b4rku")]
+position = Vector2(1077, 250)
+unlock_condition = &"extra_catartist"
+
+[node name="Sprite2D" type="Sprite2D" parent="Objects"]
+position = Vector2(1315, 329)
+texture = ExtResource("26_hxjpo")
+
+[node name="Meowls" parent="Objects" instance=ExtResource("29_rxu70")]
+position = Vector2(1209, 263)
+scale = Vector2(0.4, 0.4)
+
+[node name="UncannyDash" parent="Objects" instance=ExtResource("31_hxjpo")]
+position = Vector2(1410, 252)
+
+[node name="Costumes" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="CopyCat" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1069, 418)
+costume_id = &"copycat"
+behavior = 1
+b_walk_jump_area = Vector2(192, 32)
+b_walk_jump_walk_speed = 32.0
+b_walk_jump_wait_time = 1.0
+b_walk_jump_jump_chance = 0.5
+b_walk_jump_jump_height = 64.0
+b_walk_jump_jump_time = 0.75
+
+[node name="MsCanny" parent="Costumes" node_paths=PackedStringArray("b_fight_opponent") instance=ExtResource("26_qay8d")]
+position = Vector2(547, 434)
+costume_id = &"ms_canny"
+behavior = 3
+b_fight_opponent = NodePath("../Canny")
+b_fight_walk_speed = 64.0
+b_fight_attack_speed = 96.0
+b_fight_attack_power_min = 64.0
+b_fight_attack_power_max = 128.0
+
+[node name="Canny" parent="Costumes" node_paths=PackedStringArray("b_fight_opponent") instance=ExtResource("26_qay8d")]
+position = Vector2(649, 443)
+costume_id = &"canny"
+behavior = 3
+b_fight_opponent = NodePath("../MsCanny")
+b_fight_walk_speed = 64.0
+b_fight_attack_speed = 128.0
+b_fight_attack_power_min = 64.0
+b_fight_attack_power_max = 128.0
+
+[node name="Uncanny" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(750, 181)
+costume_id = &"uncanny"
+behavior = 2
+b_ghost_area = Vector2(256, 128)
+b_ghost_speed = Vector2(50, 50)
+
+[node name="Retro" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(874, 393)
+costume_id = &"retro"
+behavior = 1
+b_walk_jump_walk_speed = 1.0
+b_walk_jump_wait_time = 1.0
+b_walk_jump_jump_chance = 1.0
+b_walk_jump_jump_height = 32.0
+b_walk_jump_jump_time = 0.5
+
+[node name="Dog" parent="Costumes" instance=ExtResource("26_qay8d")]
+light_mask = 2
+position = Vector2(1586, 339)
+costume_id = &"dog"
+
+[node name="Veteran" parent="Costumes" node_paths=PackedStringArray("b_fight_opponent") instance=ExtResource("26_qay8d")]
+light_mask = 2
+position = Vector2(1811, 382)
+costume_id = &"veteran"
+behavior = 3
+b_fight_opponent = NodePath("../CannyDigo")
+b_fight_walk_speed = 64.0
+b_fight_attack_speed = 128.0
+b_fight_attack_power_min = 64.0
+b_fight_attack_power_max = 128.0
+
+[node name="CannyDigo" parent="Costumes" node_paths=PackedStringArray("b_fight_opponent") instance=ExtResource("26_qay8d")]
+light_mask = 2
+position = Vector2(1688, 414)
+costume_id = &"cannydigo"
+behavior = 3
+b_fight_opponent = NodePath("../Veteran")
+b_fight_walk_speed = 64.0
+b_fight_attack_speed = 128.0
+b_fight_attack_power_min = 64.0
+b_fight_attack_power_max = 128.0
+
+[node name="Rainbow" parent="Costumes" instance=ExtResource("26_qay8d")]
+light_mask = 2
+position = Vector2(1682, 133)
+costume_id = &"rainbow"
+behavior = 2
+b_ghost_area = Vector2(200, 64)
+b_ghost_speed = Vector2(64, 64)
+
+[node name="King" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(949, 484)
+costume_id = &"king"
+behavior = 1
+b_walk_jump_walk_speed = 1.0
+b_walk_jump_wait_time = 1.0
+b_walk_jump_jump_chance = 1.0
+b_walk_jump_jump_height = 64.0
+b_walk_jump_jump_time = 0.75
+
+[node name="Catfish" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(448, 346)
+costume_id = &"catfish"
+
+[node name="Builder" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1241, 167)
+costume_id = &"builder"
+behavior = 1
+b_walk_jump_area = Vector2(16, 4)
+b_walk_jump_walk_speed = 4.0
+
+[node name="Nothing" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1455, 83)
+costume_id = &"nothing"
+behavior = 2
+b_ghost_area = Vector2(192, 32)
+b_ghost_speed = Vector2(32, 8)
+
+[node name="Arleling" parent="Costumes" instance=ExtResource("26_qay8d")]
+z_index = -1
+position = Vector2(762, 359)
+costume_id = &"arleling"
+
+[node name="Minnie" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1410, 361)
+scale = Vector2(0.75, 0.75)
+costume_id = &"minnie"
+
+[node name="Rudy" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1256, 375)
+costume_id = &"rudy"
+behavior = 1
+b_walk_jump_area = Vector2(64, 16)
+b_walk_jump_walk_speed = 16.0
+
+[node name="Bingus" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1350, 462)
+costume_id = &"bingus"
+behavior = 1
+b_walk_jump_area = Vector2(64, 64)
+b_walk_jump_walk_speed = 128.0
+b_walk_jump_wait_time = 0.25
+b_walk_jump_jump_chance = 1.0
+b_walk_jump_jump_height = 32.0
+b_walk_jump_jump_time = 0.5
+
+[node name="Chen" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1042, 138)
+costume_id = &"chen"
+behavior = 2
+b_ghost_area = Vector2(128, 64)
+b_ghost_speed = Vector2(64, 32)
+
+[node name="Pig" parent="Costumes" instance=ExtResource("26_qay8d")]
+light_mask = 2
+position = Vector2(1661, 310)
+costume_id = &"pig"
+
+[node name="Ploobie" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(654, 364)
+scale = Vector2(0.75, 0.75)
+skew = 0.174533
+costume_id = &"ploobie"
+behavior = 1
+b_walk_jump_area = Vector2(8, 4)
+b_walk_jump_walk_speed = 16.0
+b_walk_jump_wait_time = 1.0
+
+[node name="Robert" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1263, 292)
+costume_id = &"robert"
+
+[node name="Swag" parent="Costumes" node_paths=PackedStringArray("b_fight_opponent") instance=ExtResource("26_qay8d")]
+light_mask = 2
+position = Vector2(1668, 497)
+costume_id = &"swag"
+behavior = 3
+b_fight_opponent = NodePath("../True")
+b_fight_walk_speed = 32.0
+b_fight_attack_speed = 64.0
+b_fight_attack_power_min = 32.0
+b_fight_attack_power_max = 64.0
+
+[node name="True" parent="Costumes" node_paths=PackedStringArray("b_fight_opponent") instance=ExtResource("26_qay8d")]
+light_mask = 2
+position = Vector2(1747, 497)
+costume_id = &"true"
+behavior = 3
+b_fight_opponent = NodePath("../Swag")
+b_fight_walk_speed = 32.0
+b_fight_attack_speed = 64.0
+b_fight_attack_power_min = 32.0
+b_fight_attack_power_max = 64.0
+
+[node name="Wires" parent="Costumes" instance=ExtResource("26_qay8d")]
+position = Vector2(1496, 500)
+costume_id = &"wires"
+behavior = 1
+b_walk_jump_area = Vector2(2, 2)
+b_walk_jump_walk_speed = 64.0
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+limit_left = 0
+limit_top = 0
+limit_right = 1920
+limit_bottom = 512
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="UI" type="Control" parent="HUD"]
+custom_minimum_size = Vector2(512, 512)
+layout_mode = 3
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="REALBackButton" parent="HUD/UI" node_paths=PackedStringArray("parent") instance=ExtResource("26_uskrj")]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 72.0
+offset_bottom = 40.0
+parent = NodePath("../../..")
+GO_TO = 2
+
+[node name="ScrollButton" type="Control" parent="HUD/UI"]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 224.0
+offset_bottom = 224.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LButton" type="TextureButton" parent="HUD/UI/ScrollButton"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = -24.0
+offset_right = 72.0
+offset_bottom = 40.0
+scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("13_u4hoj")
+flip_h = true
+
+[node name="RButton" type="TextureButton" parent="HUD/UI/ScrollButton"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 456.0
+offset_top = -24.0
+offset_right = 520.0
+offset_bottom = 40.0
+scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("13_u4hoj")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]

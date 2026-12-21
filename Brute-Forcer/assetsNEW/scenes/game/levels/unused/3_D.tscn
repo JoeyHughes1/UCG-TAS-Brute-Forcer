@@ -1,0 +1,1093 @@
+[gd_scene load_steps=80 format=4 uid="uid://dgkf2xyseib6u"]
+
+[ext_resource type="Script" uid="uid://cuelgros0yw5s" path="res://assetsNEW/scenes/game/levels/level.gd" id="1_gu404"]
+[ext_resource type="Shader" uid="uid://dcgchtiy6vm57" path="res://assetsNEW/graphics/shaders/colorswap.gdshader" id="2_bqy2n"]
+[ext_resource type="Texture2D" uid="uid://dyv61cdsom01a" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_tiles.png" id="2_mmi3a"]
+[ext_resource type="PackedScene" uid="uid://bbp84ahibwsn3" path="res://assetsNEW/scenes/objects/important/goal.tscn" id="2_rv6uj"]
+[ext_resource type="PackedScene" uid="uid://b68tiqag02djh" path="res://assetsNEW/scenes/objects/player/player.tscn" id="3_s8ou8"]
+[ext_resource type="TileSet" uid="uid://dosw4yluxwxbp" path="res://assetsNEW/scenes/tiles/default_tiles.tres" id="3_uscbe"]
+[ext_resource type="PackedScene" uid="uid://wgr23py8fg1b" path="res://assetsNEW/scenes/objects/ghost/ghost.tscn" id="4_djl8t"]
+[ext_resource type="PackedScene" uid="uid://bcfwmnwqqhoey" path="res://assetsNEW/scenes/objects/gimmicks/sand_pit.tscn" id="5_1e5qd"]
+[ext_resource type="Texture2D" uid="uid://cq0dpm1bdy3g5" path="res://assetsNEW/graphics/stage/goal/winconfetti.png" id="5_gviqd"]
+[ext_resource type="PackedScene" uid="uid://bk4dby1mblf28" path="res://assetsNEW/scenes/HUD/level_hud.tscn" id="6_7s45m"]
+[ext_resource type="PackedScene" uid="uid://bqsrs6wh6gc17" path="res://assetsNEW/scenes/objects/blocks/d_block.tscn" id="7_gw5pg"]
+[ext_resource type="PackedScene" uid="uid://cyt4gpulwqebl" path="res://assetsNEW/scenes/objects/collectibles/smiley_ring.tscn" id="8_prb0p"]
+[ext_resource type="PackedScene" uid="uid://cpj64lw6y6p03" path="res://assetsNEW/scenes/objects/collectibles/smiley_coin.tscn" id="9_squca"]
+[ext_resource type="PackedScene" uid="uid://olhdu3o67heb" path="res://assetsNEW/scenes/objects/collectibles/speed_token.tscn" id="10_xceh3"]
+
+[sub_resource type="Gradient" id="Gradient_ee6ik"]
+offsets = PackedFloat32Array(0.0140845, 1)
+colors = PackedColorArray(0.85, 0.8415, 0.748, 1, 0.85, 0.7055, 0.818692, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5s1mp"]
+resource_local_to_scene = true
+seed = 9000
+frequency = 0.004
+fractal_weighted_strength = 0.5
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_oakj4"]
+resource_local_to_scene = true
+seamless = true
+color_ramp = SubResource("Gradient_ee6ik")
+noise = SubResource("FastNoiseLite_5s1mp")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_p8leb"]
+shader = ExtResource("2_bqy2n")
+shader_parameter/HighShade = Color(1, 0.9825, 0.79, 1)
+shader_parameter/MidShade = Color(0.76, 0.7467, 0.6004, 1)
+shader_parameter/LowShade = Color(0.53, 0.518517, 0.3922, 1)
+shader_parameter/ExtraShade = Color(0, 0, 0, 1)
+shader_parameter/alpha = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nwom8"]
+shader = ExtResource("2_bqy2n")
+shader_parameter/HighShade = Color(1, 1, 1, 1)
+shader_parameter/MidShade = Color(0.7, 0.7, 0.7, 1)
+shader_parameter/LowShade = Color(0.4, 0.4, 0.4, 1)
+shader_parameter/ExtraShade = Color(0.7, 0.7, 0.7, 1)
+shader_parameter/alpha = 1.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xsywa"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnbeu"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7y3t3"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j1pws"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6t65c"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2048, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x5mg4"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2560, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cs56q"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3072, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kmkoc"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3584, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_il7mp"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4096, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8sml"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4608, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6wkm4"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5120, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_seclm"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5632, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bm20l"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2wty"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnb51"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pe14l"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j24xf"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2048, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_di8st"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2560, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ha5e6"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3072, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0jk8"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3584, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0t57"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4096, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7hoqk"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4608, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xirvt"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5120, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atlbl"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5632, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mtw2"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(0, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vjy5s"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(512, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pg5xh"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1024, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qar3"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1536, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x5yls"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2048, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7rcj4"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2560, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5sjnb"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3072, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhl58"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3584, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o35wo"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4096, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g318m"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4608, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wsld"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5120, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xsyp4"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5632, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q2qre"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(0, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rk5x6"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(512, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcqbi"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1024, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ej22i"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1536, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hhdnb"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2048, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_exl4o"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2560, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2eq7q"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3072, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_647ot"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3584, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4buuy"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4096, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hr7ed"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4608, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bpehh"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5120, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_phdo0"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5632, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sn3x8"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(0, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cuyka"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(512, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxcoq"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1024, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1xlae"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(1536, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e583e"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2048, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ioqno"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(2560, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31f8f"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3072, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ddvrn"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(3584, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_joneo"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4096, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1hdj0"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(4608, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hj2bc"]
+atlas = ExtResource("5_gviqd")
+region = Rect2(5120, 2048, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wfb02"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xsywa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnbeu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7y3t3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j1pws")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6t65c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x5mg4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cs56q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kmkoc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_il7mp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8sml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6wkm4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_seclm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bm20l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2wty")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnb51")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pe14l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j24xf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_di8st")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ha5e6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0jk8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0t57")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7hoqk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xirvt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atlbl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1mtw2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vjy5s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pg5xh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qar3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x5yls")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7rcj4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5sjnb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bhl58")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o35wo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g318m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wsld")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xsyp4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q2qre")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rk5x6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcqbi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ej22i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hhdnb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_exl4o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2eq7q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_647ot")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4buuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hr7ed")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bpehh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_phdo0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sn3x8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cuyka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxcoq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1xlae")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e583e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ioqno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31f8f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ddvrn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_joneo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1hdj0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hj2bc")
+}],
+"loop": true,
+"name": &"default",
+"speed": 25.0
+}]
+
+[node name="3-D" type="Node2D" node_paths=PackedStringArray("HUD", "camera", "player", "uncannies", "win_confetti")]
+script = ExtResource("1_gu404")
+ID = "3-D"
+lvl_author = "SH2K"
+music = 5
+bounds = 320
+par = 10
+on_time = 60.0
+rank_reqs = Array[int]([0, 1, 5000, 12500, 20000, 25000])
+HUD = NodePath("LevelHUD")
+camera = NodePath("Camera2D")
+player = NodePath("Player/Player")
+uncannies = NodePath("Uncannies")
+win_confetti = NodePath("WinConfetti")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="W3BG" type="Node2D" parent="."]
+z_index = -3
+
+[node name="BG" type="Polygon2D" parent="W3BG"]
+texture_repeat = 2
+texture = SubResource("NoiseTexture2D_oakj4")
+polygon = PackedVector2Array(-320, -320, 320, -320, 320, 320, -320, 320)
+
+[node name="Checkerboard" type="Polygon2D" parent="W3BG"]
+modulate = Color(1, 1, 1, 0.470588)
+texture_repeat = 2
+texture = ExtResource("2_mmi3a")
+texture_scale = Vector2(2, 2)
+polygon = PackedVector2Array(-320, -320, 320, -320, 320, 320, -320, 320)
+
+[node name="Deco" type="Node2D" parent="."]
+
+[node name="Tiles" type="Node2D" parent="."]
+
+[node name="NTiles1" type="TileMapLayer" parent="Tiles"]
+material = SubResource("ShaderMaterial_p8leb")
+tile_map_data = PackedByteArray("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AAARABIAAQAaAAAAAAAQABIAAQAaAAIAAAAPABIAAQAaAAAAAAASABIAAQAaAAIAAAAOABIAAQAaAAIAAAD7/w0AAQAaAAEAAAD7/w4AAQAaAAAAAAD7/w8AAQAaAAEAAAD7/xAAAQAaAAAAAAD7/xEAAQAaAAEAAAADAA0AAQAaAAEAAAADAA4AAQAaAAAAAAADAA8AAQAaAAEAAAD7/wwAAQAaAAAAAAADAAwAAQAaAAAAAAAEABEAAQAaAAMAAAAEABAAAQAaAAIAAAAEAA8AAQAaAAMAAAAEAA4AAQAaAAIAAAAEAA0AAQAaAAMAAAAEAAwAAQAaAAIAAAD8/wwAAQAaAAIAAAD8/w0AAQAaAAMAAAD8/w4AAQAaAAIAAAD8/w8AAQAaAAMAAAD8/xAAAQAaAAIAAAD8/xMAAQAaAAMAAAD8/xIAAQAaAAIAAAD8/xEAAQAaAAMAAADu/w0AAQAaAAMAAADv/w0AAQAaAAEAAADw/w0AAQAaAAMAAADx/w0AAQAaAAEAAADx/wwAAQAaAAAAAADw/wwAAQAaAAIAAADv/wwAAQAaAAAAAADu/wwAAQAaAAIAAADt/xIAAQAaAAAAAADu/xIAAQAaAAIAAADy/wwAAQAaAAIAAADy/w0AAQAaAAMAAADt/wwAAQAaAAAAAADt/w0AAQAaAAEAAADs/wwAAQAaAAIAAADs/w0AAQAaAAMAAADs/w4AAQAaAAIAAADs/w8AAQAaAAMAAADs/xAAAQAaAAIAAADs/xEAAQAaAAMAAAANAAwAAQAaAAAAAAANAA0AAQAaAAEAAAAOAAwAAQAaAAIAAAAOAA0AAQAaAAMAAAAPAAwAAQAaAAAAAAAPAA0AAQAaAAEAAAAQAAwAAQAaAAIAAAAQAA0AAQAaAAMAAAARAAwAAQAaAAAAAAARAA0AAQAaAAEAAAASAAwAAQAaAAIAAAASAA0AAQAaAAMAAAATAAwAAQAaAAAAAAATAA0AAQAaAAEAAAATAA4AAQAaAAAAAAATAA8AAQAaAAEAAAATABAAAQAaAAAAAAATABEAAQAaAAEAAAD7/+7/AQAaAAAAAAD7/+//AQAaAAEAAAD8/+7/AQAaAAIAAAD8/+//AQAaAAMAAAADAO7/AQAaAAAAAAADAO//AQAaAAEAAAAEAO7/AQAaAAIAAAAEAO//AQAaAAMAAAD//+7/AQAaAAAAAAD//+//AQAaAAEAAAAAAO7/AQAaAAIAAAAAAO//AQAaAAMAAAD9/+7/AQAaAAAAAAD9/+//AQAaAAEAAAD+/+7/AQAaAAIAAAD+/+//AQAaAAMAAAABAO7/AQAaAAAAAAABAO//AQAaAAEAAAACAO7/AQAaAAIAAAACAO//AQAaAAMAAADs/+7/AQAaAAIAAADs/+//AQAaAAMAAADt/+7/AQAaAAAAAADt/+//AQAaAAEAAADu/+7/AQAaAAIAAADu/+//AQAaAAMAAADv/+7/AQAaAAAAAADv/+//AQAaAAEAAADw/+7/AQAaAAIAAADw/+//AQAaAAMAAADx/+7/AQAaAAAAAADx/+//AQAaAAEAAADy/+7/AQAaAAIAAADy/+//AQAaAAMAAADs/+z/AQAaAAIAAADs/+3/AQAaAAMAAAANAO7/AQAaAAAAAAANAO//AQAaAAEAAAAOAO7/AQAaAAIAAAAOAO//AQAaAAMAAAAPAO7/AQAaAAAAAAAPAO//AQAaAAEAAAAQAO7/AQAaAAIAAAAQAO//AQAaAAMAAAARAO7/AQAaAAAAAAARAO//AQAaAAEAAAASAO7/AQAaAAIAAAASAO//AQAaAAMAAAATAO7/AQAaAAAAAAATAO//AQAaAAEAAADz/wwAAQAaAAAAAADz/w0AAQAaAAEAAAD0/wwAAQAaAAIAAAD0/w0AAQAaAAMAAAD1/wwAAQAaAAAAAAD1/w0AAQAaAAEAAAD2/wwAAQAaAAIAAAD2/w0AAQAaAAMAAAD3/wwAAQAaAAAAAAD3/w0AAQAaAAEAAAD4/wwAAQAaAAIAAAD4/w0AAQAaAAMAAAD5/wwAAQAaAAAAAAD5/w0AAQAaAAEAAAD6/wwAAQAaAAIAAAD6/w0AAQAaAAMAAAAFAAwAAQAaAAAAAAAFAA0AAQAaAAEAAAAGAAwAAQAaAAIAAAAGAA0AAQAaAAMAAAAHAAwAAQAaAAAAAAAHAA0AAQAaAAEAAAAIAAwAAQAaAAIAAAAIAA0AAQAaAAMAAAAJAAwAAQAaAAAAAAAJAA0AAQAaAAEAAAAKAAwAAQAaAAIAAAAKAA0AAQAaAAMAAAALAAwAAQAaAAAAAAALAA0AAQAaAAEAAAAMAAwAAQAaAAIAAAAMAA0AAQAaAAMAAAD5/+7/AQAaAAAAAAD5/+//AQAaAAEAAAD6/+7/AQAaAAIAAAD6/+//AQAaAAMAAAD3/+7/AQAaAAAAAAD3/+//AQAaAAEAAAD4/+7/AQAaAAIAAAD4/+//AQAaAAMAAAD1/+7/AQAaAAAAAAD1/+//AQAaAAEAAAD2/+7/AQAaAAIAAAD2/+//AQAaAAMAAADz/+7/AQAaAAAAAADz/+//AQAaAAEAAAD0/+7/AQAaAAIAAAD0/+//AQAaAAMAAAAFAO7/AQAaAAAAAAAFAO//AQAaAAEAAAAGAO7/AQAaAAIAAAAGAO//AQAaAAMAAAAHAO7/AQAaAAAAAAAHAO//AQAaAAEAAAAIAO7/AQAaAAIAAAAIAO//AQAaAAMAAAAJAO7/AQAaAAAAAAAJAO//AQAaAAEAAAAKAO7/AQAaAAIAAAAKAO//AQAaAAMAAAALAO7/AQAaAAAAAAALAO//AQAaAAEAAAAMAO7/AQAaAAIAAAAMAO//AQAaAAMAAAATAOz/AQAaAAAAAAATAO3/AQAaAAEAAAA=")
+tile_set = ExtResource("3_uscbe")
+
+[node name="Goal" parent="." node_paths=PackedStringArray("level") instance=ExtResource("2_rv6uj")]
+position = Vector2(0, 272)
+level = NodePath("..")
+
+[node name="Gimmicks" type="Node2D" parent="."]
+
+[node name="SandPits" type="Node2D" parent="Gimmicks"]
+
+[node name="SandPit2" parent="Gimmicks/SandPits" instance=ExtResource("5_1e5qd")]
+position = Vector2(-512, -256)
+
+[node name="Polygon2D" parent="Gimmicks/SandPits/SandPit2" index="0"]
+polygon = PackedVector2Array(184, 568, 184, 464, 440, 464, 440, 568)
+
+[node name="SandPit3" parent="Gimmicks/SandPits" instance=ExtResource("5_1e5qd")]
+position = Vector2(-512, -256)
+
+[node name="Polygon2D" parent="Gimmicks/SandPits/SandPit3" index="0"]
+polygon = PackedVector2Array(584, 568, 584, 464, 840, 464, 840, 568)
+
+[node name="SandPit4" parent="Gimmicks/SandPits" instance=ExtResource("5_1e5qd")]
+position = Vector2(-512, -256)
+
+[node name="Polygon2D" parent="Gimmicks/SandPits/SandPit4" index="0"]
+polygon = PackedVector2Array(184, -8, 184, -72, 840, -72, 840, -8, 720, -24, 576, -8, 416, -24, 304, -24)
+
+[node name="Blocks" type="Node2D" parent="."]
+
+[node name="DBlock4" parent="Blocks" node_paths=PackedStringArray("level") instance=ExtResource("7_gw5pg")]
+position = Vector2(3.05176e-05, 208)
+scale = Vector2(3, 1)
+shader = SubResource("ShaderMaterial_nwom8")
+level = NodePath("../..")
+
+[node name="Collectibles" type="Node2D" parent="."]
+
+[node name="SmileyRing" parent="Collectibles" node_paths=PackedStringArray("c_parent", "level") instance=ExtResource("8_prb0p")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(0, -80)
+c_parent = NodePath("../Smiley1")
+color = Color(1, 0.55, 0.55, 1)
+time_given = 30.0
+level = NodePath("../..")
+
+[node name="SmileyRing2" parent="Collectibles" node_paths=PackedStringArray("c_parent", "level") instance=ExtResource("8_prb0p")]
+modulate = Color(1, 0.9325, 0.55, 1)
+position = Vector2(-160, 32)
+c_parent = NodePath("../Smiley2")
+time_given = 30.0
+level = NodePath("../..")
+
+[node name="SmileyRing3" parent="Collectibles" node_paths=PackedStringArray("c_parent", "level") instance=ExtResource("8_prb0p")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(288, 32)
+c_parent = NodePath("../Smiley3")
+color = Color(0.55, 1, 0.6025, 1)
+time_given = 30.0
+level = NodePath("../..")
+
+[node name="SmileyRing4" parent="Collectibles" node_paths=PackedStringArray("c_parent", "level") instance=ExtResource("8_prb0p")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(-288, 160)
+c_parent = NodePath("../Smiley4")
+color = Color(0.55, 0.85, 1, 1)
+time_given = 30.0
+level = NodePath("../..")
+
+[node name="SmileyRing5" parent="Collectibles" node_paths=PackedStringArray("c_parent", "level") instance=ExtResource("8_prb0p")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(288, -160)
+c_parent = NodePath("../Smiley5")
+color = Color(1, 0.75, 0.4, 1)
+time_given = 30.0
+level = NodePath("../..")
+
+[node name="SmileyRing6" parent="Collectibles" node_paths=PackedStringArray("c_parent", "level") instance=ExtResource("8_prb0p")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(-256, -224)
+c_parent = NodePath("../Smiley6")
+color = Color(0.786667, 0.6, 1, 1)
+time_given = 30.0
+level = NodePath("../..")
+
+[node name="SmileyRing7" parent="Collectibles" node_paths=PackedStringArray("c_parent", "level") instance=ExtResource("8_prb0p")]
+modulate = Color(0.6, 1, 0.8, 1)
+position = Vector2(128, -224)
+c_parent = NodePath("../Smiley7")
+color = Color(0.6, 1, 0.8, 1)
+time_given = 30.0
+level = NodePath("../..")
+
+[node name="SmileyRing8" parent="Collectibles" node_paths=PackedStringArray("c_parent", "level") instance=ExtResource("8_prb0p")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(128, 160)
+c_parent = NodePath("../Smiley8")
+color = Color(1, 0.5, 0.8, 1)
+time_given = 30.0
+level = NodePath("../..")
+
+[node name="Smiley1" type="Node2D" parent="Collectibles"]
+
+[node name="SmileyCoin" parent="Collectibles/Smiley1" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(-128, -96)
+ring = NodePath("../../SmileyRing")
+level = NodePath("../../..")
+
+[node name="SmileyCoin2" parent="Collectibles/Smiley1" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(288, -160)
+ring = NodePath("../../SmileyRing")
+level = NodePath("../../..")
+
+[node name="SmileyCoin3" parent="Collectibles/Smiley1" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(96, -96)
+ring = NodePath("../../SmileyRing")
+level = NodePath("../../..")
+
+[node name="SmileyCoin4" parent="Collectibles/Smiley1" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(-256, 96)
+ring = NodePath("../../SmileyRing")
+level = NodePath("../../..")
+
+[node name="SmileyCoin5" parent="Collectibles/Smiley1" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(288, 96)
+ring = NodePath("../../SmileyRing")
+level = NodePath("../../..")
+
+[node name="SmileyCoin6" parent="Collectibles/Smiley1" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(-160, 32)
+ring = NodePath("../../SmileyRing")
+level = NodePath("../../..")
+
+[node name="SmileyCoin7" parent="Collectibles/Smiley1" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(-256, -224)
+ring = NodePath("../../SmileyRing")
+level = NodePath("../../..")
+
+[node name="SmileyCoin8" parent="Collectibles/Smiley1" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.55, 0.55, 1)
+position = Vector2(160, -48)
+ring = NodePath("../../SmileyRing")
+level = NodePath("../../..")
+
+[node name="Smiley2" type="Node2D" parent="Collectibles"]
+
+[node name="SmileyCoin" parent="Collectibles/Smiley2" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.933333, 0.54902, 1)
+position = Vector2(-64, -192)
+ring = NodePath("../../SmileyRing2")
+level = NodePath("../../..")
+
+[node name="SmileyCoin2" parent="Collectibles/Smiley2" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.933333, 0.54902, 1)
+position = Vector2(288, 32)
+ring = NodePath("../../SmileyRing2")
+level = NodePath("../../..")
+
+[node name="SmileyCoin3" parent="Collectibles/Smiley2" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.933333, 0.54902, 1)
+position = Vector2(160, 128)
+ring = NodePath("../../SmileyRing2")
+level = NodePath("../../..")
+
+[node name="SmileyCoin4" parent="Collectibles/Smiley2" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.933333, 0.54902, 1)
+position = Vector2(-192, -32)
+ring = NodePath("../../SmileyRing2")
+level = NodePath("../../..")
+
+[node name="SmileyCoin5" parent="Collectibles/Smiley2" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.933333, 0.54902, 1)
+position = Vector2(96, 32)
+ring = NodePath("../../SmileyRing2")
+level = NodePath("../../..")
+
+[node name="SmileyCoin6" parent="Collectibles/Smiley2" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.933333, 0.54902, 1)
+position = Vector2(-256, -96)
+ring = NodePath("../../SmileyRing2")
+level = NodePath("../../..")
+
+[node name="SmileyCoin7" parent="Collectibles/Smiley2" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.933333, 0.54902, 1)
+position = Vector2(224, -128)
+ring = NodePath("../../SmileyRing2")
+level = NodePath("../../..")
+
+[node name="SmileyCoin8" parent="Collectibles/Smiley2" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.933333, 0.54902, 1)
+position = Vector2(-160, 160)
+ring = NodePath("../../SmileyRing2")
+level = NodePath("../../..")
+
+[node name="Smiley3" type="Node2D" parent="Collectibles"]
+
+[node name="SmileyCoin" parent="Collectibles/Smiley3" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(-64, -32)
+ring = NodePath("../../SmileyRing3")
+level = NodePath("../../..")
+
+[node name="SmileyCoin2" parent="Collectibles/Smiley3" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(-96, 96)
+ring = NodePath("../../SmileyRing3")
+level = NodePath("../../..")
+
+[node name="SmileyCoin3" parent="Collectibles/Smiley3" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(128, -224)
+ring = NodePath("../../SmileyRing3")
+level = NodePath("../../..")
+
+[node name="SmileyCoin4" parent="Collectibles/Smiley3" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(0, 64)
+ring = NodePath("../../SmileyRing3")
+level = NodePath("../../..")
+
+[node name="SmileyCoin5" parent="Collectibles/Smiley3" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(-192, -160)
+ring = NodePath("../../SmileyRing3")
+level = NodePath("../../..")
+
+[node name="SmileyCoin6" parent="Collectibles/Smiley3" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(-288, 160)
+ring = NodePath("../../SmileyRing3")
+level = NodePath("../../..")
+
+[node name="SmileyCoin7" parent="Collectibles/Smiley3" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(224, 0)
+ring = NodePath("../../SmileyRing3")
+level = NodePath("../../..")
+
+[node name="SmileyCoin8" parent="Collectibles/Smiley3" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 1, 0.6025, 1)
+position = Vector2(-192, -224)
+ring = NodePath("../../SmileyRing3")
+level = NodePath("../../..")
+
+[node name="Smiley4" type="Node2D" parent="Collectibles"]
+
+[node name="SmileyCoin" parent="Collectibles/Smiley4" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(128, 160)
+ring = NodePath("../../SmileyRing4")
+level = NodePath("../../..")
+
+[node name="SmileyCoin2" parent="Collectibles/Smiley4" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(-288, -32)
+ring = NodePath("../../SmileyRing4")
+level = NodePath("../../..")
+
+[node name="SmileyCoin3" parent="Collectibles/Smiley4" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(160, -160)
+ring = NodePath("../../SmileyRing4")
+level = NodePath("../../..")
+
+[node name="SmileyCoin4" parent="Collectibles/Smiley4" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(0, -160)
+ring = NodePath("../../SmileyRing4")
+level = NodePath("../../..")
+
+[node name="SmileyCoin5" parent="Collectibles/Smiley4" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(256, 160)
+ring = NodePath("../../SmileyRing4")
+level = NodePath("../../..")
+
+[node name="SmileyCoin6" parent="Collectibles/Smiley4" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(288, -64)
+ring = NodePath("../../SmileyRing4")
+level = NodePath("../../..")
+
+[node name="SmileyCoin7" parent="Collectibles/Smiley4" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(-288, -160)
+ring = NodePath("../../SmileyRing4")
+level = NodePath("../../..")
+
+[node name="SmileyCoin8" parent="Collectibles/Smiley4" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.55, 0.85, 1, 1)
+position = Vector2(64, 128)
+ring = NodePath("../../SmileyRing4")
+level = NodePath("../../..")
+
+[node name="Smiley5" type="Node2D" parent="Collectibles"]
+
+[node name="SmileyCoin" parent="Collectibles/Smiley5" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(64, -32)
+ring = NodePath("../../SmileyRing5")
+level = NodePath("../../..")
+
+[node name="SmileyCoin2" parent="Collectibles/Smiley5" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(0, 128)
+ring = NodePath("../../SmileyRing5")
+level = NodePath("../../..")
+
+[node name="SmileyCoin3" parent="Collectibles/Smiley5" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(64, -224)
+ring = NodePath("../../SmileyRing5")
+level = NodePath("../../..")
+
+[node name="SmileyCoin4" parent="Collectibles/Smiley5" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(288, -224)
+ring = NodePath("../../SmileyRing5")
+level = NodePath("../../..")
+
+[node name="SmileyCoin5" parent="Collectibles/Smiley5" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(-288, 32)
+ring = NodePath("../../SmileyRing5")
+level = NodePath("../../..")
+
+[node name="SmileyCoin6" parent="Collectibles/Smiley5" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(224, 64)
+ring = NodePath("../../SmileyRing5")
+level = NodePath("../../..")
+
+[node name="SmileyCoin7" parent="Collectibles/Smiley5" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(160, 32)
+ring = NodePath("../../SmileyRing5")
+level = NodePath("../../..")
+
+[node name="SmileyCoin8" parent="Collectibles/Smiley5" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.75, 0.4, 1)
+position = Vector2(-128, -224)
+ring = NodePath("../../SmileyRing5")
+level = NodePath("../../..")
+
+[node name="Smiley6" type="Node2D" parent="Collectibles"]
+
+[node name="SmileyCoin" parent="Collectibles/Smiley6" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(-128, -160)
+ring = NodePath("../../SmileyRing6")
+level = NodePath("../../..")
+
+[node name="SmileyCoin2" parent="Collectibles/Smiley6" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(-64, -128)
+ring = NodePath("../../SmileyRing6")
+level = NodePath("../../..")
+
+[node name="SmileyCoin3" parent="Collectibles/Smiley6" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(96, -160)
+ring = NodePath("../../SmileyRing6")
+level = NodePath("../../..")
+
+[node name="SmileyCoin4" parent="Collectibles/Smiley6" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(224, -224)
+ring = NodePath("../../SmileyRing6")
+level = NodePath("../../..")
+
+[node name="SmileyCoin5" parent="Collectibles/Smiley6" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(-192, -96)
+ring = NodePath("../../SmileyRing6")
+level = NodePath("../../..")
+
+[node name="SmileyCoin6" parent="Collectibles/Smiley6" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(96, 96)
+ring = NodePath("../../SmileyRing6")
+level = NodePath("../../..")
+
+[node name="SmileyCoin7" parent="Collectibles/Smiley6" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(-224, 64)
+ring = NodePath("../../SmileyRing6")
+level = NodePath("../../..")
+
+[node name="SmileyCoin8" parent="Collectibles/Smiley6" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.786667, 0.6, 1, 1)
+position = Vector2(-96, 32)
+ring = NodePath("../../SmileyRing6")
+level = NodePath("../../..")
+
+[node name="Smiley7" type="Node2D" parent="Collectibles"]
+
+[node name="SmileyCoin" parent="Collectibles/Smiley7" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.6, 1, 0.8, 1)
+position = Vector2(160, -96)
+ring = NodePath("../../SmileyRing7")
+level = NodePath("../../..")
+
+[node name="SmileyCoin2" parent="Collectibles/Smiley7" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.6, 1, 0.8, 1)
+position = Vector2(224, -64)
+ring = NodePath("../../SmileyRing7")
+level = NodePath("../../..")
+
+[node name="SmileyCoin3" parent="Collectibles/Smiley7" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.6, 1, 0.8, 1)
+position = Vector2(288, -32)
+ring = NodePath("../../SmileyRing7")
+level = NodePath("../../..")
+
+[node name="SmileyCoin4" parent="Collectibles/Smiley7" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.6, 1, 0.8, 1)
+position = Vector2(-64, -96)
+ring = NodePath("../../SmileyRing7")
+level = NodePath("../../..")
+
+[node name="SmileyCoin5" parent="Collectibles/Smiley7" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.6, 1, 0.8, 1)
+position = Vector2(-160, 96)
+ring = NodePath("../../SmileyRing7")
+level = NodePath("../../..")
+
+[node name="SmileyCoin6" parent="Collectibles/Smiley7" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.6, 1, 0.8, 1)
+position = Vector2(-64, 128)
+ring = NodePath("../../SmileyRing7")
+level = NodePath("../../..")
+
+[node name="SmileyCoin7" parent="Collectibles/Smiley7" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.6, 1, 0.8, 1)
+position = Vector2(128, -64)
+ring = NodePath("../../SmileyRing7")
+level = NodePath("../../..")
+
+[node name="SmileyCoin8" parent="Collectibles/Smiley7" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(0.6, 1, 0.8, 1)
+ring = NodePath("../../SmileyRing7")
+level = NodePath("../../..")
+
+[node name="Smiley8" type="Node2D" parent="Collectibles"]
+
+[node name="SmileyCoin" parent="Collectibles/Smiley8" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(32, -112)
+ring = NodePath("../../SmileyRing8")
+level = NodePath("../../..")
+
+[node name="SmileyCoin2" parent="Collectibles/Smiley8" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(32, 32)
+ring = NodePath("../../SmileyRing8")
+level = NodePath("../../..")
+
+[node name="SmileyCoin3" parent="Collectibles/Smiley8" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(-128, -32)
+ring = NodePath("../../SmileyRing8")
+level = NodePath("../../..")
+
+[node name="SmileyCoin4" parent="Collectibles/Smiley8" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(-256, 0)
+ring = NodePath("../../SmileyRing8")
+level = NodePath("../../..")
+
+[node name="SmileyCoin5" parent="Collectibles/Smiley8" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(192, -192)
+ring = NodePath("../../SmileyRing8")
+level = NodePath("../../..")
+
+[node name="SmileyCoin6" parent="Collectibles/Smiley8" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(192, 96)
+ring = NodePath("../../SmileyRing8")
+level = NodePath("../../..")
+
+[node name="SmileyCoin7" parent="Collectibles/Smiley8" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(-224, -192)
+ring = NodePath("../../SmileyRing8")
+level = NodePath("../../..")
+
+[node name="SmileyCoin8" parent="Collectibles/Smiley8" node_paths=PackedStringArray("ring", "level") instance=ExtResource("9_squca")]
+modulate = Color(1, 0.5, 0.8, 1)
+position = Vector2(-32, 32)
+ring = NodePath("../../SmileyRing8")
+level = NodePath("../../..")
+
+[node name="SpeedToken" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(-288, -96)
+level = NodePath("../..")
+
+[node name="SpeedToken2" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(128, 0)
+level = NodePath("../..")
+
+[node name="SpeedToken3" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(-224, 128)
+level = NodePath("../..")
+
+[node name="SpeedToken4" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(-64, -64)
+level = NodePath("../..")
+
+[node name="SpeedToken5" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(64, -192)
+level = NodePath("../..")
+
+[node name="SpeedToken6" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(256, 96)
+level = NodePath("../..")
+
+[node name="SpeedToken7" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(224, -160)
+level = NodePath("../..")
+
+[node name="SpeedToken8" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(-160, -192)
+level = NodePath("../..")
+
+[node name="SpeedToken9" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(-128, 64)
+level = NodePath("../..")
+
+[node name="SpeedToken10" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(-192, -64)
+level = NodePath("../..")
+
+[node name="SpeedToken11" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(64, 64)
+level = NodePath("../..")
+
+[node name="SpeedToken12" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(192, 160)
+level = NodePath("../..")
+
+[node name="SpeedToken13" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(-64, 160)
+level = NodePath("../..")
+
+[node name="SpeedToken14" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(-64, -224)
+level = NodePath("../..")
+
+[node name="SpeedToken15" parent="Collectibles" node_paths=PackedStringArray("level") instance=ExtResource("10_xceh3")]
+position = Vector2(128, -128)
+level = NodePath("../..")
+
+[node name="Baddies" type="Node2D" parent="."]
+
+[node name="Player" type="Node2D" parent="."]
+
+[node name="Player" parent="Player" instance=ExtResource("3_s8ou8")]
+position = Vector2(0, -224)
+
+[node name="Uncannies" type="Node2D" parent="."]
+
+[node name="Ghost" parent="Uncannies" node_paths=PackedStringArray("target") instance=ExtResource("4_djl8t")]
+position = Vector2(0, -1472)
+target = NodePath("../../Player/Player")
+
+[node name="WinConfetti" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_wfb02")
+
+[node name="LevelHUD" parent="." node_paths=PackedStringArray("level") instance=ExtResource("6_7s45m")]
+visible = false
+level = NodePath("..")
+
+[editable path="Gimmicks/SandPits/SandPit2"]
+[editable path="Gimmicks/SandPits/SandPit3"]
+[editable path="Gimmicks/SandPits/SandPit4"]

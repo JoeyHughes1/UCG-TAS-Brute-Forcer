@@ -1,0 +1,61 @@
+[gd_resource type="SpriteFrames" load_steps=7 format=3 uid="uid://bgikkut2v78cq"]
+
+[ext_resource type="Texture2D" uid="uid://deoa44es5auxu" path="res://assetsNEW/graphics/menu/credits_people/credits_rob_ocs.png" id="1_3gcnk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ymlve"]
+atlas = ExtResource("1_3gcnk")
+region = Rect2(480, 80, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iln0k"]
+atlas = ExtResource("1_3gcnk")
+region = Rect2(320, 80, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgco7"]
+atlas = ExtResource("1_3gcnk")
+region = Rect2(560, 80, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4yky0"]
+atlas = ExtResource("1_3gcnk")
+region = Rect2(320, 80, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7gji3"]
+atlas = ExtResource("1_3gcnk")
+region = Rect2(400, 80, 80, 80)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_ymlve")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iln0k")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tgco7")
+}],
+"loop": true,
+"name": &"Shock",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4yky0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7gji3")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

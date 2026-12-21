@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://bnd7j8cp21od4"]
+
+[ext_resource type="Script" uid="uid://dn2l1g4n2fj5e" path="res://assetsNEW/scenes/objects/gimmicks/custom_events/ash_baby_event.gd" id="1_56v4j"]
+
+[node name="AshBabyEvent" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_56v4j")
+metadata/_custom_type_script = "uid://b406fkhoqcy1a"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://8vmj7c5cqn7n"]
+
+[ext_resource type="PackedScene" uid="uid://bhigfy3m2av2x" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg/power_line.glb" id="1_vx4if"]
+[ext_resource type="Material" uid="uid://b86kx3k3sa8h8" path="res://assetsNEW/graphics/materials/coaster_pylon.material" id="2_3v5i3"]
+[ext_resource type="Material" uid="uid://bmls5jw8f4qqa" path="res://assetsNEW/graphics/materials/coaster_power_line.material" id="3_bt3a7"]
+
+[node name="power_line" instance=ExtResource("1_vx4if")]
+
+[node name="Tower" parent="." index="0"]
+surface_material_override/0 = ExtResource("2_3v5i3")
+
+[node name="OuterWire" parent="." index="2"]
+surface_material_override/0 = ExtResource("3_bt3a7")
+
+[node name="InnerWire" parent="." index="3"]
+surface_material_override/0 = ExtResource("3_bt3a7")

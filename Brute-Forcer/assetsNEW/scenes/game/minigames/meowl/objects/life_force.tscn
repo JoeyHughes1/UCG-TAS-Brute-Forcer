@@ -1,0 +1,55 @@
+[gd_scene load_steps=9 format=3 uid="uid://devnxa204ik4m"]
+
+[ext_resource type="Script" uid="uid://cfism1peabbgx" path="res://assetsNEW/scenes/game/minigames/meowl/objects/life_force.gd" id="1_2es4r"]
+[ext_resource type="Texture2D" uid="uid://bgw5o2mbomj1y" path="res://assetsNEW/graphics/misc/blood_splat.png" id="1_q72gf"]
+[ext_resource type="AudioStream" uid="uid://b86tidrw2c58s" path="res://assetsNEW/sounds/minigame/meowl_slurp.ogg" id="3_gw7br"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_2es4r"]
+blend_mode = 1
+particles_animation = true
+particles_anim_h_frames = 4
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="Curve" id="Curve_gw7br"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.99999, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_0g8be"]
+curve = SubResource("Curve_gw7br")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_bs7h3"]
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+angle_min = -217.0
+angle_max = 235.1
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.2
+scale_max = 0.2
+scale_curve = SubResource("CurveTexture_0g8be")
+color = Color(1, 0, 0, 1)
+anim_speed_min = 2.0
+anim_speed_max = 4.14
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_bs7h3"]
+streams_count = 1
+stream_0/stream = ExtResource("3_gw7br")
+
+[node name="life_force" type="Node2D"]
+script = ExtResource("1_2es4r")
+
+[node name="blood" type="GPUParticles2D" parent="."]
+modulate = Color(2.206, 1, 2.941, 1)
+material = SubResource("CanvasItemMaterial_2es4r")
+scale = Vector2(0.5, 0.5)
+amount = 80
+texture = ExtResource("1_q72gf")
+process_material = SubResource("ParticleProcessMaterial_bs7h3")
+
+[node name="sfx_yum" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_bs7h3")
+volume_db = 9.0
+bus = &"Sound"
+
+[connection signal="finished" from="blood" to="." method="_on_blood_finished"]

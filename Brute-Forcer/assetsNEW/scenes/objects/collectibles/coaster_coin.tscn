@@ -1,0 +1,124 @@
+[gd_scene load_steps=19 format=3 uid="uid://jhi2biw666ad"]
+
+[ext_resource type="Script" uid="uid://d15kdruebyuy1" path="res://assetsNEW/scenes/objects/collectibles/collectible.gd" id="1_knxa6"]
+[ext_resource type="Texture2D" uid="uid://ct35k3tyjqc47" path="res://assetsNEW/graphics/collectibles/smiley_coin.png" id="2_knxa6"]
+[ext_resource type="Script" uid="uid://cglmj61ouuuyu" path="res://assetsNEW/scenes/objects/collectibles/coaster_coin_sprite.gd" id="3_h63xb"]
+[ext_resource type="PackedScene" uid="uid://ds53r8hpj8qk0" path="res://assetsNEW/scenes/objects/misc/score_popup.tscn" id="3_xcfff"]
+[ext_resource type="AudioStream" uid="uid://1ni8iy1a8kos" path="res://assetsNEW/sounds/collectibles/smileycoin.ogg" id="4_knxa6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dch5n"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(0, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rv0v0"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(130, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fpp43"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(260, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_paum1"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(390, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q4f0e"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(520, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bmr1l"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(650, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f5jc6"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(780, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awint"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(910, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k34vp"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(1040, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mmsq"]
+atlas = ExtResource("2_knxa6")
+region = Rect2(1170, 0, 130, 130)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bohqp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dch5n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rv0v0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fpp43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_paum1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q4f0e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bmr1l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f5jc6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awint")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k34vp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1mmsq")
+}],
+"loop": true,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jlnin"]
+radius = 11.1803
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_h63xb"]
+random_pitch = 1.3
+streams_count = 1
+stream_0/stream = ExtResource("4_knxa6")
+
+[node name="CoasterCoin" type="Area2D" node_paths=PackedStringArray("collect_sound", "graphic", "collision", "popup")]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("1_knxa6")
+collect_sound = NodePath("collect")
+graphic = NodePath("AnimatedSprite2D")
+collision = NodePath("CollisionShape2D")
+popup = NodePath("ScorePopup")
+death_FX = "NULL"
+do_thought = "Money"
+score_value = 50
+coin_multiply = true
+coin_multiply_value = 5
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+modulate = Color(1, 0.5, 0.5, 1)
+scale = Vector2(0.184615, 0.184615)
+sprite_frames = SubResource("SpriteFrames_bohqp")
+autoplay = "default"
+script = ExtResource("3_h63xb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_jlnin")
+
+[node name="ScorePopup" parent="." node_paths=PackedStringArray("object") instance=ExtResource("3_xcfff")]
+object = NodePath("..")
+
+[node name="collect" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_h63xb")
+bus = &"Sound"

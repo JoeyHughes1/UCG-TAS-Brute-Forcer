@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dhwspjy2bdpv2"]
+
+[ext_resource type="Script" uid="uid://ca5cp3ef8yotf" path="res://assetsNEW/scenes/objects/deco/rainbow_tiles.gd" id="1_uinnk"]
+
+[node name="RainbowTiles" type="Node"]
+script = ExtResource("1_uinnk")
+persist = true

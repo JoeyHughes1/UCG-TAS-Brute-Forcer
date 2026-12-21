@@ -1,0 +1,99 @@
+[gd_scene load_steps=14 format=3 uid="uid://5jliwg5pvtcx"]
+
+[ext_resource type="Texture2D" uid="uid://dft8g2fggq2x5" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_ufo.png" id="1_nf4gh"]
+[ext_resource type="Script" uid="uid://dljefp2iryc8r" path="res://assetsNEW/scenes/objects/deco/chuckle_ufo.gd" id="2_xk5eb"]
+[ext_resource type="AudioStream" uid="uid://2aprjbw33jqi" path="res://assetsNEW/sounds/gimmicks/cheers_hover.ogg" id="3_cidb0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_urvjq"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 0, 700, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33tkq"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 128, 700, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pn1n7"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 256, 700, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yy6ef"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 384, 700, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cidb0"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 512, 700, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_777r8"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 640, 700, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6axwn"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 768, 700, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j0rj4"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 896, 700, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p5nt1"]
+atlas = ExtResource("1_nf4gh")
+region = Rect2(0, 1024, 700, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mbuh7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_urvjq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33tkq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pn1n7")
+}],
+"loop": true,
+"name": &"Normal",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yy6ef")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cidb0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_777r8")
+}],
+"loop": true,
+"name": &"Panic",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6axwn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j0rj4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p5nt1")
+}],
+"loop": true,
+"name": &"Silly",
+"speed": 10.0
+}]
+
+[node name="Chuckle UFO" type="AnimatedSprite2D"]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_mbuh7")
+animation = &"Normal"
+script = ExtResource("2_xk5eb")
+anim = &"Normal"
+speed = 3
+
+[node name="Hover" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("3_cidb0")
+parameters/looping = true

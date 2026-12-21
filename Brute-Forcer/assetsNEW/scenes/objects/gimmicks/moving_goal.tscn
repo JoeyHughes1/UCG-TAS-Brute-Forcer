@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://cm8rbbktr1dt4"]
+
+[ext_resource type="Script" uid="uid://cd0pv2tn0hr56" path="res://assetsNEW/scenes/objects/gimmicks/moving_goal.gd" id="1_nljrw"]
+[ext_resource type="AudioStream" uid="uid://cl3srr5gqvpw6" path="res://assetsNEW/sounds/gimmicks/goal_laugh.ogg" id="2_80s64"]
+[ext_resource type="AudioStream" uid="uid://d3xertma53efo" path="res://assetsNEW/sounds/gimmicks/goal_run.ogg" id="2_gn1cf"]
+[ext_resource type="AudioStream" uid="uid://c51touhvki8nc" path="res://assetsNEW/sounds/gimmicks/goal_gasp.ogg" id="4_sibvh"]
+
+[node name="MovingGoal" type="Node"]
+script = ExtResource("1_nljrw")
+
+[node name="run" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_gn1cf")
+volume_db = -8.0
+autoplay = true
+bus = &"Sound"
+
+[node name="laugh" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_80s64")
+bus = &"Sound"
+
+[node name="cry" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_sibvh")
+bus = &"Sound"

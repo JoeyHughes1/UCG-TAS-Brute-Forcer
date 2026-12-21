@@ -1,0 +1,172 @@
+[gd_scene load_steps=15 format=3 uid="uid://pdyjd4uyd65y"]
+
+[ext_resource type="Script" uid="uid://b3go1gw8qpgxq" path="res://assetsNEW/scenes/game/minigames/meowl/objects/meowligator.gd" id="1_nctbd"]
+[ext_resource type="Texture2D" uid="uid://cjnhs3fxta34c" path="res://assetsNEW/graphics/minigames/meowl/meowligator.png" id="1_wji6a"]
+[ext_resource type="AudioStream" uid="uid://cna2yg5rbeair" path="res://assetsNEW/sounds/minigame/meowl_bite.ogg" id="3_u74d7"]
+[ext_resource type="AudioStream" uid="uid://b16487itheimr" path="res://assetsNEW/sounds/minigame/meowl_meowligator.ogg" id="4_206wr"]
+[ext_resource type="Texture2D" uid="uid://bgw5o2mbomj1y" path="res://assetsNEW/graphics/misc/blood_splat.png" id="5_vm2t8"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_0g8be"]
+particles_animation = true
+particles_anim_h_frames = 4
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
+[sub_resource type="Curve" id="Curve_vm2t8"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.99999, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_vm2t8"]
+curve = SubResource("Curve_vm2t8")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_wfbp1"]
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+angle_min = -217.0
+angle_max = 235.1
+spread = 180.0
+initial_velocity_min = 300.0
+initial_velocity_max = 500.0
+gravity = Vector3(-50, 300, 0)
+scale_min = 0.2
+scale_curve = SubResource("CurveTexture_vm2t8")
+anim_speed_min = 2.0
+anim_speed_max = 4.14
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u74d7"]
+size = Vector2(80, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nctbd"]
+size = Vector2(56, 224)
+
+[sub_resource type="Animation" id="Animation_wji6a"]
+resource_name = "Attack"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-24, -64), Vector2(40, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D2:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.349066, 1.5708]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sfx_meow")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [0.0],
+"method": &"play"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_nctbd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-24, -64)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D2:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.349066]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_u74d7"]
+_data = {
+&"Attack": SubResource("Animation_wji6a"),
+&"RESET": SubResource("Animation_nctbd")
+}
+
+[node name="Meowligator" type="Area2D"]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_nctbd")
+
+[node name="blood" type="GPUParticles2D" parent="."]
+modulate = Color(4.01176, 0, 0, 1)
+material = SubResource("CanvasItemMaterial_0g8be")
+position = Vector2(0, 16)
+scale = Vector2(0.5, 0.5)
+emitting = false
+amount = 24
+texture = ExtResource("5_vm2t8")
+lifetime = 0.5
+one_shot = true
+speed_scale = 1.5
+explosiveness = 0.72
+process_material = SubResource("ParticleProcessMaterial_wfbp1")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(-24, -64)
+rotation = 0.349066
+texture = ExtResource("1_wji6a")
+centered = false
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_u74d7")
+debug_color = Color(1, 0.6, 0.701961, 0.419608)
+
+[node name="AttackHitbox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 138
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox"]
+position = Vector2(4, 128)
+shape = SubResource("RectangleShape2D_nctbd")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_u74d7")
+}
+
+[node name="sfx_bite" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_u74d7")
+volume_db = 4.0
+bus = &"Sound"
+
+[node name="sfx_meow" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_206wr")
+volume_db = 2.0
+bus = &"Sound"
+
+[connection signal="area_entered" from="AttackHitbox" to="." method="_on_attack_hitbox_area_entered"]
+[connection signal="body_entered" from="AttackHitbox" to="." method="_on_attack_hitbox_body_entered"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

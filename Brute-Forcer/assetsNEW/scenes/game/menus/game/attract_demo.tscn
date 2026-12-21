@@ -1,0 +1,71 @@
+[gd_scene load_steps=31 format=3 uid="uid://bke0wuwlro8io"]
+
+[ext_resource type="Script" uid="uid://c62dbv50rp8l2" path="res://assetsNEW/scenes/game/menus/game/attract_demo.gd" id="1_1cyar"]
+[ext_resource type="Script" uid="uid://b7vyaqdu815hj" path="res://assetsNEW/scenes/game/levels/attract_data/attract_data.gd" id="2_wnwfh"]
+[ext_resource type="Resource" uid="uid://cny01835yqddk" path="res://assetsNEW/scenes/game/levels/attract_data/attract1_01.tres" id="3_06mdw"]
+[ext_resource type="Resource" uid="uid://uri3gx0ngees" path="res://assetsNEW/scenes/game/levels/attract_data/attract1_02.tres" id="4_3cwk3"]
+[ext_resource type="AudioStream" uid="uid://djtrtjxibt126" path="res://assetsNEW/music/musDemo.ogg" id="4_06mdw"]
+[ext_resource type="FontFile" uid="uid://cep5kfn2ih83v" path="res://assetsNEW/fonts/impact.ttf" id="5_bypoe"]
+[ext_resource type="Resource" uid="uid://u24l4xufuh4n" path="res://assetsNEW/scenes/game/levels/attract_data/attract1_03.tres" id="5_jp2xt"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="6_38pyr"]
+[ext_resource type="Resource" uid="uid://bkjib8jsmh5ay" path="res://assetsNEW/scenes/game/levels/attract_data/attract1_04.tres" id="6_40o0b"]
+[ext_resource type="Resource" uid="uid://ca7rapedc28sr" path="res://assetsNEW/scenes/game/levels/attract_data/attract1_05.tres" id="7_brd62"]
+[ext_resource type="Resource" uid="uid://bbuha3vjiuxci" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_01.tres" id="8_w37vv"]
+[ext_resource type="Resource" uid="uid://bana10rk6gtqf" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_01b.tres" id="9_l0vuv"]
+[ext_resource type="Resource" uid="uid://dkcwc8gsjosm7" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_02.tres" id="10_l0vuv"]
+[ext_resource type="Resource" uid="uid://dmf0agy4j5jlt" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_03.tres" id="11_jmmqd"]
+[ext_resource type="Resource" uid="uid://baudg603e4hn0" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_04.tres" id="12_fjt1h"]
+[ext_resource type="Resource" uid="uid://b6uxxernsmjqd" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_05.tres" id="13_432pa"]
+[ext_resource type="Resource" uid="uid://dpewm0yrwxdsn" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_04alt.tres" id="14_432pa"]
+[ext_resource type="Resource" uid="uid://bkly0h0g80b62" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_05alt.tres" id="15_618a3"]
+[ext_resource type="Resource" uid="uid://cb4idhull8prs" path="res://assetsNEW/scenes/game/levels/attract_data/attract0_01c.tres" id="16_618a3"]
+[ext_resource type="Resource" uid="uid://2elsqk1oat65" path="res://assetsNEW/scenes/game/levels/attract_data/attract1_06.tres" id="17_5cn5f"]
+[ext_resource type="Resource" uid="uid://b24dwmddd1mpm" path="res://assetsNEW/scenes/game/levels/attract_data/attract1_06alt.tres" id="18_81lvb"]
+[ext_resource type="Resource" uid="uid://1ep7r1xbbtcx" path="res://assetsNEW/scenes/game/levels/attract_data/attract2_10.tres" id="19_cqh1t"]
+[ext_resource type="Resource" uid="uid://btbgf1u5q7twy" path="res://assetsNEW/scenes/game/levels/attract_data/attract2_10alt.tres" id="20_55uxs"]
+[ext_resource type="Resource" uid="uid://ba56hufwucoxx" path="res://assetsNEW/scenes/game/levels/attract_data/attract2_03.tres" id="21_t6s4j"]
+[ext_resource type="Resource" uid="uid://d1qmojp8kqp06" path="res://assetsNEW/scenes/game/levels/attract_data/attract2_17.tres" id="22_67c1q"]
+[ext_resource type="Resource" uid="uid://b8g4s1yujvw4w" path="res://assetsNEW/scenes/game/levels/attract_data/attract3_04.tres" id="23_33qx2"]
+[ext_resource type="Resource" uid="uid://ehd5wxcrf13i" path="res://assetsNEW/scenes/game/levels/attract_data/attract3_08.tres" id="24_33qx2"]
+[ext_resource type="Resource" uid="uid://bnjby747escfe" path="res://assetsNEW/scenes/game/levels/attract_data/attract3_08_alt.tres" id="25_uavnl"]
+[ext_resource type="Resource" uid="uid://gu71w1geyp76" path="res://assetsNEW/scenes/game/levels/attract_data/attract3_08_alt2.tres" id="26_1b8ou"]
+[ext_resource type="Resource" uid="uid://bayk7afw5ntb" path="res://assetsNEW/scenes/game/levels/attract_data/attract3_12.tres" id="27_scjsr"]
+
+[node name="AttractDemo" type="Node2D"]
+script = ExtResource("1_1cyar")
+demos = Array[ExtResource("2_wnwfh")]([ExtResource("8_w37vv"), ExtResource("9_l0vuv"), ExtResource("16_618a3"), ExtResource("10_l0vuv"), ExtResource("11_jmmqd"), ExtResource("14_432pa"), ExtResource("12_fjt1h"), ExtResource("13_432pa"), ExtResource("15_618a3"), ExtResource("3_06mdw"), ExtResource("4_3cwk3"), ExtResource("5_jp2xt"), ExtResource("6_40o0b"), ExtResource("7_brd62"), ExtResource("17_5cn5f"), ExtResource("18_81lvb"), ExtResource("19_cqh1t"), ExtResource("20_55uxs"), ExtResource("21_t6s4j"), ExtResource("22_67c1q"), ExtResource("23_33qx2"), ExtResource("24_33qx2"), ExtResource("25_uavnl"), ExtResource("26_1b8ou"), ExtResource("27_scjsr")])
+
+[node name="musDemo" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_06mdw")
+autoplay = true
+bus = &"Music"
+
+[node name="AttractHUD" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="RichTextLabel" type="RichTextLabel" parent="AttractHUD"]
+offset_left = 256.0
+offset_right = 768.0
+offset_bottom = 64.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("5_bypoe")
+theme_override_font_sizes/normal_font_size = 25
+bbcode_enabled = true
+text = "[pulse]DEMO PLAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="AttractHUD"]
+offset_left = 256.0
+offset_top = 448.0
+offset_right = 768.0
+offset_bottom = 512.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("6_38pyr")
+theme_override_font_sizes/normal_font_size = 16
+bbcode_enabled = true
+text = "[pulse]Click anywhere to return to the Title Screen"
+horizontal_alignment = 1
+vertical_alignment = 1

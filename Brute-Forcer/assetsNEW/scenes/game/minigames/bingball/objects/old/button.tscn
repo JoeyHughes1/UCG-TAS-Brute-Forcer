@@ -1,0 +1,49 @@
+[gd_scene load_steps=6 format=3 uid="uid://cn25xksyb21vt"]
+
+[ext_resource type="Texture2D" uid="uid://mqboeflwkwxd" path="res://assetsNEW/graphics/minigames/bingball/button_base.png" id="1_2hooa"]
+[ext_resource type="Script" uid="uid://cui0fssq8x5mb" path="res://assetsNEW/scenes/game/minigames/bingball/objects/old/button.gd" id="1_mov73"]
+[ext_resource type="Texture2D" uid="uid://cmemqe6e6asn" path="res://assetsNEW/graphics/minigames/bingball/button_cap.png" id="2_soy66"]
+[ext_resource type="AudioStream" uid="uid://n4geuuaeg764" path="res://assetsNEW/sounds/collectibles/boost.ogg" id="4_bkllu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mov73"]
+size = Vector2(4, 22)
+
+[node name="Button" type="Node2D" node_paths=PackedStringArray("cap", "cap_indent", "sound")]
+script = ExtResource("1_mov73")
+color = Color(0.99, 0.198, 0.198, 1)
+reset_time = 1.0
+cap = NodePath("Cap")
+cap_indent = NodePath("CapIndent")
+sound = NodePath("AudioStreamPlayer")
+
+[node name="Base" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_2hooa")
+
+[node name="Cap" type="Sprite2D" parent="."]
+modulate = Color(0.99, 0.198, 0.198, 1)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_soy66")
+
+[node name="BallDetector" type="Area2D" parent="Cap"]
+scale = Vector2(2, 2)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cap/BallDetector"]
+position = Vector2(20, 0)
+shape = SubResource("RectangleShape2D_mov73")
+
+[node name="CapIndent" type="Marker2D" parent="."]
+position = Vector2(-8, 0)
+gizmo_extents = 8.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(18, -13, 18, -11, 18, 11, 18, 13, 21, 14, 18, 15, -11, 21, -11, -23, 21, -14)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_bkllu")
+
+[connection signal="body_entered" from="Cap/BallDetector" to="." method="_on_ball_detector_body_entered"]

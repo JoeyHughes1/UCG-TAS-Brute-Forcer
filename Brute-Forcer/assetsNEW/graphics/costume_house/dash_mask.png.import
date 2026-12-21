@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://caho0pfj48t44"
+path="res://.godot/imported/dash_mask.png-aa86d219dcff2be0293d3ea49fb5b5ef.res"
+
+[deps]
+
+source_file="res://assetsNEW/graphics/costume_house/dash_mask.png"
+dest_files=["res://.godot/imported/dash_mask.png-aa86d219dcff2be0293d3ea49fb5b5ef.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

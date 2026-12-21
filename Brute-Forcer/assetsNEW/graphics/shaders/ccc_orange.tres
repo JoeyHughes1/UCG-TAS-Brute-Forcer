@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://bmnopjl1k8aay"]
+
+[ext_resource type="Shader" uid="uid://dcgchtiy6vm57" path="res://assetsNEW/graphics/shaders/colorswap.gdshader" id="1_dgfi5"]
+
+[resource]
+shader = ExtResource("1_dgfi5")
+shader_parameter/HighShade = Color(1, 0.716667, 0.5, 1)
+shader_parameter/MidShade = Color(1, 0.447, 0.21, 1)
+shader_parameter/LowShade = Color(0.44, 0.243173, 0.1716, 1)
+shader_parameter/ExtraShade = Color(0, 0, 0, 1)
+shader_parameter/alpha = 1.0

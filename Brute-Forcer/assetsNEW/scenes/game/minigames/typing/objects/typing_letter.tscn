@@ -1,0 +1,52 @@
+[gd_scene load_steps=5 format=3 uid="uid://b46rpacjx8iqe"]
+
+[ext_resource type="FontFile" uid="uid://bb152qtgi78wm" path="res://assetsNEW/fonts/times new roman.ttf" id="1_hdpq4"]
+[ext_resource type="Script" uid="uid://ch5om54uhhyrp" path="res://assetsNEW/scenes/game/minigames/typing/objects/typing_letter.gd" id="1_ufsos"]
+[ext_resource type="Texture2D" uid="uid://cuiv8tfiw8ma8" path="res://assetsNEW/graphics/player/costume_bingus_ghost.png" id="2_j2v0o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ufsos"]
+size = Vector2(48, 48)
+
+[node name="TypingLetter" type="CharacterBody2D"]
+collision_mask = 0
+script = ExtResource("1_ufsos")
+
+[node name="Polygon2D2" type="Polygon2D" parent="."]
+color = Color(0.6, 0.6, 0.6, 1)
+polygon = PackedVector2Array(-24, -24, -24, -8.22369, -32, 16, -24, 16, -16, 24, 16, 24, 24, 16, 32, 16, 24, -8.59595, 24, -24, 8, -32, -8, -32)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-2.84217e-14, -24)
+scale = Vector2(0.0625, 0.0625)
+texture = ExtResource("2_j2v0o")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0.36, 0.36, 0.36, 1)
+polygon = PackedVector2Array(-24, -24, -24, 16, -16, 24, 16, 24, 24, 16, 24, -24, 8, -16, -8, -16)
+
+[node name="HP" type="Label" parent="."]
+offset_left = -24.0
+offset_top = -64.0
+offset_right = 24.0
+offset_bottom = -32.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_hdpq4")
+theme_override_font_sizes/font_size = 20
+text = "1"
+horizontal_alignment = 1
+
+[node name="Letter" type="Label" parent="."]
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 24.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_hdpq4")
+theme_override_font_sizes/font_size = 40
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+shape = SubResource("RectangleShape2D_ufsos")

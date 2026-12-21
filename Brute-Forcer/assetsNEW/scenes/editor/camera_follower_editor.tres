@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="EditorObject" load_steps=7 format=3 uid="uid://cojty4akw6ewr"]
+
+[ext_resource type="Script" uid="uid://bchl5pftk28ly" path="res://assetsNEW/scenes/game/menus/leveleditor/editorObject.gd" id="1_vw0tp"]
+[ext_resource type="Script" uid="uid://bt6aj7toim5qv" path="res://assetsNEW/scenes/game/menus/leveleditor/editorVariable.gd" id="2_fuo73"]
+
+[sub_resource type="Resource" id="Resource_vw0tp"]
+script = ExtResource("2_fuo73")
+name = "Enable Smoothing"
+varname = "smoothing"
+isEnum = false
+isBool = true
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_fuo73"]
+script = ExtResource("2_fuo73")
+name = "Smoothing Speed"
+varname = "smoothing_speed"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_6pb17"]
+script = ExtResource("2_fuo73")
+name = "Segment Size (X)"
+varname = "segment_size_x"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_3tgyh"]
+script = ExtResource("2_fuo73")
+name = "Segment Size (Y)"
+varname = "segment_size_y"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[resource]
+script = ExtResource("1_vw0tp")
+variables = Array[ExtResource("2_fuo73")]([SubResource("Resource_vw0tp"), SubResource("Resource_fuo73"), SubResource("Resource_6pb17"), SubResource("Resource_3tgyh")])
+object = "uid://c2qatmcpu1uks"
+credit = "Mira"
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"

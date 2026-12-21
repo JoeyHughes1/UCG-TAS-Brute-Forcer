@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AttractData" load_steps=4 format=3 uid="uid://1ep7r1xbbtcx"]
+
+[ext_resource type="Script" uid="uid://d4g15foydi3ji" path="res://assetsNEW/scenes/game/levels/attract_data/attract_inputs.gd" id="1_cfn0k"]
+[ext_resource type="Script" uid="uid://b7vyaqdu815hj" path="res://assetsNEW/scenes/game/levels/attract_data/attract_data.gd" id="2_svwtb"]
+
+[sub_resource type="Resource" id="Resource_cfn0k"]
+script = ExtResource("1_cfn0k")
+wait_time = 60
+power = 800.0
+direction = Vector2(1, 0.25)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[resource]
+script = ExtResource("2_svwtb")
+world_ID = 2
+level_ID = 9
+inputs = Array[ExtResource("1_cfn0k")]([SubResource("Resource_cfn0k")])
+demo_time = 660
+credit = "fogwaves"
+metadata/_custom_type_script = "uid://b7vyaqdu815hj"

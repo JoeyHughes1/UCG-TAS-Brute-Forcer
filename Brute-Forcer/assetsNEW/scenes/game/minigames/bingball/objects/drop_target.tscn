@@ -1,0 +1,241 @@
+[gd_scene load_steps=16 format=3 uid="uid://cpy31hlj4157c"]
+
+[ext_resource type="Script" uid="uid://bv0hcs75y55by" path="res://assetsNEW/scenes/game/minigames/bingball/objects/drop_target.gd" id="1_k1vu4"]
+[ext_resource type="Texture2D" uid="uid://dv74muuqfeiy0" path="res://assetsNEW/graphics/HUD/r_uncanny.png" id="2_xnlb4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xnlb4"]
+resource_local_to_scene = true
+albedo_color = Color(0.789198, 0, 0.0803204, 1)
+metallic_specular = 0.78
+roughness = 0.66
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2555o"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_texture = ExtResource("2_xnlb4")
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="Animation" id="Animation_2f7i2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Drop:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Drop:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Stationary/Collision/CollisionShape3D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_xnlb4"]
+resource_name = "drop"
+length = 0.2
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Drop:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, -0.0134696), Vector3(0, -0.273052, 0.0550859)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Drop:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.245987, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Stationary/Collision/CollisionShape3D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_2555o"]
+resource_name = "popup"
+length = 0.4
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Drop:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -0.273052, 0.0550859), Vector3(0, 0, -0.0134696), Vector3(0, 0, -0.0134696), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Drop:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.3, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.245987, 0, 0), Vector3(-0.245987, 0, 0), Vector3(-0.245987, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Stationary/Collision/CollisionShape3D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2f7i2"]
+_data = {
+&"RESET": SubResource("Animation_2f7i2"),
+&"drop": SubResource("Animation_xnlb4"),
+&"popup": SubResource("Animation_2555o")
+}
+
+[sub_resource type="BoxMesh" id="BoxMesh_k1vu4"]
+size = Vector3(1, 1, 0.025)
+
+[sub_resource type="QuadMesh" id="QuadMesh_2f7i2"]
+size = Vector2(0.9, 0.9)
+center_offset = Vector3(0, 0, 0.015)
+
+[sub_resource type="BoxMesh" id="BoxMesh_auevv"]
+size = Vector3(0.125, 0.25, 0.02)
+
+[sub_resource type="QuadMesh" id="QuadMesh_2555o"]
+size = Vector2(1.1, 0.075)
+orientation = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_auevv"]
+shading_mode = 0
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xnlb4"]
+size = Vector3(1, 1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2f7i2"]
+size = Vector3(1, 1, 0.1)
+
+[node name="DropTarget" type="Node3D" node_paths=PackedStringArray("animations", "panel_offset", "dropped_sound_player", "collision_shape")]
+script = ExtResource("1_k1vu4")
+color = Color(0.789198, 0, 0.0803204, 1)
+graphic = ExtResource("2_xnlb4")
+animations = NodePath("AnimationPlayer")
+panel_offset = NodePath("Drop/PanelOffset")
+base_material = SubResource("StandardMaterial3D_xnlb4")
+graphic_material = SubResource("StandardMaterial3D_2555o")
+dropped_sound_player = NodePath("DroppedSound")
+collision_shape = NodePath("Stationary/Collision/CollisionShape3D")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_2f7i2")
+}
+
+[node name="Drop" type="Node3D" parent="."]
+
+[node name="PanelOffset" type="Node3D" parent="Drop"]
+transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 1, 0, 0.05, 0)
+
+[node name="HoleResizer" type="RemoteTransform3D" parent="Drop/PanelOffset"]
+remote_path = NodePath("../../../Stationary")
+update_position = false
+update_rotation = false
+
+[node name="PanelBase" type="MeshInstance3D" parent="Drop/PanelOffset"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("BoxMesh_k1vu4")
+skeleton = NodePath("../../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_xnlb4")
+
+[node name="Graphic" type="MeshInstance3D" parent="Drop/PanelOffset/PanelBase"]
+mesh = SubResource("QuadMesh_2f7i2")
+surface_material_override/0 = SubResource("StandardMaterial3D_2555o")
+
+[node name="Support" type="MeshInstance3D" parent="Drop"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.075, 0)
+mesh = SubResource("BoxMesh_auevv")
+surface_material_override/0 = SubResource("StandardMaterial3D_xnlb4")
+
+[node name="Stationary" type="Node3D" parent="."]
+transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Hole" type="MeshInstance3D" parent="Stationary"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, -0.012)
+mesh = SubResource("QuadMesh_2555o")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_auevv")
+
+[node name="Collision" type="StaticBody3D" parent="Stationary"]
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stationary/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.05)
+shape = SubResource("BoxShape3D_xnlb4")
+
+[node name="BallDetector" type="Area3D" parent="Stationary"]
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Stationary/BallDetector"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_2f7i2")
+debug_color = Color(0.155939, 0.684838, 0, 0.42)
+
+[node name="DroppedSound" type="AudioStreamPlayer" parent="."]
+
+[connection signal="body_entered" from="Stationary/BallDetector" to="." method="_on_ball_detector_body_entered"]

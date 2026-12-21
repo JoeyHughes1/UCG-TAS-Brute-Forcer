@@ -1,0 +1,212 @@
+[gd_scene load_steps=2 format=3 uid="uid://3ns7djbb3bq"]
+
+[ext_resource type="Script" uid="uid://bh6ctvqcrjyaa" path="res://assetsNEW/scenes/game/menus/debug/testing_win_viewer.gd" id="1_wwi3t"]
+
+[node name="TestingWinViewer" type="Node2D" node_paths=PackedStringArray("_level_buttons", "_level_requirements", "_level_name", "_par", "_time", "_ranks", "_worst_score", "_best_score", "_avg_score", "_wins_container")]
+script = ExtResource("1_wwi3t")
+_level_buttons = NodePath("CanvasLayer/Control/HBoxContainer/ScrollContainer/LevelButtons")
+_level_requirements = NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements")
+_level_name = NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelName")
+_par = NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/HBoxContainer/Par")
+_time = NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/HBoxContainer2/Time")
+_ranks = [NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/BadRank/BadScore"), NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/OkRank/OkScore"), NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/SwagRank/SwagScore"), NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/PeakRank/PeakScore")]
+_worst_score = NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer/WorstScore")
+_best_score = NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer2/BestScore")
+_avg_score = NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer3/AverageScore")
+_wins_container = NodePath("CanvasLayer/Control/HBoxContainer/VBoxContainer/ScrollContainer/Wins")
+music = -2
+hide_last_scene = true
+metadata/_custom_type_script = "uid://cpep1j5uc4dwr"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 20
+
+[node name="Control" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.251309, 0.251309, 0.251309, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/Control/HBoxContainer"]
+custom_minimum_size = Vector2(128, 0)
+layout_mode = 2
+
+[node name="LevelButtons" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VSeparator" type="VSeparator" parent="CanvasLayer/Control/HBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LevelName" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+
+[node name="LevelRequirements" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/HBoxContainer"]
+layout_mode = 2
+text = "Par:"
+
+[node name="Par" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/HBoxContainer"]
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+text = "0"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/HBoxContainer2"]
+layout_mode = 2
+text = "Time:"
+
+[node name="Time" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/HBoxContainer2"]
+layout_mode = 2
+text = "00:00"
+
+[node name="BadRank" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/BadRank"]
+layout_mode = 2
+text = "Bad:"
+
+[node name="BadScore" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/BadRank"]
+layout_mode = 2
+text = "0"
+
+[node name="OkRank" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/OkRank"]
+layout_mode = 2
+text = "Ok:"
+
+[node name="OkScore" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/OkRank"]
+layout_mode = 2
+text = "0"
+
+[node name="SwagRank" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/SwagRank"]
+layout_mode = 2
+text = "Swag:"
+
+[node name="SwagScore" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/SwagRank"]
+layout_mode = 2
+text = "0"
+
+[node name="PeakRank" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements"]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/PeakRank"]
+layout_mode = 2
+text = "Peak:"
+
+[node name="PeakScore" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/LevelRequirements/PeakRank"]
+layout_mode = 2
+text = "0"
+
+[node name="ScoresSummary" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer"]
+layout_mode = 2
+text = "Worst Score:"
+
+[node name="WorstScore" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer"]
+layout_mode = 2
+text = "0"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer2"]
+layout_mode = 2
+text = "Best Score:"
+
+[node name="BestScore" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer2"]
+layout_mode = 2
+text = "0"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer3"]
+layout_mode = 2
+text = "Avg. Score:"
+
+[node name="AverageScore" type="Label" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScoresSummary/HBoxContainer3"]
+layout_mode = 2
+text = "0"
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Wins" type="VBoxContainer" parent="CanvasLayer/Control/HBoxContainer/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LoadButton" type="Button" parent="CanvasLayer/Control"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -132.0
+offset_bottom = 31.0
+grow_horizontal = 0
+text = "Load Pthru Files"
+
+[node name="FileDialog" type="FileDialog" parent="CanvasLayer/Control"]
+title = "Open File(s)"
+ok_button_text = "Open"
+file_mode = 1
+access = 2
+filters = PackedStringArray("*.json")
+use_native_dialog = true
+
+[connection signal="pressed" from="CanvasLayer/Control/LoadButton" to="CanvasLayer/Control/FileDialog" method="popup_centered" binds= [Vector2i(320, 240)]]
+[connection signal="files_selected" from="CanvasLayer/Control/FileDialog" to="." method="_on_files_selected"]

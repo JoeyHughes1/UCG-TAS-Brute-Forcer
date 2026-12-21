@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://bu2wekjdw0bvc"]
+
+[ext_resource type="Texture2D" uid="uid://bbnvlth76r3lg" path="res://assetsNEW/graphics/editor/smiley_ring.png" id="1_58p78"]
+[ext_resource type="Script" uid="uid://c1xlxeyfe011f" path="res://assetsNEW/scenes/game/minigames/meowtos/joystick.gd" id="1_fj2qf"]
+[ext_resource type="Texture2D" uid="uid://b0dllysrtktof" path="res://assetsNEW/graphics/editor/smiley_coin.png" id="2_jyv7d"]
+[ext_resource type="Script" uid="uid://dyn54e4jb4qb" path="res://assetsNEW/scenes/game/minigames/meowtos/joyknob.gd" id="4_00uos"]
+
+[node name="MeowtosJoystick" type="Node2D"]
+script = ExtResource("1_fj2qf")
+
+[node name="Ring" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.235294)
+position = Vector2(0, 9.09495e-13)
+scale = Vector2(1.75824, 1.75824)
+texture = ExtResource("1_58p78")
+
+[node name="Knob" type="Sprite2D" parent="." node_paths=PackedStringArray("parent")]
+modulate = Color(0.611765, 0.611765, 1, 1)
+position = Vector2(4.76837e-07, -9.53674e-07)
+scale = Vector2(0.520325, 0.520325)
+texture = ExtResource("2_jyv7d")
+script = ExtResource("4_00uos")
+parent = NodePath("..")
+
+[node name="Button" type="Button" parent="."]
+modulate = Color(1, 1, 1, 0)
+offset_left = -80.0
+offset_top = -80.0
+offset_right = 80.0
+offset_bottom = 80.0
+
+[connection signal="button_down" from="Button" to="Knob" method="_on_button_button_down"]
+[connection signal="button_up" from="Button" to="Knob" method="_on_button_button_up"]

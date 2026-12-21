@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://ncp8lhbtcowq"]
+
+[ext_resource type="Script" uid="uid://buxmx8ov7v3if" path="res://assetsNEW/scenes/objects/gimmicks/custom_events/coaster_starter.gd" id="1_2jko1"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="2_3w63q"]
+
+[node name="CoasterStarter" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_2jko1")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="Skipping" type="Label" parent="CanvasLayer"]
+visible = false
+z_index = 15
+offset_left = 320.0
+offset_top = 480.0
+offset_right = 752.0
+offset_bottom = 512.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("2_3w63q")
+theme_override_font_sizes/font_size = 18
+text = "GAME_CutsceneFF"
+horizontal_alignment = 2
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

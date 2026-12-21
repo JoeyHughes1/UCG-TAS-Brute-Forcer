@@ -1,0 +1,124 @@
+[gd_scene load_steps=13 format=3 uid="uid://0lth0tsr3srm"]
+
+[ext_resource type="Script" uid="uid://bd6qa4ajpop43" path="res://assetsNEW/scenes/game/menus/pthru/pthru_select.gd" id="1_qvgna"]
+[ext_resource type="Texture2D" uid="uid://co1xumnwb2x2c" path="res://assetsNEW/graphics/menu/icon_delete.png" id="2_2onmf"]
+[ext_resource type="Texture2D" uid="uid://dr4i4fmsn1w3" path="res://assetsNEW/graphics/menu/icon_create.png" id="2_hauv1"]
+[ext_resource type="FontFile" uid="uid://bb152qtgi78wm" path="res://assetsNEW/fonts/times new roman.ttf" id="3_5ube4"]
+[ext_resource type="Texture2D" uid="uid://6uiv4rao7kwd" path="res://assetsNEW/graphics/menu/icon_load.png" id="3_pumvn"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="4_tbc8w"]
+[ext_resource type="Script" uid="uid://fro1kmpw13po" path="res://assetsNEW/scenes/menu_objects/buttons/fake_button.gd" id="9_7eb3g"]
+[ext_resource type="PackedScene" uid="uid://cq0euouvk44j2" path="res://assetsNEW/scenes/menu_objects/buttons/ps_mode_button.tscn" id="9_r45u7"]
+[ext_resource type="Texture2D" uid="uid://c8oi1w8c35rrq" path="res://assetsNEW/graphics/menu/file_new.png" id="10_imrtn"]
+
+[sub_resource type="Gradient" id="Gradient_jfg51"]
+offsets = PackedFloat32Array(0, 0.690141)
+colors = PackedColorArray(0, 0.8, 0.36, 1, 0, 0.583333, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_r45u7"]
+gradient = SubResource("Gradient_jfg51")
+width = 512
+height = 512
+fill_from = Vector2(1, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7eb3g"]
+size = Vector2(96, 96)
+
+[node name="PthruSelect" type="Node2D" node_paths=PackedStringArray("button_group")]
+script = ExtResource("1_qvgna")
+button_group = NodePath("Control/ScrollContainer/VBoxContainer")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+modulate = Color(1, 1, 1, 0.509804)
+texture = SubResource("GradientTexture2D_r45u7")
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="Header" type="Label" parent="."]
+offset_left = 352.0
+offset_right = 672.0
+offset_bottom = 64.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_outline_size = 3
+theme_override_fonts/font = ExtResource("3_5ube4")
+theme_override_font_sizes/font_size = 30
+text = "Select File to Play"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("4_tbc8w")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 3
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 288.0
+offset_top = 96.0
+offset_right = 608.0
+offset_bottom = 480.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+follow_focus = true
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/ScrollContainer"]
+layout_mode = 2
+
+[node name="Actions" type="Node2D" parent="."]
+
+[node name="0" type="Button" parent="Actions"]
+offset_left = 784.0
+offset_top = 160.0
+offset_right = 896.0
+offset_bottom = 224.0
+text = "NEW"
+icon = ExtResource("2_hauv1")
+alignment = 0
+icon_alignment = 2
+
+[node name="1" type="Button" parent="Actions"]
+offset_left = 784.0
+offset_top = 288.0
+offset_right = 896.0
+offset_bottom = 352.0
+text = "LOAD"
+icon = ExtResource("3_pumvn")
+alignment = 0
+icon_alignment = 2
+
+[node name="2" type="Button" parent="Actions"]
+offset_left = 784.0
+offset_top = 416.0
+offset_right = 896.0
+offset_bottom = 480.0
+text = "DELETE"
+icon = ExtResource("2_2onmf")
+alignment = 0
+icon_alignment = 2
+
+[node name="NewButton" type="Area2D" parent="." node_paths=PackedStringArray("parent")]
+position = Vector2(688, 240)
+script = ExtResource("9_7eb3g")
+parent = NodePath("..")
+GO_TO = 16
+to_overlay = true
+metadata/_custom_type_script = "uid://fro1kmpw13po"
+
+[node name="Sprite2D" type="Sprite2D" parent="NewButton"]
+texture = ExtResource("10_imrtn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NewButton"]
+shape = SubResource("RectangleShape2D_7eb3g")
+
+[node name="PSModeButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("9_r45u7")]
+position = Vector2(688, 384)
+parent = NodePath("..")

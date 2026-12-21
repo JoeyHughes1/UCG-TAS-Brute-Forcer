@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3 uid="uid://bjeqvrljkdf0m"]
+
+[ext_resource type="Texture2D" uid="uid://bypaq8ckgpa1m" path="res://assetsNEW/graphics/stage/deco/W1/water.png" id="1_rgre0"]
+[ext_resource type="Shader" uid="uid://digh75lugamna" path="res://assetsNEW/graphics/shaders/polygon_animated_normal.gdshader" id="1_v7brf"]
+[ext_resource type="Texture2D" uid="uid://nkhorsgbin8d" path="res://assetsNEW/graphics/stage/deco/W1/water_normalmap.png" id="2_v7brf"]
+[ext_resource type="Script" uid="uid://cqptjfnubi6dy" path="res://assetsNEW/scenes/objects/uncanny_mode/sewer_water.gd" id="3_v7brf"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4wj4x"]
+shader = ExtResource("1_v7brf")
+shader_parameter/color_texture = ExtResource("1_rgre0")
+shader_parameter/normal_texture = ExtResource("2_v7brf")
+shader_parameter/frames = Vector2(16, 1)
+shader_parameter/fps = 25.0
+shader_parameter/tile_size = Vector2(128, 128)
+shader_parameter/normal_depth = 4.0
+
+[node name="SewerWater" type="Polygon2D" node_paths=PackedStringArray("collision")]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_4wj4x")
+color = Color(0.526092, 0.855777, 0.368333, 0.75)
+polygon = PackedVector2Array(-72, -88, 144, -72, 136, 80, -104, 72, -200, -72)
+script = ExtResource("3_v7brf")
+collision = NodePath("GhostDetector/CollisionPolygon2D")
+
+[node name="GhostDetector" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+monitorable = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="GhostDetector"]
+
+[connection signal="body_entered" from="GhostDetector" to="." method="_on_ghost_detector_body_entered"]
+[connection signal="body_exited" from="GhostDetector" to="." method="_on_ghost_detector_body_exited"]

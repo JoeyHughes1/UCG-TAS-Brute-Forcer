@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3 uid="uid://cpreorgmfrobs"]
+
+[ext_resource type="PackedScene" uid="uid://cehngxn2lr5nk" path="res://assetsNEW/scenes/objects/ghost/red_demon.tscn" id="1_uw0wy"]
+[ext_resource type="Texture2D" uid="uid://ch2chau460osx" path="res://assetsNEW/graphics/player/radDemon.png" id="2_lubk2"]
+[ext_resource type="AudioStream" uid="uid://ca722shulcoim" path="res://assetsNEW/sounds/ghost/radDemonAppear.ogg" id="3_bwrfw"]
+
+[sub_resource type="Curve" id="Curve_2h3b4"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_elkds"]
+curve = SubResource("Curve_2h3b4")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_lubk2"]
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+spread = 180.0
+initial_velocity_min = 4.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.1
+scale_max = 0.6
+color = Color(0.446318, 0.633477, 1, 0.313726)
+alpha_curve = SubResource("CurveTexture_elkds")
+turbulence_enabled = true
+
+[node name="RadDemon" instance=ExtResource("1_uw0wy")]
+radical = true
+
+[node name="red" parent="." index="1"]
+process_material = SubResource("ParticleProcessMaterial_lubk2")
+
+[node name="Sprite2D" parent="." index="2"]
+texture = ExtResource("2_lubk2")
+offset = Vector2(0, -128)
+
+[node name="PointLight2D" parent="." index="5"]
+color = Color(0.359592, 0.479432, 1, 1)
+
+[node name="appear" parent="." index="7"]
+stream = ExtResource("3_bwrfw")

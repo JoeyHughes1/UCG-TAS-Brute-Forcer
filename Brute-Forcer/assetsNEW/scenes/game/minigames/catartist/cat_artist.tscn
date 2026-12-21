@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://bs6csmdqofjn0"]
+
+[ext_resource type="Script" uid="uid://ba0utj54fxlei" path="res://assetsNEW/scenes/game/minigames/catartist/cat_artist.gd" id="1_gla5g"]
+[ext_resource type="Texture2D" uid="uid://chalx7r7q2r5" path="res://assetsNEW/graphics/minigames/catartist/catartist.png" id="2_0eicv"]
+[ext_resource type="Texture2D" uid="uid://x30lgy5mi1kc" path="res://assetsNEW/graphics/minigames/catartist/wood.png" id="2_cwegm"]
+[ext_resource type="PackedScene" uid="uid://imbguxmhw1qp" path="res://assetsNEW/scenes/game/minigames/catartist/scenes/paint.tscn" id="2_twsbn"]
+
+[node name="CatArtist" type="Node2D"]
+script = ExtResource("1_gla5g")
+packed_minigame_scenes = Array[PackedScene]([null, ExtResource("2_twsbn")])
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 3
+
+[node name="Sprite2D2" type="Sprite2D" parent="HUD"]
+position = Vector2(128, 256)
+scale = Vector2(0.512, 1.024)
+texture = ExtResource("2_cwegm")
+
+[node name="Sprite2D" type="Sprite2D" parent="HUD"]
+position = Vector2(128, 64)
+texture = ExtResource("2_0eicv")

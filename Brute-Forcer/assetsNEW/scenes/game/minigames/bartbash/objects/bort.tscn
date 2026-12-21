@@ -1,0 +1,180 @@
+[gd_scene load_steps=27 format=3 uid="uid://bukgtrpy8jinv"]
+
+[ext_resource type="Script" uid="uid://bpmsxha3cuxg2" path="res://assetsNEW/scenes/game/minigames/bartbash/objects/bort.gd" id="1_a741k"]
+[ext_resource type="Shader" uid="uid://dcgchtiy6vm57" path="res://assetsNEW/graphics/shaders/colorswap.gdshader" id="2_4fq34"]
+[ext_resource type="Texture2D" uid="uid://dppoa3fp2oado" path="res://assetsNEW/graphics/minigames/bartbash/bort.png" id="3_mebr6"]
+[ext_resource type="Texture2D" uid="uid://c7olyrpl0smag" path="res://assetsNEW/graphics/minigames/bartbash/boom.png" id="4_wooti"]
+[ext_resource type="AudioStream" uid="uid://cfrdeppv4vws" path="res://assetsNEW/sounds/minigame/bart_ow.ogg" id="5_vbwi0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_celcr"]
+size = Vector2(40, 64)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i2mef"]
+shader = ExtResource("2_4fq34")
+shader_parameter/HighShade = Color(1, 1, 1, 1)
+shader_parameter/MidShade = Color(1, 0.5, 0.5, 1)
+shader_parameter/LowShade = Color(0, 0, 0, 1)
+shader_parameter/ExtraShade = Color(0.5, 0, 0, 1)
+shader_parameter/alpha = 1.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rdfy2"]
+size = Vector2(26.667, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dshue"]
+atlas = ExtResource("4_wooti")
+region = Rect2(0, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3tf7"]
+atlas = ExtResource("4_wooti")
+region = Rect2(71, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmw7u"]
+atlas = ExtResource("4_wooti")
+region = Rect2(142, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lw6pj"]
+atlas = ExtResource("4_wooti")
+region = Rect2(213, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w8sod"]
+atlas = ExtResource("4_wooti")
+region = Rect2(284, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4f8e4"]
+atlas = ExtResource("4_wooti")
+region = Rect2(355, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uuygy"]
+atlas = ExtResource("4_wooti")
+region = Rect2(426, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qvpxo"]
+atlas = ExtResource("4_wooti")
+region = Rect2(497, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ixj1j"]
+atlas = ExtResource("4_wooti")
+region = Rect2(568, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_giif5"]
+atlas = ExtResource("4_wooti")
+region = Rect2(639, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tmhf3"]
+atlas = ExtResource("4_wooti")
+region = Rect2(710, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pllnl"]
+atlas = ExtResource("4_wooti")
+region = Rect2(781, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uxdx2"]
+atlas = ExtResource("4_wooti")
+region = Rect2(852, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxfju"]
+atlas = ExtResource("4_wooti")
+region = Rect2(923, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xc134"]
+atlas = ExtResource("4_wooti")
+region = Rect2(994, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_okygp"]
+atlas = ExtResource("4_wooti")
+region = Rect2(1065, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7pllv"]
+atlas = ExtResource("4_wooti")
+region = Rect2(1136, 0, 71, 100)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4xony"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dshue")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3tf7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xmw7u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lw6pj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w8sod")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4f8e4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uuygy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qvpxo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ixj1j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_giif5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tmhf3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pllnl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uxdx2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxfju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xc134")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_okygp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7pllv")
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="Bart" type="CharacterBody2D"]
+collision_layer = 0
+collision_mask = 512
+script = ExtResource("1_a741k")
+
+[node name="Clickbox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Clickbox"]
+shape = SubResource("RectangleShape2D_celcr")
+debug_color = Color(0.936744, 1.66532e-05, 0.630914, 0.42)
+
+[node name="bart" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_i2mef")
+texture = ExtResource("3_mebr6")
+hframes = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(0.6, 0.533)
+shape = SubResource("RectangleShape2D_rdfy2")
+
+[node name="explode" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_4xony")
+
+[node name="ow" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_vbwi0")
+bus = &"Sound"
+
+[connection signal="mouse_entered" from="Clickbox" to="." method="_on_clickbox_mouse_entered"]
+[connection signal="mouse_exited" from="Clickbox" to="." method="_on_clickbox_mouse_exited"]
+[connection signal="animation_finished" from="explode" to="." method="_on_explode_animation_finished"]

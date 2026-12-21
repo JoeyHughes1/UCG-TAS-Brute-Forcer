@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://dpbitmk6iel2b"]
+
+[ext_resource type="Texture2D" uid="uid://hlejxm2qgq6d" path="res://assetsNEW/graphics/gimmicks/slots.png" id="1_obw58"]
+[ext_resource type="Script" uid="uid://c66yfb2l5h666" path="res://assetsNEW/scenes/objects/gimmicks/slot.gd" id="1_oorjr"]
+[ext_resource type="PackedScene" uid="uid://bl36wfyj200ad" path="res://assetsNEW/scenes/objects/deco/screen_overlay.tscn" id="3_8e1fj"]
+
+[node name="Slot" type="Sprite2D"]
+texture = ExtResource("1_obw58")
+hframes = 10
+script = ExtResource("1_oorjr")
+
+[node name="Screen Overlay" parent="." instance=ExtResource("3_8e1fj")]
+modulate = Color(1, 1, 1, 0.156863)
+scale = Vector2(2.375, 2)
+polygon = PackedVector2Array(-26.9474, -32, 26.9474, -32, 26.9474, 32, -26.9474, 32)

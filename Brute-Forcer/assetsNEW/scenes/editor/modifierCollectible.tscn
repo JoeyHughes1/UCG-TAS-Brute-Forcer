@@ -1,0 +1,140 @@
+[gd_scene load_steps=22 format=3 uid="uid://b33adjfusx0u"]
+
+[ext_resource type="Script" uid="uid://ba773mthxlv7r" path="res://assetsNEW/scenes/editor/modifier_collectible.gd" id="1_d8cdy"]
+[ext_resource type="Texture2D" uid="uid://d05fhobsekoms" path="res://assetsNEW/graphics/HUD/modifiers/E-bees.png" id="2_d8cdy"]
+[ext_resource type="Texture2D" uid="uid://5ukakje8egd" path="res://assetsNEW/graphics/HUD/modifiers/hard_mode.png" id="2_i0w8q"]
+[ext_resource type="PackedScene" uid="uid://ds53r8hpj8qk0" path="res://assetsNEW/scenes/objects/misc/score_popup.tscn" id="3_3b75y"]
+[ext_resource type="Texture2D" uid="uid://kprgexkvtobo" path="res://assetsNEW/graphics/HUD/modifiers/burst.png" id="3_xnnv0"]
+[ext_resource type="Texture2D" uid="uid://chkt7jgnnpdl4" path="res://assetsNEW/graphics/HUD/modifiers/telekinesis.png" id="4_kmemt"]
+[ext_resource type="Texture2D" uid="uid://chmn4oj1e1rg8" path="res://assetsNEW/graphics/HUD/modifiers/buddy.png" id="5_38vf0"]
+[ext_resource type="Texture2D" uid="uid://fefs1bj1k88i" path="res://assetsNEW/graphics/HUD/modifiers/parry.png" id="6_6pt5a"]
+[ext_resource type="Texture2D" uid="uid://8seth3dwv7bg" path="res://assetsNEW/graphics/HUD/modifiers/jumpy.png" id="7_0pc63"]
+[ext_resource type="Texture2D" uid="uid://cymbdbwtu7tbw" path="res://assetsNEW/graphics/HUD/modifiers/dizzy.png" id="8_12ulm"]
+[ext_resource type="Texture2D" uid="uid://dcnhc6tjnvoko" path="res://assetsNEW/graphics/HUD/modifiers/missiles.png" id="9_ba3xk"]
+[ext_resource type="Texture2D" uid="uid://cnj8nt1e3b1s" path="res://assetsNEW/graphics/HUD/modifiers/sticky.png" id="10_gbnqi"]
+[ext_resource type="Texture2D" uid="uid://bsqdchg6fnp66" path="res://assetsNEW/graphics/HUD/modifiers/god.png" id="11_b4e0d"]
+[ext_resource type="Texture2D" uid="uid://h7kqwpqiwapv" path="res://assetsNEW/graphics/HUD/modifiers/E-bort.png" id="12_xnnv0"]
+[ext_resource type="AudioStream" uid="uid://cfrcuef8bvl44" path="res://assetsNEW/sounds/game/endlessPass.ogg" id="13_i0w8q"]
+[ext_resource type="Texture2D" uid="uid://cftgpeoi6sgyq" path="res://assetsNEW/graphics/HUD/modifiers/easy_mode.png" id="14_38vf0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6qiua"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_i0w8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xnnv0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_kmemt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_38vf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6pt5a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0pc63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_12ulm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ba3xk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_gbnqi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_b4e0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_xnnv0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_d8cdy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_38vf0")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yttwi"]
+radius = 11.1803
+
+[sub_resource type="Animation" id="Animation_yttwi"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_d8cdy"]
+resource_name = "new_animation"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [-0.261799, 0.174533]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3b75y"]
+_data = {
+&"RESET": SubResource("Animation_yttwi"),
+&"new_animation": SubResource("Animation_d8cdy")
+}
+
+[node name="modifierCollect" type="Area2D" node_paths=PackedStringArray("collect_sound", "graphic", "collision", "popup")]
+collision_layer = 16
+collision_mask = 2
+script = ExtResource("1_d8cdy")
+collect_sound = NodePath("collect")
+graphic = NodePath("AnimatedSprite2D")
+collision = NodePath("CollisionShape2D")
+popup = NodePath("ScorePopup")
+metadata/_custom_type_script = "uid://d15kdruebyuy1"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_6qiua")
+autoplay = "default"
+speed_scale = 0.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_yttwi")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_3b75y")
+}
+autoplay = "new_animation"
+speed_scale = 0.5
+
+[node name="ScorePopup" parent="." node_paths=PackedStringArray("object") instance=ExtResource("3_3b75y")]
+object = NodePath("..")
+
+[node name="collect" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("13_i0w8q")
+pitch_scale = 1.2
+bus = &"Sound"
+
+[connection signal="collected" from="." to="." method="_on_collected"]

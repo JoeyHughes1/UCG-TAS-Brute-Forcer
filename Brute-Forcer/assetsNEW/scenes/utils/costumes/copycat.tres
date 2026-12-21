@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=3 format=3 uid="uid://cmx6gfa0n5wtf"]
+
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="1_y2bjp"]
+[ext_resource type="AudioStream" uid="uid://ct2h46uxbwaor" path="res://assetsNEW/sounds/ghost/cannyJumpscare.ogg" id="2_sckyb"]
+
+[resource]
+script = ExtResource("1_y2bjp")
+name = "UNLOCK_costume_copycat"
+sound = ExtResource("2_sckyb")
+ghost_costume = &"uncanny"
+metadata/_custom_type_script = "uid://nmd8effyhrm"

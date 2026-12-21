@@ -1,0 +1,49 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3 uid="uid://co3rb7x7p4s8i"]
+
+[ext_resource type="Texture2D" uid="uid://cx7lpwwfhx2ss" path="res://assetsNEW/graphics/menu/credits_people/credits_mira.png" id="1_6ad6c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t41oe"]
+atlas = ExtResource("1_6ad6c")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_re330"]
+atlas = ExtResource("1_6ad6c")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_44eug"]
+atlas = ExtResource("1_6ad6c")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pa3kh"]
+atlas = ExtResource("1_6ad6c")
+region = Rect2(64, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t41oe")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_re330")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_44eug")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pa3kh")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

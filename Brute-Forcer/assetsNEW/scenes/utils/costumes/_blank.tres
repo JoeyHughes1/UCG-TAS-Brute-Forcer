@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=5 format=3 uid="uid://ymai1ncqdqvy"]
+
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="1_lq6r4"]
+[ext_resource type="AudioStream" uid="uid://ct2h46uxbwaor" path="res://assetsNEW/sounds/ghost/cannyJumpscare.ogg" id="2_06l57"]
+
+[sub_resource type="Gradient" id="Gradient_lq6r4"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_06l57"]
+gradient = SubResource("Gradient_lq6r4")
+width = 512
+height = 512
+
+[resource]
+script = ExtResource("1_lq6r4")
+name = "BLANK"
+graphic = SubResource("GradientTexture2D_06l57")
+sound = ExtResource("2_06l57")
+ghost_costume = &"uncanny"
+metadata/_custom_type_script = "uid://nmd8effyhrm"

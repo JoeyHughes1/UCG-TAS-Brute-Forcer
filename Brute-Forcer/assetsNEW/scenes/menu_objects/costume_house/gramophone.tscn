@@ -1,0 +1,59 @@
+[gd_scene load_steps=9 format=3 uid="uid://6nt2tgjo5jur"]
+
+[ext_resource type="Script" uid="uid://5gv1ahnbqqlo" path="res://assetsNEW/scenes/menu_objects/costume_house/house_item.gd" id="1_3dfbf"]
+[ext_resource type="Texture2D" uid="uid://bgxb50a75y063" path="res://assetsNEW/graphics/costume_house/gramophone_outline.png" id="2_h5rok"]
+[ext_resource type="BitMap" uid="uid://cc7nsfx7q7sp5" path="res://assetsNEW/graphics/costume_house/gramophone_mask.png" id="3_dl0x5"]
+[ext_resource type="Texture2D" uid="uid://dfdqhacgwiwpy" path="res://assetsNEW/graphics/costume_house/gramophone_locked.png" id="3_mum1n"]
+[ext_resource type="Texture2D" uid="uid://c1nuxa40vf0sp" path="res://assetsNEW/graphics/costume_house/gramophone_diffuse.png" id="4_dl0x5"]
+[ext_resource type="Texture2D" uid="uid://2xwojjhhqd4n" path="res://assetsNEW/graphics/costume_house/gramophone_unlocked.tres" id="6_dl0x5"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="7_xeaox"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_bslwg"]
+light_mode = 1
+
+[node name="Gramophone" type="Node2D" node_paths=PackedStringArray("button", "default_visual", "locked_visual", "label")]
+script = ExtResource("1_3dfbf")
+unlock_condition = &"extra_sound_test"
+switch_scene = true
+go_to = 42
+button = NodePath("Button")
+default_visual = NodePath("Unlocked")
+locked_visual = NodePath("Locked")
+label = NodePath("Name")
+metadata/_custom_type_script = "uid://5gv1ahnbqqlo"
+
+[node name="Button" type="TextureButton" parent="."]
+offset_left = -64.0
+offset_top = -64.0
+offset_right = 64.0
+offset_bottom = 64.0
+texture_pressed = ExtResource("4_dl0x5")
+texture_hover = ExtResource("2_h5rok")
+texture_click_mask = ExtResource("3_dl0x5")
+
+[node name="Locked" type="Sprite2D" parent="."]
+texture = ExtResource("3_mum1n")
+
+[node name="Unlocked" type="Sprite2D" parent="."]
+texture = ExtResource("6_dl0x5")
+
+[node name="Name" type="Label" parent="."]
+visible = false
+z_index = 50
+material = SubResource("CanvasItemMaterial_bslwg")
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -136.0
+offset_top = -96.0
+offset_right = 136.0
+offset_bottom = -64.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("7_xeaox")
+theme_override_font_sizes/font_size = 20
+text = "UNLOCK_extra_sound_test"
+horizontal_alignment = 1

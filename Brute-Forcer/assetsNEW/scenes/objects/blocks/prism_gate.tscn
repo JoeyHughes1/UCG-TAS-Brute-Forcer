@@ -1,0 +1,297 @@
+[gd_scene load_steps=33 format=3 uid="uid://dlby0jauhf18f"]
+
+[ext_resource type="Texture2D" uid="uid://crvn6ckc7viyx" path="res://assetsNEW/graphics/gimmicks/dblock.png" id="1_fxlo0"]
+[ext_resource type="Script" uid="uid://ca7shr5gj4mgb" path="res://assetsNEW/scenes/objects/blocks/prism_gate.gd" id="1_k0fhl"]
+[ext_resource type="Shader" uid="uid://bhchlyllwyoqa" path="res://assetsNEW/graphics/shaders/colorswapShiny.gdshader" id="2_kq8w5"]
+[ext_resource type="Texture2D" uid="uid://dj3b5ela1affv" path="res://assetsNEW/graphics/gimmicks/dblock_normalmap.png" id="2_pki1l"]
+[ext_resource type="Texture2D" uid="uid://1gxwbdtdprpe" path="res://assetsNEW/graphics/gimmicks/lock.png" id="3_pki1l"]
+[ext_resource type="Texture2D" uid="uid://cm56tgnrryitb" path="res://assetsNEW/graphics/menu/prism.png" id="4_ibqh5"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="5_5ultg"]
+[ext_resource type="Texture2D" uid="uid://cessqe23uw8r4" path="res://assetsNEW/graphics/gimmicks/prism_gate_shards.png" id="7_xe8wl"]
+[ext_resource type="Texture2D" uid="uid://ckkalhq6uggy6" path="res://assetsNEW/graphics/gimmicks/prism_gate_shards_normal.png" id="8_kq8w5"]
+[ext_resource type="AudioStream" uid="uid://gjh4hb7kdra1" path="res://assetsNEW/sounds/gimmicks/slots_bad.ogg" id="10_hqjjb"]
+[ext_resource type="AudioStream" uid="uid://bx0m8ohoqtyqj" path="res://assetsNEW/sounds/gimmicks/prism_gate_shatter.ogg" id="11_hqjjb"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u25pm"]
+shader = ExtResource("2_kq8w5")
+shader_parameter/HighShade = Color(1, 0.901961, 0.698039, 1)
+shader_parameter/MidShade = Color(1, 0.8, 0.282353, 1)
+shader_parameter/LowShade = Color(0.872685, 0.731786, 1.15514e-06, 1)
+shader_parameter/ExtraShade = Color(1, 0.8, 0.282353, 1)
+shader_parameter/alpha = 0.61
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_ibqh5"]
+diffuse_texture = ExtResource("1_fxlo0")
+normal_texture = ExtResource("2_pki1l")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hqjjb"]
+size = Vector2(64, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fxwx8"]
+size = Vector2(64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vkee"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_284mv"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nutr"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rp3an"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7jcbk"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6aajl"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7wt5"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rsb1o"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7gmu"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqkpj"]
+atlas = ExtResource("4_ibqh5")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5ultg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7vkee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_284mv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3nutr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rp3an")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7jcbk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6aajl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7wt5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rsb1o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r7gmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nqkpj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_hqjjb"]
+diffuse_texture = ExtResource("7_xe8wl")
+normal_texture = ExtResource("8_kq8w5")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kq8w5"]
+atlas = SubResource("CanvasTexture_hqjjb")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="Curve" id="Curve_u25pm"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0.5), 0.0, 5.37572, 0, 0, Vector2(0.5, 1.5), 0.0, 0.0, 0, 0, Vector2(1, 0), -6.38502, 0.0, 0, 0]
+point_count = 3
+metadata/_snap_enabled = true
+metadata/_snap_count = 20
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqjjb"]
+atlas = SubResource("CanvasTexture_hqjjb")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4af1"]
+atlas = SubResource("CanvasTexture_hqjjb")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sq4l5"]
+atlas = SubResource("CanvasTexture_hqjjb")
+region = Rect2(16, 16, 16, 16)
+
+[node name="PrismGate" type="StaticBody2D" node_paths=PackedStringArray("break_hitbox", "break_hitbox_collision", "prism_text", "shard_particles", "special_graphic", "collision") groups=["GlassSolids"]]
+script = ExtResource("1_k0fhl")
+break_hitbox = NodePath("BreakHitbox")
+break_hitbox_collision = NodePath("BreakHitbox/CollisionShape2D")
+prism_text = NodePath("PrismLock/TotalPrisms")
+prism_number = 325
+shard_particles = [NodePath("Shards/Shards1"), NodePath("Shards/Shards2"), NodePath("Shards/Shards3"), NodePath("Shards/Shards4")]
+size = Vector2(64, 64)
+special_graphic = NodePath("NinePatchRect")
+collision = NodePath("CollisionShape2D")
+shader = SubResource("ShaderMaterial_u25pm")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+material = SubResource("ShaderMaterial_u25pm")
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+texture = SubResource("CanvasTexture_ibqh5")
+region_rect = Rect2(0, 0, 32, 32)
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_hqjjb")
+debug_color = Color(0, 0.595, 0.7, 0)
+
+[node name="BreakHitbox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BreakHitbox"]
+shape = SubResource("RectangleShape2D_fxwx8")
+
+[node name="PrismLock" type="Node2D" parent="."]
+
+[node name="lock" type="Sprite2D" parent="PrismLock"]
+position = Vector2(1.90735e-06, 1.43051e-06)
+scale = Vector2(3, 3)
+texture = ExtResource("3_pki1l")
+
+[node name="Prism" type="AnimatedSprite2D" parent="PrismLock"]
+position = Vector2(0, -16)
+sprite_frames = SubResource("SpriteFrames_5ultg")
+autoplay = "default"
+
+[node name="TotalPrisms" type="Label" parent="PrismLock"]
+offset_left = -32.0
+offset_top = -7.0
+offset_right = 32.0
+offset_bottom = 18.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("5_5ultg")
+theme_override_font_sizes/font_size = 22
+text = "325"
+horizontal_alignment = 1
+
+[node name="Shards" type="Node2D" parent="."]
+
+[node name="Shards1" type="CPUParticles2D" parent="Shards"]
+material = SubResource("ShaderMaterial_u25pm")
+emitting = false
+texture = SubResource("AtlasTexture_kq8w5")
+lifetime = 0.75
+one_shot = true
+explosiveness = 0.85
+lifetime_randomness = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(32, 32)
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 120.0
+initial_velocity_max = 240.0
+angular_velocity_min = -720.0
+angular_velocity_max = 720.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_max = 1.5
+scale_amount_curve = SubResource("Curve_u25pm")
+
+[node name="Shards2" type="CPUParticles2D" parent="Shards"]
+material = SubResource("ShaderMaterial_u25pm")
+emitting = false
+texture = SubResource("AtlasTexture_hqjjb")
+lifetime = 0.75
+one_shot = true
+explosiveness = 0.85
+lifetime_randomness = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(32, 32)
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 120.0
+initial_velocity_max = 240.0
+angular_velocity_min = -720.0
+angular_velocity_max = 720.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_max = 1.5
+scale_amount_curve = SubResource("Curve_u25pm")
+
+[node name="Shards3" type="CPUParticles2D" parent="Shards"]
+material = SubResource("ShaderMaterial_u25pm")
+emitting = false
+texture = SubResource("AtlasTexture_c4af1")
+lifetime = 0.75
+one_shot = true
+explosiveness = 0.85
+lifetime_randomness = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(32, 32)
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 120.0
+initial_velocity_max = 240.0
+angular_velocity_min = -720.0
+angular_velocity_max = 720.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_max = 1.5
+scale_amount_curve = SubResource("Curve_u25pm")
+
+[node name="Shards4" type="CPUParticles2D" parent="Shards"]
+material = SubResource("ShaderMaterial_u25pm")
+emitting = false
+texture = SubResource("AtlasTexture_sq4l5")
+lifetime = 0.75
+one_shot = true
+explosiveness = 0.85
+lifetime_randomness = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(32, 32)
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 120.0
+initial_velocity_max = 240.0
+angular_velocity_min = -720.0
+angular_velocity_max = 720.0
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_max = 1.5
+scale_amount_curve = SubResource("Curve_u25pm")
+
+[node name="sfxTooPoor" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_hqjjb")
+bus = &"Sound"
+
+[node name="sfxShatter" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_hqjjb")
+bus = &"Sound"
+
+[connection signal="body_entered" from="BreakHitbox" to="." method="_on_break_hitbox_body_entered"]

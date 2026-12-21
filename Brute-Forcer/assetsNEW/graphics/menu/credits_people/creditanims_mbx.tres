@@ -1,0 +1,34 @@
+[gd_resource type="SpriteFrames" load_steps=3 format=3 uid="uid://cewmcc7u8xeqb"]
+
+[ext_resource type="Texture2D" uid="uid://dex1o5023e075" path="res://assetsNEW/graphics/menu/credits_people/credits_mbx.png" id="1_ms2gv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8d4rf"]
+atlas = ExtResource("1_ms2gv")
+region = Rect2(0, 0, 48, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8d4rf")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8d4rf")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8d4rf")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

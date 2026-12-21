@@ -1,0 +1,281 @@
+[gd_scene load_steps=17 format=3 uid="uid://b8m258mat4ave"]
+
+[ext_resource type="Script" uid="uid://lwqb3105wyso" path="res://assetsNEW/scenes/game/minigames/typing/scenes/typing_level.gd" id="1_qrg2l"]
+[ext_resource type="Texture2D" uid="uid://chb7ymlfve5fu" path="res://assetsNEW/graphics/stage/deco/W6/WARNING_SIGN_OH_NO.png" id="2_6u0l4"]
+[ext_resource type="FontFile" uid="uid://byi3u2fpwlxph" path="res://assetsNEW/fonts/Square 721 Extended Bold.otf" id="3_d561y"]
+[ext_resource type="Texture2D" uid="uid://kv8npbmk7or7" path="res://assetsNEW/graphics/minigames/typing/pilot.png" id="4_eobos"]
+[ext_resource type="AudioStream" uid="uid://byxpwbinx5oiu" path="res://assetsNEW/music/minigames/musBadGuys.ogg" id="4_y3g82"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_qrg2l"]
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(512, 0, 0)
+emission_shape = 3
+emission_box_extents = Vector3(256, 0, 0)
+direction = Vector3(0, 1, 0)
+spread = 0.0
+initial_velocity_min = 200.0
+initial_velocity_max = 400.0
+gravity = Vector3(0, 0, 0)
+scale_max = 2.0
+
+[sub_resource type="Gradient" id="Gradient_6u0l4"]
+colors = PackedColorArray(0, 0, 0, 0, 1, 1, 1, 0.752941)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_eobos"]
+resource_local_to_scene = true
+frequency = 0.004
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_y3g82"]
+resource_local_to_scene = true
+seamless = true
+color_ramp = SubResource("Gradient_6u0l4")
+noise = SubResource("FastNoiseLite_eobos")
+
+[sub_resource type="Animation" id="Animation_qvfvl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Parallax2D/SpaceCloud:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_qrg2l"]
+resource_name = "color_change"
+length = 10.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Parallax2D/SpaceCloud:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5, 5, 7.5, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 0, 0, 1), Color(0.666667, 1, 0, 1), Color(0, 1, 0.666667, 1), Color(0, 0, 1, 1), Color(1, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qvfvl"]
+_data = {
+&"RESET": SubResource("Animation_qvfvl"),
+&"color_change": SubResource("Animation_qrg2l")
+}
+
+[sub_resource type="Animation" id="Animation_d561y"]
+resource_name = "Hurt"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HurtOverlay:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.627451), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pilot:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_6u0l4"]
+resource_name = "HurtBig"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HurtOverlay:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pilot:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [3, 0]
+}
+
+[sub_resource type="Animation" id="Animation_y3g82"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HurtOverlay:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pilot:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6u0l4"]
+_data = {
+&"Hurt": SubResource("Animation_d561y"),
+&"HurtBig": SubResource("Animation_6u0l4"),
+&"RESET": SubResource("Animation_y3g82")
+}
+
+[node name="TypingLevel" type="Node2D" node_paths=PackedStringArray("pilot", "hp_text", "diff_text", "stat_text", "hurt_anim")]
+script = ExtResource("1_qrg2l")
+pilot = NodePath("HUD/Pilot")
+hp_text = NodePath("HUD/HPText")
+diff_text = NodePath("HUD/DiffText")
+stat_text = NodePath("HUD/StatText")
+hurt_anim = NodePath("HUD/HurtAnim")
+
+[node name="BG" type="Node2D" parent="."]
+z_index = -5
+
+[node name="Polygon2D" type="Polygon2D" parent="BG"]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="BG"]
+amount = 200
+lifetime = 3.2
+process_material = SubResource("ParticleProcessMaterial_qrg2l")
+
+[node name="Parallax2D" type="Parallax2D" parent="BG"]
+repeat_size = Vector2(0, 512)
+autoscroll = Vector2(0, 10)
+repeat_times = 2
+
+[node name="SpaceCloud" type="Polygon2D" parent="BG/Parallax2D"]
+texture_repeat = 2
+position = Vector2(512, 256)
+color = Color(1, 0, 0, 1)
+texture = SubResource("NoiseTexture2D_y3g82")
+polygon = PackedVector2Array(-256, -256, 256, -256, 256, 256, -256, 256)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BG"]
+libraries = {
+&"": SubResource("AnimationLibrary_qvfvl")
+}
+autoplay = "color_change"
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.470588)
+position = Vector2(512, 480)
+scale = Vector2(0.125, 0.125)
+texture = ExtResource("2_6u0l4")
+
+[node name="LetterFolder" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="TargetSprite" type="Node2D" parent="."]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(0, 256)
+
+[node name="Line2D" type="Line2D" parent="TargetSprite"]
+z_index = -1
+points = PackedVector2Array(256, 0, 768, 0)
+width = 1.0
+
+[node name="Polygon2D" type="Polygon2D" parent="TargetSprite"]
+polygon = PackedVector2Array(256, -16, 256, 16, 272, 0)
+
+[node name="Polygon2D2" type="Polygon2D" parent="TargetSprite"]
+polygon = PackedVector2Array(768, -16, 768, 16, 752, 0)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 3
+
+[node name="Pilot" type="Sprite2D" parent="HUD"]
+position = Vector2(124, 148)
+scale = Vector2(0.96, 0.92)
+texture = ExtResource("4_eobos")
+hframes = 4
+
+[node name="ScoreText" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 248.0
+offset_right = 248.0
+offset_bottom = 280.0
+theme_override_fonts/font = ExtResource("3_d561y")
+text = "Score: 0"
+vertical_alignment = 1
+
+[node name="HPText" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 272.0
+offset_right = 248.0
+offset_bottom = 304.0
+theme_override_fonts/font = ExtResource("3_d561y")
+text = "Shields: 100"
+vertical_alignment = 1
+
+[node name="DiffText" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 296.0
+offset_right = 248.0
+offset_bottom = 328.0
+theme_override_fonts/font = ExtResource("3_d561y")
+text = "Sectors: 0"
+vertical_alignment = 1
+
+[node name="StatText" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 336.0
+offset_right = 248.0
+offset_bottom = 432.0
+theme_override_fonts/font = ExtResource("3_d561y")
+text = "Status: :P"
+autowrap_mode = 3
+
+[node name="HurtOverlay" type="Polygon2D" parent="HUD"]
+modulate = Color(1, 1, 1, 0)
+color = Color(1, 0, 0, 0.235294)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="HurtAnim" type="AnimationPlayer" parent="HUD"]
+libraries = {
+&"": SubResource("AnimationLibrary_6u0l4")
+}
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_y3g82")
+autoplay = true

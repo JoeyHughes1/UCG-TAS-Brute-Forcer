@@ -1,0 +1,108 @@
+[gd_scene load_steps=5 format=3 uid="uid://c1056o0oacxvw"]
+
+[ext_resource type="Script" uid="uid://bd6y3ul4lkku1" path="res://assetsNEW/scenes/game/minigames/bingball/objects/rail_path.gd" id="1_yg2c0"]
+[ext_resource type="Material" uid="uid://0sr5tnxuto6l" path="res://assetsNEW/graphics/minigames/bingball/models/materials/chrome.material" id="2_o03di"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ft43"]
+resource_local_to_scene = true
+metallic = 0.75
+metallic_specular = 0.0
+roughness = 0.25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o03di"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+albedo_color = Color(1, 1, 1, 0)
+
+[node name="RailPath" type="Path3D" node_paths=PackedStringArray("end_funnel")]
+script = ExtResource("1_yg2c0")
+end_funnel = NodePath("EndFunnel")
+rail_material = SubResource("StandardMaterial3D_3ft43")
+
+[node name="TubeCollision" type="CSGPolygon3D" parent="."]
+calculate_tangents = false
+use_collision = true
+collision_mask = 16
+polygon = PackedVector2Array(0.0027384, 0.195807, 0.147966, 0.14502, 0.202705, 0.00286939, 0.171782, -0.120736, 0.000556905, -0.201028, -0.140992, -0.138516, -0.19645, 0.00443094, -0.146719, 0.156067, -0.0105425, 0.19659, -0.00886788, 0.262925, -0.190278, 0.214664, -0.267119, 0.00361493, -0.196884, -0.188821, -0.00175805, -0.272834, 0.217279, -0.169511, 0.265976, 0.00443094, 0.214569, 0.200425, 0.00121186, 0.267424)
+mode = 2
+path_node = NodePath("..")
+path_interval_type = 1
+path_interval = 0.1
+path_simplify_angle = 0.0
+path_rotation = 2
+path_rotation_accurate = false
+path_local = true
+path_continuous_u = true
+path_u_distance = 1.0
+path_joined = false
+material = SubResource("StandardMaterial3D_o03di")
+
+[node name="LeftRail" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(-0.151295, -0.0891215, -0.0972087, -0.142112, -0.149107, -0.195103, -0.200462, -0.143204)
+mode = 2
+path_node = NodePath("..")
+path_interval_type = 0
+path_interval = 0.25
+path_simplify_angle = 0.0
+path_rotation = 2
+path_rotation_accurate = true
+path_local = true
+path_continuous_u = true
+path_u_distance = 1.0
+path_joined = false
+smooth_faces = true
+material = ExtResource("2_o03di")
+
+[node name="RightRail" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(0.156085, -0.0771415, 0.210331, -0.127628, 0.156085, -0.179722, 0.107212, -0.132461)
+mode = 2
+path_node = NodePath("..")
+path_interval_type = 0
+path_interval = 0.25
+path_simplify_angle = 0.0
+path_rotation = 2
+path_rotation_accurate = true
+path_local = true
+path_continuous_u = true
+path_u_distance = 1.0
+path_joined = false
+smooth_faces = true
+material = ExtResource("2_o03di")
+
+[node name="StartFunnel" type="Node3D" parent="."]
+
+[node name="Cylinder" type="CSGCylinder3D" parent="StartFunnel"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0.125)
+use_collision = true
+collision_mask = 16
+radius = 0.292969
+height = 0.25
+material = SubResource("StandardMaterial3D_o03di")
+
+[node name="HoleCutter" type="CSGCylinder3D" parent="StartFunnel/Cylinder"]
+transform = Transform3D(1, 0, 0, 0, -1, 8.74228e-08, 0, -8.74228e-08, -1, 0, -0.270467, -2.3645e-08)
+operation = 2
+radius = 0.3
+height = 0.842691
+cone = true
+material = SubResource("StandardMaterial3D_o03di")
+
+[node name="EndFunnel" type="Node3D" parent="."]
+
+[node name="Cylinder" type="CSGCylinder3D" parent="EndFunnel"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0.125)
+use_collision = true
+collision_mask = 16
+radius = 0.292969
+height = 0.25
+material = SubResource("StandardMaterial3D_o03di")
+
+[node name="HoleCutter" type="CSGCylinder3D" parent="EndFunnel/Cylinder"]
+transform = Transform3D(1, 0, 0, 0, -1, 8.74228e-08, 0, -8.74228e-08, -1, 0, -0.270467, -2.3645e-08)
+operation = 2
+radius = 0.3
+height = 0.842691
+cone = true
+material = SubResource("StandardMaterial3D_o03di")

@@ -1,0 +1,337 @@
+[gd_scene load_steps=14 format=3 uid="uid://urmwwed1ljjq"]
+
+[ext_resource type="Script" uid="uid://bawy2rb7oh8wn" path="res://assetsNEW/scenes/game/minigames/bingball/scenes/bingball_menu.gd" id="1_jqjje"]
+[ext_resource type="Shader" uid="uid://bjo7vwerkkh5h" path="res://assetsNEW/graphics/shaders/ska_plane.gdshader" id="2_5jqon"]
+[ext_resource type="Script" uid="uid://bvbnh80jjdxep" path="res://assetsNEW/scenes/game/minigames/bingball/pinball_machine_info.gd" id="2_k54cg"]
+[ext_resource type="Texture2D" uid="uid://470th07fwu6f" path="res://assetsNEW/graphics/minigames/bingball/ui/bingball_arrow_button_left.png" id="3_8djkf"]
+[ext_resource type="Texture2D" uid="uid://by347mlvdrgub" path="res://assetsNEW/graphics/minigames/bingball/textures/tables/stonks_poster.png" id="3_h73jh"]
+[ext_resource type="Texture2D" uid="uid://ccouue30lw7ng" path="res://assetsNEW/graphics/minigames/bingball/ui/bingball_arrow_button.png" id="4_k54cg"]
+[ext_resource type="AudioStream" uid="uid://nniiq8lm5pew" path="res://assetsNEW/music/minigames/musBingballMenu.ogg" id="7_nnmjp"]
+
+[sub_resource type="Resource" id="Resource_h73jh"]
+script = ExtResource("2_k54cg")
+name = "Stonks"
+poster = ExtResource("3_h73jh")
+bg_color_1 = Color(0, 0.584314, 0, 1)
+bg_color_2 = Color(0.0404334, 0.106916, 0.105783, 1)
+metadata/_custom_type_script = "uid://bvbnh80jjdxep"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4cwy3"]
+resource_local_to_scene = true
+shader = ExtResource("2_5jqon")
+shader_parameter/color_1 = Color(0.0707218, 0.0707218, 0.0707218, 1)
+shader_parameter/color_2 = Color(0.276214, 0.276214, 0.276214, 1)
+shader_parameter/checker_size = Vector2(48, 48)
+shader_parameter/pan_speed = Vector2(0, 64)
+shader_parameter/cycle_speed = Vector2(64, 0)
+shader_parameter/cycle_alternation = Vector2(1, 0)
+shader_parameter/uv_transform = Transform2D(1, 0, 0.75, 1, 0, 0)
+
+[sub_resource type="Animation" id="Animation_nnmjp"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node/Control/Posters/Poster2:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node/Control/Posters:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node/Control/Posters/Poster1:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.5, 0.5)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node/Control/Posters/Poster3:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.5, 0.5)]
+}
+
+[sub_resource type="Animation" id="Animation_h73jh"]
+resource_name = "next"
+length = 0.5
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node/Control/Posters/Poster2:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.5, 0.5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node/Control/Posters:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-320, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node/Control/Posters/Poster1:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.5, 0.5)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node/Control/Posters/Poster3:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.5, 0.5), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_hfm2r"]
+resource_name = "prev"
+length = 0.5
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Node/Control/Posters/Poster2:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.5, 0.5)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Node/Control/Posters:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(320, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Node/Control/Posters/Poster1:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.5, 0.5), Vector2(1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Node/Control/Posters/Poster3:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.5, 0.5), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_nnmjp"]
+_data = {
+&"RESET": SubResource("Animation_nnmjp"),
+&"next": SubResource("Animation_h73jh"),
+&"prev": SubResource("Animation_hfm2r")
+}
+
+[node name="BingballMenu" type="Node2D" node_paths=PackedStringArray("_animations", "_poster_1", "_poster_2", "_poster_3")]
+script = ExtResource("1_jqjje")
+machine_infos = Dictionary[int, ExtResource("2_k54cg")]({
+0: SubResource("Resource_h73jh")
+})
+_animations = NodePath("AnimationPlayer")
+_bg_material = SubResource("ShaderMaterial_4cwy3")
+_poster_1 = NodePath("Node/Control/Posters/Poster1")
+_poster_2 = NodePath("Node/Control/Posters/Poster2")
+_poster_3 = NodePath("Node/Control/Posters/Poster3")
+
+[node name="Node" type="Node" parent="."]
+
+[node name="Control" type="Control" parent="Node"]
+clip_contents = true
+custom_minimum_size = Vector2(512, 512)
+layout_mode = 3
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = -256.0
+offset_bottom = 256.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="Node/Control"]
+material = SubResource("ShaderMaterial_4cwy3")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Posters" type="Control" parent="Node/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(256, 256)
+mouse_filter = 1
+
+[node name="Poster1" type="TextureButton" parent="Node/Control/Posters"]
+custom_minimum_size = Vector2(256, 384)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -448.0
+offset_top = -192.0
+offset_right = -192.0
+offset_bottom = 192.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(128, 192)
+texture_normal = ExtResource("3_h73jh")
+
+[node name="Poster2" type="TextureButton" parent="Node/Control/Posters"]
+custom_minimum_size = Vector2(256, 384)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -192.0
+offset_right = 128.0
+offset_bottom = 192.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(128, 192)
+texture_normal = ExtResource("3_h73jh")
+
+[node name="Poster3" type="TextureButton" parent="Node/Control/Posters"]
+custom_minimum_size = Vector2(256, 384)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 192.0
+offset_top = -192.0
+offset_right = 448.0
+offset_bottom = 192.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(128, 192)
+texture_normal = ExtResource("3_h73jh")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Node/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+alignment = 1
+metadata/_edit_lock_ = true
+
+[node name="PrevButton" type="TextureButton" parent="Node/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+texture_normal = ExtResource("3_8djkf")
+
+[node name="Padding" type="Control" parent="Node/Control/HBoxContainer"]
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="NextButton" type="TextureButton" parent="Node/Control/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+texture_normal = ExtResource("4_k54cg")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_nnmjp")
+}
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_nnmjp")
+autoplay = true
+bus = &"Music"
+
+[connection signal="pressed" from="Node/Control/Posters/Poster1" to="." method="_on_poster_1_pressed"]
+[connection signal="pressed" from="Node/Control/Posters/Poster2" to="." method="_on_poster_2_pressed"]
+[connection signal="pressed" from="Node/Control/Posters/Poster3" to="." method="_on_poster_3_pressed"]
+[connection signal="pressed" from="Node/Control/HBoxContainer/PrevButton" to="." method="_on_prev_button_pressed"]
+[connection signal="pressed" from="Node/Control/HBoxContainer/NextButton" to="." method="_on_next_button_pressed"]

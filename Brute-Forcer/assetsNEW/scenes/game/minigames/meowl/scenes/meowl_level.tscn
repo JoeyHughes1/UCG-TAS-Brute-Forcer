@@ -1,0 +1,324 @@
+[gd_scene load_steps=27 format=3 uid="uid://bqj0bf56ac3ic"]
+
+[ext_resource type="Script" uid="uid://dwkxbieqfmk37" path="res://assetsNEW/scenes/game/minigames/meowl/scenes/meowl_level.gd" id="1_fvd0j"]
+[ext_resource type="Material" uid="uid://dylr0owhtldao" path="res://assetsNEW/graphics/minigames/meowl/meowl_trans.tres" id="2_74jin"]
+[ext_resource type="Texture2D" uid="uid://d4mpf28snbo2l" path="res://assetsNEW/graphics/minigames/meowl/meowlBG1.png" id="2_lry5w"]
+[ext_resource type="Texture2D" uid="uid://b2lk14hs3binh" path="res://assetsNEW/graphics/minigames/meowl/meowl_title.png" id="3_lry5w"]
+[ext_resource type="Texture2D" uid="uid://cv6402u0bk2fl" path="res://assetsNEW/graphics/stage/deco/W5/real_tree_1.png" id="4_321xv"]
+[ext_resource type="PackedScene" uid="uid://biv06b2qcqfvg" path="res://assetsNEW/scenes/game/minigames/meowl/objects/player_meowl.tscn" id="5_l5g8k"]
+[ext_resource type="PackedScene" uid="uid://bqsh0wfu54r3v" path="res://assetsNEW/scenes/game/minigames/meowl/objects/tree_hazard.tscn" id="5_lry5w"]
+[ext_resource type="AudioStream" uid="uid://cvlh0q7stb53s" path="res://assetsNEW/music/minigames/musMeowl.ogg" id="6_26j67"]
+[ext_resource type="Texture2D" uid="uid://b30j3hfiu5cnc" path="res://assetsNEW/graphics/minigames/meowl/meowl_hp_back.png" id="8_321xv"]
+[ext_resource type="AudioStream" uid="uid://bi8b1ggj3ud03" path="res://assetsNEW/sounds/minigame/meowl_new_location.ogg" id="8_l5g8k"]
+[ext_resource type="AudioStream" uid="uid://cxbvs3jeh7h77" path="res://assetsNEW/sounds/minigame/meowl_win.ogg" id="9_26j67"]
+[ext_resource type="Texture2D" uid="uid://qdrchsrk0vfq" path="res://assetsNEW/graphics/minigames/meowl/meowl_hp_fill.png" id="9_di78t"]
+[ext_resource type="FontFile" uid="uid://fxgd5jq4oece" path="res://assetsNEW/fonts/HWYGEXPD.TTF" id="10_321xv"]
+[ext_resource type="Texture2D" uid="uid://drxy7svxx1ulu" path="res://assetsNEW/graphics/minigames/meowl/meowlters_text.png" id="10_di78t"]
+[ext_resource type="FontFile" uid="uid://b81yjagt2wxnx" path="res://assetsNEW/fonts/Omnes Pro Bold.otf" id="14_hk8p5"]
+[ext_resource type="FontFile" uid="uid://byi3u2fpwlxph" path="res://assetsNEW/fonts/Square 721 Extended Bold.otf" id="15_6d5ew"]
+
+[sub_resource type="Animation" id="Animation_di78t"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Intro:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_321xv"]
+resource_name = "Scroll"
+length = 3.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Intro:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-768, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_di78t"]
+_data = {
+&"RESET": SubResource("Animation_di78t"),
+&"Scroll": SubResource("Animation_321xv")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8qqp4"]
+size = Vector2(768, 64)
+
+[sub_resource type="Animation" id="Animation_ferex"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("WorldName:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(384, 512)]
+}
+
+[sub_resource type="Animation" id="Animation_at2gd"]
+resource_name = "WorldNameSlide"
+length = 1.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("WorldName:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6, 1.2, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(384, 512), Vector2(384, 192), Vector2(384, 224), Vector2(384, -128)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../sfx_newlevel")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.366667),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [0.0],
+"method": &"play"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ferex"]
+_data = {
+&"RESET": SubResource("Animation_ferex"),
+&"WorldNameSlide": SubResource("Animation_at2gd")
+}
+
+[sub_resource type="Animation" id="Animation_6d5ew"]
+resource_name = "PhoneAppear"
+length = 8.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MeowlNumber:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 0.7, 1.2, 1.4, 1.9, 2.1, 5.1, 8.1),
+"transitions": PackedFloat32Array(0, 0, 0, 0, 0, 0, 1, 1, 0),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../sfx_phone:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.7, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, true, true]
+}
+
+[sub_resource type="Animation" id="Animation_74jin"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MeowlNumber:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../sfx_phone:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_74jin"]
+_data = {
+&"PhoneAppear": SubResource("Animation_6d5ew"),
+&"RESET": SubResource("Animation_74jin")
+}
+
+[node name="MeowlGame" type="Node2D" node_paths=PackedStringArray("player", "hazard_folder")]
+script = ExtResource("1_fvd0j")
+player = NodePath("MeowlPlayer")
+hazard_folder = NodePath("Hazards")
+
+[node name="BG" type="Node2D" parent="."]
+z_index = -5
+
+[node name="Layer2" type="Parallax2D" parent="BG"]
+repeat_size = Vector2(1024, 0)
+repeat_times = 2
+
+[node name="WorldBG" type="Sprite2D" parent="BG/Layer2"]
+material = ExtResource("2_74jin")
+position = Vector2(512, 256)
+texture = ExtResource("2_lry5w")
+
+[node name="WorldBG2" type="Sprite2D" parent="BG/Layer2"]
+material = ExtResource("2_74jin")
+position = Vector2(1024, 256)
+scale = Vector2(-1, 1)
+texture = ExtResource("2_lry5w")
+
+[node name="Intro" type="Node2D" parent="BG"]
+
+[node name="Sprite2D" type="Sprite2D" parent="BG/Intro"]
+position = Vector2(512, 256)
+texture = ExtResource("3_lry5w")
+
+[node name="Sprite2D2" type="Sprite2D" parent="BG/Intro"]
+modulate = Color(0.656, 0.8, 0.8, 1)
+position = Vector2(48, 1176)
+texture = ExtResource("4_321xv")
+
+[node name="IntroScroll" type="AnimationPlayer" parent="BG"]
+libraries = {
+&"": SubResource("AnimationLibrary_di78t")
+}
+
+[node name="Hazards" type="Node2D" parent="."]
+
+[node name="TreeHazard" parent="Hazards" node_paths=PackedStringArray("level") instance=ExtResource("5_lry5w")]
+position = Vector2(896, 0)
+level = NodePath("../..")
+
+[node name="MeowlPlayer" parent="." node_paths=PackedStringArray("level") instance=ExtResource("5_l5g8k")]
+position = Vector2(320, 320)
+level = NodePath("..")
+
+[node name="Walls" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls"]
+position = Vector2(384, -32)
+shape = SubResource("RectangleShape2D_8qqp4")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Walls"]
+position = Vector2(384, 544)
+shape = SubResource("RectangleShape2D_8qqp4")
+
+[node name="music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_26j67")
+bus = &"Music"
+
+[node name="sfx_newlevel" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_l5g8k")
+volume_db = 6.0
+
+[node name="sfx_phone" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_26j67")
+volume_db = -1.0
+
+[node name="GameHUD" type="CanvasLayer" parent="."]
+layer = 3
+
+[node name="Fill" type="TextureProgressBar" parent="GameHUD"]
+offset_left = 8.0
+offset_top = 400.0
+offset_right = 248.0
+offset_bottom = 432.0
+texture_under = ExtResource("8_321xv")
+texture_progress = ExtResource("9_di78t")
+
+[node name="Sprite2D" type="Sprite2D" parent="GameHUD"]
+position = Vector2(128, 216)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("10_di78t")
+
+[node name="DistanceText" type="Label" parent="GameHUD"]
+offset_left = 8.0
+offset_top = 240.0
+offset_right = 248.0
+offset_bottom = 288.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("10_321xv")
+theme_override_font_sizes/font_size = 25
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WorldNameAnim" type="AnimationPlayer" parent="GameHUD"]
+libraries = {
+&"": SubResource("AnimationLibrary_ferex")
+}
+
+[node name="WorldName" type="Label" parent="GameHUD"]
+offset_left = 384.0
+offset_top = 512.0
+offset_right = 640.0
+offset_bottom = 640.0
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("10_321xv")
+theme_override_font_sizes/font_size = 20
+text = "You've entered a new region!"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PhoneNumber" type="AnimationPlayer" parent="GameHUD"]
+libraries = {
+&"": SubResource("AnimationLibrary_74jin")
+}
+
+[node name="MeowlNumber" type="Node2D" parent="GameHUD"]
+modulate = Color(1, 1, 1, 0)
+
+[node name="WorldName2" type="Label" parent="GameHUD/MeowlNumber"]
+offset_left = 272.0
+offset_top = 16.0
+offset_right = 752.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("14_hk8p5")
+theme_override_font_sizes/font_size = 20
+text = "MINIGAME_Meowl_Phone"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="WorldName3" type="Label" parent="GameHUD/MeowlNumber"]
+offset_left = 272.0
+offset_top = 72.0
+offset_right = 752.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("15_6d5ew")
+theme_override_font_sizes/font_size = 25
+text = "199-EXTINCT"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3

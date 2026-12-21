@@ -1,0 +1,2 @@
+extends MinigameScene
+class_name MeowlIntro

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=10 format=3 uid="uid://btre45ddfn6vp"]
+
+[ext_resource type="Texture2D" uid="uid://d2phrttx417ma" path="res://assetsNEW/graphics/player/costume_arle_ghost.png" id="1_ycu58"]
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="2_vjfj1"]
+[ext_resource type="AudioStream" uid="uid://diply43ni8a5q" path="res://assetsNEW/sounds/ghost/arleJumpscare1.ogg" id="3_0f16x"]
+[ext_resource type="AudioStream" uid="uid://cpmerubtr7k5w" path="res://assetsNEW/sounds/ghost/arleJumpscare2.ogg" id="4_ikhdj"]
+[ext_resource type="AudioStream" uid="uid://bgys7ye5m3gqc" path="res://assetsNEW/sounds/ghost/arleJumpscare3.ogg" id="5_enwta"]
+[ext_resource type="AudioStream" uid="uid://byif64flpi1vo" path="res://assetsNEW/sounds/ghost/arleJumpscare4.ogg" id="6_x623n"]
+[ext_resource type="AudioStream" uid="uid://djejsytne8he8" path="res://assetsNEW/sounds/ghost/arleJumpscare5.ogg" id="7_jqlsb"]
+[ext_resource type="AudioStream" uid="uid://det4r1cgkoi1b" path="res://assetsNEW/sounds/ghost/arleJumpscare6.ogg" id="8_lqq1x"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_y83mm"]
+streams_count = 6
+stream_0/stream = ExtResource("3_0f16x")
+stream_1/stream = ExtResource("4_ikhdj")
+stream_2/stream = ExtResource("5_enwta")
+stream_3/stream = ExtResource("6_x623n")
+stream_4/stream = ExtResource("7_jqlsb")
+stream_5/stream = ExtResource("8_lqq1x")
+
+[resource]
+script = ExtResource("2_vjfj1")
+name = "UNLOCK_costume_arleling_ghost"
+graphic = ExtResource("1_ycu58")
+sound = SubResource("AudioStreamRandomizer_y83mm")
+ghost_costume = &"uncanny"

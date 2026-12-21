@@ -1,0 +1,109 @@
+[gd_scene load_steps=6 format=4 uid="uid://c3633qfeydkk1"]
+
+[ext_resource type="Script" uid="uid://cj8rjivs344hw" path="res://assetsNEW/scenes/game/minigames/uncanny_dash/game.gd" id="1_e2o6t"]
+[ext_resource type="TileSet" uid="uid://vgujhautmk5n" path="res://assetsNEW/scenes/game/minigames/uncanny_dash/bnw.tres" id="2_feb5d"]
+[ext_resource type="TileSet" uid="uid://nueboimuw1vx" path="res://assetsNEW/scenes/game/minigames/uncanny_dash/numbers.tres" id="3_fc0e3"]
+[ext_resource type="Texture2D" uid="uid://c568qsdiwb538" path="res://assetsNEW/scenes/game/minigames/uncanny_dash/cats.png" id="4_7jktm"]
+[ext_resource type="AudioStream" uid="uid://1stlbhirvxo3" path="res://assetsNEW/scenes/game/minigames/uncanny_dash/time.ogg" id="5_l47ij"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_e2o6t")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 64.0
+offset_bottom = 1.0
+color = Color(0, 0, 0, 1)
+
+[node name="TimeDead" type="ColorRect" parent="."]
+offset_right = 32.0
+offset_bottom = 8.0
+color = Color(1, 0, 0, 1)
+
+[node name="Time" type="ColorRect" parent="."]
+unique_name_in_owner = true
+offset_right = 3.0
+offset_bottom = 8.0
+color = Color(0, 1, 0, 1)
+
+[node name="Score" type="ColorRect" parent="."]
+unique_name_in_owner = true
+offset_left = 60.0
+offset_right = 64.0
+offset_bottom = 1.0
+color = Color(0.25098, 0.25098, 0.25098, 1)
+
+[node name="HighScore" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+offset_right = 8.0
+offset_bottom = 1.0
+color = Color(0.25098, 0.25098, 0.25098, 1)
+
+[node name="LevelMap" type="TileMapLayer" parent="."]
+unique_name_in_owner = true
+tile_map_data = PackedByteArray("AAAHAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAA+AAAAAAAAAAAAAAA9AAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA7AAAAAAAAAAAAAAA6AAAAAAAAAAAAAAA5AAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA3AAAAAAAAAAAAAAA2AAAAAAAAAAAAAAA1AAAAAAAAAAAAAAA0AAAAAAAAAAAAAAAzAAAAAAAAAAAAAAAyAAAAAAAAAAAAAAAxAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAvAAAAAAAAAAAAAAAuAAAAAAAAAAAAAAAtAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAArAAAAAAAAAAAAAAAqAAAAAAAAAAAAAAApAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAAnAAAAAAAAAAAAAAAmAAAAAAAAAAAAAAAlAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAAjAAAAAAAAAAAAAAAiAAAAAAAAAAAAAAAhAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAfAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAdAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA=")
+tile_set = ExtResource("2_feb5d")
+
+[node name="Numbers" type="TileMapLayer" parent="."]
+unique_name_in_owner = true
+tile_set = ExtResource("3_fc0e3")
+
+[node name="HighScoreNumbers" type="TileMapLayer" parent="."]
+unique_name_in_owner = true
+position = Vector2(192, 0)
+tile_set = ExtResource("3_fc0e3")
+
+[node name="PlayerSprite" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+modulate = Color(0.168627, 0.447059, 1, 1)
+position = Vector2(32, 0)
+texture = ExtResource("4_7jktm")
+offset = Vector2(4, 4)
+region_enabled = true
+region_rect = Rect2(8, 8, 8, 8)
+
+[node name="Player" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="ColorRect" type="ColorRect" parent="Player"]
+visible = false
+offset_left = 8.0
+offset_right = 9.0
+offset_bottom = 1.0
+color = Color(0, 0, 1, 1)
+
+[node name="Sound" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+volume_db = -14.0
+bus = &"Sound"
+
+[node name="TimerSound" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("5_l47ij")
+volume_db = -14.0
+bus = &"Sound"
+
+[node name="Timer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 4.0
+autostart = true
+
+[node name="TimeDeadCat" type="Sprite2D" parent="."]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(16, 4)
+scale = Vector2(4, 1)
+texture = ExtResource("4_7jktm")
+region_enabled = true
+region_rect = Rect2(8, 8, 8, 8)
+
+[node name="TimeCat" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+modulate = Color(0, 1, 0, 1)
+position = Vector2(0, 4)
+scale = Vector2(4, 1)
+texture = ExtResource("4_7jktm")
+offset = Vector2(4, 0)
+region_enabled = true
+region_rect = Rect2(8, 8, 8, 8)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

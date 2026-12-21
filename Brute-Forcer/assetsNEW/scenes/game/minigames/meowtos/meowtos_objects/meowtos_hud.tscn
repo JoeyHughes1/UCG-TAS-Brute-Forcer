@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3 uid="uid://c2qf8rf5atyb8"]
+
+[ext_resource type="Script" uid="uid://cw1hr4w238gvw" path="res://assetsNEW/scenes/game/minigames/meowtos/meowtos_objects/meowtos_hud.gd" id="1_75a1s"]
+[ext_resource type="FontFile" uid="uid://dtvx10oh8qd0b" path="res://assetsNEW/fonts/ZxSpectrum7-nROZ0.ttf" id="2_cs7nj"]
+
+[node name="MeowtosHUD" type="CanvasLayer" node_paths=PackedStringArray("score_text")]
+layer = 3
+script = ExtResource("1_75a1s")
+score_text = NodePath("ScoreLabel")
+
+[node name="ScoreLabel" type="Label" parent="."]
+offset_left = 272.0
+offset_top = 16.0
+offset_right = 512.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_cs7nj")
+theme_override_font_sizes/font_size = 20
+text = "Earnings:0"
+vertical_alignment = 1
+
+[node name="KillLabel" type="Label" parent="."]
+offset_left = 688.0
+offset_top = 16.0
+offset_right = 752.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_cs7nj")
+theme_override_font_sizes/font_size = 20
+text = "x999"
+vertical_alignment = 1

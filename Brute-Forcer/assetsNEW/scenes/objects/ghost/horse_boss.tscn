@@ -1,0 +1,531 @@
+[gd_scene load_steps=26 format=3 uid="uid://kpeg7lovjcor"]
+
+[ext_resource type="Script" uid="uid://d3t2knypixc54" path="res://assetsNEW/scenes/objects/ghost/horse_boss.gd" id="1_kky8m"]
+[ext_resource type="Texture2D" uid="uid://ptan6m75sc7c" path="res://assetsNEW/graphics/player/costume_horse.png" id="1_wxf28"]
+[ext_resource type="Script" uid="uid://cggy4j6njo1gn" path="res://assetsNEW/scenes/objects/ghost/afterimage.gd" id="2_du3fx"]
+[ext_resource type="AudioStream" uid="uid://bp80n5r3x3cwr" path="res://assetsNEW/sounds/gimmicks/boss_chargeup.ogg" id="3_ixexn"]
+[ext_resource type="AudioStream" uid="uid://byhj1omyafcvv" path="res://assetsNEW/sounds/gimmicks/boss_charge.ogg" id="4_5no8s"]
+[ext_resource type="Texture2D" uid="uid://doih3r0ho3nqw" path="res://assetsNEW/graphics/player/costume_horse_die1.png" id="4_l4sk1"]
+[ext_resource type="AudioStream" uid="uid://cvfvd7n533et" path="res://assetsNEW/sounds/gimmicks/boss_hurt1.ogg" id="5_1kyll"]
+[ext_resource type="Texture2D" uid="uid://dfu4nklrj7t1u" path="res://assetsNEW/graphics/player/costume_horse_die2.png" id="5_ro5ui"]
+[ext_resource type="AudioStream" uid="uid://ng04sdd8v8q7" path="res://assetsNEW/sounds/gimmicks/boss_bump.ogg" id="6_a0b8x"]
+[ext_resource type="AudioStream" uid="uid://bv2sn2mfdcwbw" path="res://assetsNEW/sounds/gimmicks/boss_hurt2.ogg" id="6_fp1l2"]
+[ext_resource type="Texture2D" uid="uid://bu4dwr7l6pwcv" path="res://assetsNEW/graphics/player/costume_uncanny.png" id="6_is31c"]
+[ext_resource type="AudioStream" uid="uid://cvkby0x27wvgr" path="res://assetsNEW/sounds/gimmicks/boss_hurt3.ogg" id="7_221d7"]
+[ext_resource type="Texture2D" uid="uid://mwtjmm3vbwkt" path="res://assetsNEW/graphics/misc/power_sweat.png" id="7_lfm18"]
+[ext_resource type="AudioStream" uid="uid://dq6cmogh8euu2" path="res://assetsNEW/sounds/enemy/horse_death_supreme.ogg" id="10_7u31m"]
+[ext_resource type="AudioStream" uid="uid://cl51eou0elaqi" path="res://assetsNEW/sounds/modifier/missile_boom.ogg" id="12_5ow24"]
+[ext_resource type="AudioStream" uid="uid://clih7pvniluk0" path="res://assetsNEW/sounds/gimmicks/bwoop.ogg" id="13_ru7tq"]
+[ext_resource type="AudioStream" uid="uid://dx3d7hvjprulk" path="res://assetsNEW/sounds/game/resultsBang.ogg" id="15_5ow24"]
+
+[sub_resource type="Animation" id="Animation_7u31m"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:shaker")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sfxDie:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_wxf28")]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("sfxBigBang:playing")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Sprite2D:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.25, 0.25)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Sprite2D:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Uncannies:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -64)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Uncannies:emitting")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("FinalGhost:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("sfxBeefyBoom:playing")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("sfxSurprise:playing")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("FinalGhost/AnimatedSprite2D:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_a0b8x"]
+resource_name = "die_forever"
+length = 12.0
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:shaker")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 5, 5.25, 5.5, 5.75, 6, 6.25, 6.5, 6.75, 7, 7.25, 7.5, 7.75, 8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0, 1000.0]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 5, 5.25, 5.5, 5.75, 6, 6.25, 6.5, 6.75, 7, 7.25, 7.5, 7.75, 8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}, {
+"args": [],
+"method": &"make_boom"
+}]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sfxDie:playing")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 2.5, 4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_wxf28"), ExtResource("4_l4sk1"), ExtResource("5_ro5ui")]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("sfxBigBang:playing")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(2.5, 4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Sprite2D:scale")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(5, 8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.25, 0.25), Vector2(0.25, 1e-05)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Sprite2D:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(5, 8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 64)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Uncannies:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(5, 8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -64), Vector2(0, 64)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Uncannies:emitting")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(5, 7.75),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("FinalGhost:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(9, 9.25, 9.5, 9.75, 12),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, 2, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -48), Vector2(0, 0), Vector2(0, 32), Vector2(0, -4096)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("sfxBeefyBoom:playing")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(5, 5.15, 5.3, 5.45, 5.6, 5.75, 5.9, 6.05, 6.2, 6.35, 6.5, 6.65, 6.8, 6.95, 7.1, 7.25, 7.4, 7.55, 7.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("sfxSurprise:playing")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(9),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("FinalGhost/AnimatedSprite2D:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7u31m"]
+_data = {
+&"RESET": SubResource("Animation_7u31m"),
+&"die_forever": SubResource("Animation_a0b8x")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kd6o3"]
+atlas = ExtResource("7_lfm18")
+region = Rect2(0, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mf3lu"]
+atlas = ExtResource("7_lfm18")
+region = Rect2(64, 0, 64, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lfm18"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kd6o3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mf3lu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kky8m"]
+radius = 64.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wxf28"]
+size = Vector2(74, 74)
+
+[node name="HorseBoss" type="CharacterBody2D"]
+collision_layer = 128
+collision_mask = 256
+script = ExtResource("1_kky8m")
+BASE_SPEED = 150.0
+attack_time = 300
+target_delay = 20
+afterimageScript = ExtResource("2_du3fx")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_7u31m")
+}
+
+[node name="FinalGhost" type="Sprite2D" parent="."]
+scale = Vector2(0.064, 0.064)
+texture = ExtResource("6_is31c")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="FinalGhost"]
+visible = false
+modulate = Color(1, 1, 1, 0.686275)
+position = Vector2(4.19617e-05, -312.5)
+scale = Vector2(19.5312, 19.5313)
+sprite_frames = SubResource("SpriteFrames_lfm18")
+autoplay = "default"
+
+[node name="Uncannies" type="CPUParticles2D" parent="."]
+position = Vector2(0, -64)
+emitting = false
+amount = 16
+texture = ExtResource("6_is31c")
+lifetime = 5.0
+speed_scale = 2.0
+emission_shape = 3
+emission_rect_extents = Vector2(64, 1)
+direction = Vector2(0, -1)
+spread = 90.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 256.0
+initial_velocity_max = 512.0
+scale_amount_min = 0.03
+scale_amount_max = 0.06
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_wxf28")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_kky8m")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("RectangleShape2D_wxf28")
+debug_color = Color(0.751513, 0.458596, 1.92523e-07, 0.42)
+
+[node name="sfxChargeUp" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_ixexn")
+bus = &"Sound"
+
+[node name="sfxCharge" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_5no8s")
+bus = &"Sound"
+
+[node name="sfxBounce" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_a0b8x")
+bus = &"Sound"
+
+[node name="sfxDie" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_7u31m")
+bus = &"Sound"
+
+[node name="sfxBigBang" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("15_5ow24")
+volume_db = 3.0
+pitch_scale = 0.5
+bus = &"Sound"
+
+[node name="sfxBeefyBoom" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12_5ow24")
+volume_db = -6.0
+bus = &"Sound"
+
+[node name="sfxSurprise" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("13_ru7tq")
+bus = &"Sound"
+
+[node name="HurtSounds" type="Node" parent="."]
+
+[node name="sfxHurt1" type="AudioStreamPlayer" parent="HurtSounds"]
+stream = ExtResource("5_1kyll")
+bus = &"Sound"
+
+[node name="sfxHurt2" type="AudioStreamPlayer" parent="HurtSounds"]
+stream = ExtResource("6_fp1l2")
+bus = &"Sound"
+
+[node name="sfxHurt3" type="AudioStreamPlayer" parent="HurtSounds"]
+stream = ExtResource("7_221d7")
+bus = &"Sound"
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

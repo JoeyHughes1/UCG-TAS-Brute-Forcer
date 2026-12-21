@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://fdyhubyvnc85"]
+
+[ext_resource type="Script" uid="uid://bk8aeusumsa1c" path="res://assetsNEW/scenes/menu_objects/frequency_visualizer.gd" id="1_8k1ue"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="2_ysdx7"]
+
+[node name="FrequencyVisualizer" type="Node2D"]
+script = ExtResource("1_8k1ue")
+jump_scale = 1024.0
+gravity = 2.0
+bus = &"Analyzer"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.063, 0.063)
+texture = ExtResource("2_ysdx7")
+offset = Vector2(0, -256)

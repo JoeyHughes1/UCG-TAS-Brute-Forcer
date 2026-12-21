@@ -1,0 +1,101 @@
+[gd_scene load_steps=14 format=3 uid="uid://b1a2hjh7o2v17"]
+
+[ext_resource type="Script" uid="uid://dvdmhgndnhant" path="res://assetsNEW/scenes/objects/gimmicks/slot_machine.gd" id="1_5dipk"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="2_mmr4w"]
+[ext_resource type="PackedScene" uid="uid://bl36wfyj200ad" path="res://assetsNEW/scenes/objects/deco/screen_overlay.tscn" id="3_k0hx4"]
+[ext_resource type="AudioStream" uid="uid://dg48vuugbr2u8" path="res://assetsNEW/sounds/gimmicks/slots_jackpot.ogg" id="4_3obob"]
+[ext_resource type="AudioStream" uid="uid://dthrtgpyd7726" path="res://assetsNEW/sounds/gimmicks/wow.ogg" id="4_7rrqh"]
+[ext_resource type="AudioStream" uid="uid://dk375x35d6jjs" path="res://assetsNEW/sounds/gimmicks/slots_fine.ogg" id="4_brb0s"]
+[ext_resource type="AudioStream" uid="uid://cphksfgcovk0t" path="res://assetsNEW/sounds/gimmicks/slots_look.ogg" id="5_rgsbl"]
+[ext_resource type="AudioStream" uid="uid://k4f3in3cd3af" path="res://assetsNEW/sounds/menu/phone_accept.ogg" id="6_5tr4g"]
+[ext_resource type="AudioStream" uid="uid://gjh4hb7kdra1" path="res://assetsNEW/sounds/gimmicks/slots_bad.ogg" id="6_kf67v"]
+[ext_resource type="AudioStream" uid="uid://4gvxyk8bokr3" path="res://assetsNEW/sounds/gimmicks/slots_dead.ogg" id="6_t8teb"]
+[ext_resource type="AudioStream" uid="uid://c62kb6kc23syt" path="res://assetsNEW/sounds/gimmicks/slots_question.ogg" id="6_uis7a"]
+[ext_resource type="AudioStream" uid="uid://cbska7eadrjpd" path="res://assetsNEW/sounds/gimmicks/slots_fail.ogg" id="7_50ytp"]
+[ext_resource type="AudioStream" uid="uid://cwc57n516m52l" path="res://assetsNEW/sounds/gimmicks/slots_blue.ogg" id="10_lsoay"]
+
+[node name="SlotMachine" type="Node2D"]
+z_index = -1
+script = ExtResource("1_5dipk")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-256, -32, 256, -32, 256, 32, -256, 32)
+
+[node name="MarqueeText" type="Label" parent="."]
+offset_left = -256.0
+offset_top = -32.0
+offset_right = 256.0
+offset_bottom = 32.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_mmr4w")
+theme_override_font_sizes/font_size = 20
+text = "GAME_SlotsDefault"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Screen Overlay4" parent="." instance=ExtResource("3_k0hx4")]
+modulate = Color(1, 1, 1, 0.156863)
+scale = Vector2(2.375, 2)
+polygon = PackedVector2Array(-107.789, -16, 107.789, -16, 107.789, 16, -107.789, 16)
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="jackpot" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("4_3obob")
+bus = &"Sound"
+
+[node name="happy" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("4_7rrqh")
+bus = &"Sound"
+
+[node name="ok" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("4_brb0s")
+bus = &"Sound"
+
+[node name="question" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("6_uis7a")
+bus = &"Sound"
+
+[node name="phone" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("6_5tr4g")
+bus = &"Sound"
+
+[node name="cherry" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("4_brb0s")
+pitch_scale = 1.25
+bus = &"Sound"
+
+[node name="eye" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("5_rgsbl")
+bus = &"Sound"
+
+[node name="blue" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("10_lsoay")
+bus = &"Sound"
+
+[node name="sad" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("6_kf67v")
+bus = &"Sound"
+
+[node name="skull" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("6_t8teb")
+bus = &"Sound"
+
+[node name="close" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("6_kf67v")
+bus = &"Sound"
+
+[node name="good" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("4_brb0s")
+pitch_scale = 1.1
+bus = &"Sound"
+
+[node name="bad" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("6_kf67v")
+bus = &"Sound"
+
+[node name="lose" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("7_50ytp")
+bus = &"Sound"

@@ -1,0 +1,70 @@
+[gd_scene load_steps=13 format=3 uid="uid://dccd7jjhufrvj"]
+
+[ext_resource type="Script" uid="uid://35tqtpy88ujs" path="res://assetsNEW/scenes/menu_objects/credits_bibizu.gd" id="1_g3g3i"]
+[ext_resource type="SpriteFrames" uid="uid://c0cqkalo61k6u" path="res://assetsNEW/graphics/menu/credits_people/creditanims_bibizu.tres" id="2_cgqrf"]
+[ext_resource type="AudioStream" uid="uid://hh058uklr42n" path="res://assetsNEW/sounds/menu/credits_person_talk1.ogg" id="3_bcy76"]
+[ext_resource type="AudioStream" uid="uid://bq2wonxa1dt78" path="res://assetsNEW/sounds/menu/credits_person_talk2.ogg" id="4_huws0"]
+[ext_resource type="AudioStream" uid="uid://3phpu78bllbe" path="res://assetsNEW/sounds/menu/credits_person_talk3.ogg" id="5_70nje"]
+[ext_resource type="AudioStream" uid="uid://wt61ippq4n0o" path="res://assetsNEW/sounds/menu/credits_person_talk4.ogg" id="6_utop1"]
+[ext_resource type="AudioStream" uid="uid://b1o5mnllvk0qo" path="res://assetsNEW/sounds/menu/credits_person_talk5.ogg" id="7_phi0s"]
+[ext_resource type="AudioStream" uid="uid://chgs7q62u7s0r" path="res://assetsNEW/sounds/menu/splat.ogg" id="8_t6ldf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cgqrf"]
+radius = 48.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_djffx"]
+radius = 16.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vsvab"]
+radius = 18.0
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_e6h5o"]
+streams_count = 5
+stream_0/stream = ExtResource("3_bcy76")
+stream_1/stream = ExtResource("4_huws0")
+stream_2/stream = ExtResource("5_70nje")
+stream_3/stream = ExtResource("6_utop1")
+stream_4/stream = ExtResource("7_phi0s")
+
+[node name="Bibizu" type="Area2D" node_paths=PackedStringArray("_sprite")]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_g3g3i")
+_sprite = NodePath("Sprite2D")
+metadata/_custom_type_script = "uid://vpryyk7hh00l"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_cgqrf")
+debug_color = Color(1.54018e-06, 0.641526, 0.33289, 0.42)
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("2_cgqrf")
+animation = &"Dead"
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("CircleShape2D_djffx")
+disabled = true
+
+[node name="OuchDetector" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="OuchDetector"]
+shape = SubResource("CircleShape2D_vsvab")
+debug_color = Color(0.864, 0, 0.013, 0)
+
+[node name="Talk" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_e6h5o")
+pitch_scale = 1.1
+
+[node name="Hurt" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_t6ldf")
+volume_db = 3.0
+pitch_scale = 1.1
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="Sprite2D" to="." method="_on_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="OuchDetector" to="." method="_on_ouch_detector_body_entered"]

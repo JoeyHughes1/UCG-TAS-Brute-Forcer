@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://cihdfsewiymh"]
+
+[ext_resource type="Script" uid="uid://bdlmhfdp8o1kk" path="res://assetsNEW/scenes/objects/gimmicks/sand_pit_editor.gd" id="1_ngg28"]
+[ext_resource type="Texture2D" uid="uid://2kylyfusldxy" path="res://assetsNEW/graphics/gimmicks/sand.png" id="2_ngg28"]
+[ext_resource type="Texture2D" uid="uid://csffvhc6attrf" path="res://assetsNEW/graphics/gimmicks/sandEditor.png" id="2_tuye5"]
+[ext_resource type="Texture2D" uid="uid://bdadlnttkjhjp" path="res://assetsNEW/graphics/editor/erm.png" id="4_tuye5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jibci"]
+radius = 12.0
+
+[node name="SandPit" type="Area2D"]
+z_index = -2
+collision_layer = 32768
+collision_mask = 2
+script = ExtResource("1_ngg28")
+
+[node name="SandEditor" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-3.8147e-06, 0)
+rotation = 0.785398
+scale = Vector2(0.701706, 0.701706)
+texture = ExtResource("2_tuye5")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+texture_repeat = 2
+texture = ExtResource("2_ngg28")
+texture_scale = Vector2(4, 4)
+polygon = PackedVector2Array(-24, -24, 0, -24, 24, -24, 24, -0.0403981, 24, 24, 0, 24, -24, 24, -24, -0.0403981)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-24, -24, -24, 24, 24, 24, 24, -24)
+
+[node name="points" type="Node2D" parent="."]
+
+[node name="point1" type="Area2D" parent="points" groups=["editorObject", "editorPoint"]]
+position = Vector2(-24, -24)
+
+[node name="Erm" type="Sprite2D" parent="points/point1"]
+texture = ExtResource("4_tuye5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="points/point1"]
+shape = SubResource("CircleShape2D_jibci")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

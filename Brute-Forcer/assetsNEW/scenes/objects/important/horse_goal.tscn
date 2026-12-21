@@ -1,0 +1,75 @@
+[gd_scene load_steps=11 format=3 uid="uid://ch5p88si7ihrn"]
+
+[ext_resource type="Script" uid="uid://dgxmuik4rk17w" path="res://assetsNEW/scenes/objects/important/horse_goal.gd" id="1_d7dmr"]
+[ext_resource type="Texture2D" uid="uid://cwp8eij40hp8e" path="res://assetsNEW/graphics/HUD/par.png" id="1_pmasq"]
+[ext_resource type="AudioStream" uid="uid://ckwfxy2a7kfee" path="res://assetsNEW/sounds/gimmicks/bossgoal_launch.ogg" id="3_fd64r"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d7dmr"]
+atlas = ExtResource("1_pmasq")
+region = Rect2(0, 0, 85, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fd64r"]
+atlas = ExtResource("1_pmasq")
+region = Rect2(85, 0, 85, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g5vrs"]
+atlas = ExtResource("1_pmasq")
+region = Rect2(170, 0, 85, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kruai"]
+atlas = ExtResource("1_pmasq")
+region = Rect2(255, 0, 85, 87)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yydu8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d7dmr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fd64r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g5vrs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kruai")
+}],
+"loop": true,
+"name": &"default",
+"speed": 25.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d7dmr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pmasq"]
+radius = 16.0
+
+[node name="HorseGoal" type="CharacterBody2D"]
+collision_layer = 32
+collision_mask = 256
+script = ExtResource("1_d7dmr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(9.53674e-07, -4.76837e-07)
+scale = Vector2(0.376471, 0.367816)
+sprite_frames = SubResource("SpriteFrames_yydu8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_d7dmr")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 32
+collision_mask = 130
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+scale = Vector2(1, 1.00864)
+shape = SubResource("CircleShape2D_pmasq")
+disabled = true
+
+[node name="sfxLaunch" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_fd64r")
+bus = &"Sound"
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=4 format=3 uid="uid://boos53t34vh4s"]
+
+[ext_resource type="Texture2D" uid="uid://b0nq7m36da2il" path="res://assetsNEW/graphics/player/costume_true_ghost.png" id="1_hkb1g"]
+[ext_resource type="Script" uid="uid://nmd8effyhrm" path="res://assetsNEW/scenes/utils/costume.gd" id="2_d37kb"]
+[ext_resource type="AudioStream" uid="uid://2574ey60241q" path="res://assetsNEW/sounds/ghost/saxJumpscare.ogg" id="3_hkb1g"]
+
+[resource]
+script = ExtResource("2_d37kb")
+name = "UNLOCK_costume_true_ghost"
+graphic = ExtResource("1_hkb1g")
+sound = ExtResource("3_hkb1g")
+ghost_costume = &"ghost_true"

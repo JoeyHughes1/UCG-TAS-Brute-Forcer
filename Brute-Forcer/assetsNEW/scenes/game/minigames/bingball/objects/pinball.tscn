@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://bbveuqb264nrm"]
+
+[ext_resource type="Script" uid="uid://bdpiwe4ummx3f" path="res://assetsNEW/scenes/game/minigames/bingball/objects/pinball.gd" id="1_dn0y5"]
+[ext_resource type="Texture2D" uid="uid://crxykflmlvqx3" path="res://assetsNEW/graphics/minigames/bingball/pinball.png" id="1_sm4sk"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_sm4sk"]
+friction = 0.0
+bounce = 0.25
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_65jpe"]
+radius = 0.152
+
+[node name="Pinball" type="RigidBody3D"]
+collision_layer = 16
+collision_mask = 3
+mass = 2.0
+physics_material_override = SubResource("PhysicsMaterial_sm4sk")
+gravity_scale = 2.0
+can_sleep = false
+continuous_cd = true
+constant_force = Vector3(0, 0, 8)
+script = ExtResource("1_dn0y5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_65jpe")
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+pixel_size = 0.005
+billboard = 1
+shaded = true
+texture_filter = 0
+texture = ExtResource("1_sm4sk")

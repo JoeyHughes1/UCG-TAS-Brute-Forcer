@@ -1,0 +1,49 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3 uid="uid://c4mcnk1kxn17s"]
+
+[ext_resource type="Texture2D" uid="uid://lsigfe0js2r7" path="res://assetsNEW/graphics/menu/credits_people/credits_fogwaves.png" id="1_fbidk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3buka"]
+atlas = ExtResource("1_fbidk")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dobwx"]
+atlas = ExtResource("1_fbidk")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b14lx"]
+atlas = ExtResource("1_fbidk")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wfmfs"]
+atlas = ExtResource("1_fbidk")
+region = Rect2(64, 64, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_3buka")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dobwx")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b14lx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wfmfs")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

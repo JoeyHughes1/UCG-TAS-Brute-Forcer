@@ -1,0 +1,104 @@
+[gd_scene load_steps=11 format=3 uid="uid://cgrm6anc0jbvo"]
+
+[ext_resource type="Script" uid="uid://bh0bt3nc57l54" path="res://assetsNEW/scenes/game/minigames/bingball/objects/pop_bumper.gd" id="1_hqw8w"]
+[ext_resource type="AudioStream" uid="uid://c56fwbsttppc2" path="res://assetsNEW/sounds/collectibles/key.ogg" id="2_bfxoo"]
+[ext_resource type="Material" uid="uid://0sr5tnxuto6l" path="res://assetsNEW/graphics/minigames/bingball/models/materials/chrome.material" id="3_bfxoo"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hqw8w"]
+resource_local_to_scene = true
+roughness = 0.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bfxoo"]
+resource_local_to_scene = true
+roughness = 0.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2f72n"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(1, 1, 1, 0)
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xiglb"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(1, 1, 1, 0)
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_hqw8w"]
+height = 0.5
+radius = 0.3
+
+[sub_resource type="QuadMesh" id="QuadMesh_hqw8w"]
+size = Vector2(0.45, 0.45)
+orientation = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_bfxoo"]
+size = Vector2(0.85, 0.85)
+orientation = 1
+
+[node name="PopBumper" type="Node3D" node_paths=PackedStringArray("pop_source", "pop_sound_player")]
+script = ExtResource("1_hqw8w")
+pop_force = 50.0
+pop_sound = ExtResource("2_bfxoo")
+pop_source = NodePath("PopSource")
+pop_sound_player = NodePath("AudioStreamPlayer")
+cap_material = SubResource("StandardMaterial3D_hqw8w")
+base_material = SubResource("StandardMaterial3D_bfxoo")
+top_graphic_material = SubResource("StandardMaterial3D_2f72n")
+ring_graphic_material = SubResource("StandardMaterial3D_xiglb")
+
+[node name="Rod" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+use_collision = true
+collision_mask = 16
+radius = 0.15
+height = 0.5
+material = ExtResource("3_bfxoo")
+
+[node name="Cap" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(0.000198185, 0.471474, 0.000194907, 0.520901, 0.208041, 0.52153, 0.22095, 0.485053, 0.421945, 0.48413, 0.422529, 0.461408)
+mode = 1
+spin_degrees = 360.0
+spin_sides = 8
+material = SubResource("StandardMaterial3D_hqw8w")
+
+[node name="Base" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(0.345181, -0.00367752, 0.128294, 0.0457034, 0.148296, -0.00296582)
+mode = 1
+spin_degrees = 360.0
+spin_sides = 8
+material = SubResource("StandardMaterial3D_bfxoo")
+
+[node name="BallDetector" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BallDetector"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+shape = SubResource("CylinderShape3D_hqw8w")
+debug_color = Color(2.4306e-06, 0.648166, 0.189548, 0.42)
+
+[node name="PopSource" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.177561, 0)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_bfxoo")
+bus = &"Sound"
+
+[node name="TopGraphic" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52298, 0)
+mesh = SubResource("QuadMesh_hqw8w")
+surface_material_override/0 = SubResource("StandardMaterial3D_2f72n")
+
+[node name="RingGraphic" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.487498, 0)
+mesh = SubResource("QuadMesh_bfxoo")
+surface_material_override/0 = SubResource("StandardMaterial3D_xiglb")
+
+[connection signal="body_entered" from="BallDetector" to="." method="_on_ball_detector_body_entered"]

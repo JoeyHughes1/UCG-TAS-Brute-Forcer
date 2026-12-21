@@ -1,0 +1,99 @@
+[gd_resource type="SpriteFrames" load_steps=11 format=3 uid="uid://drj3w0yfbo0lv"]
+
+[ext_resource type="Texture2D" uid="uid://deoa44es5auxu" path="res://assetsNEW/graphics/menu/credits_people/credits_rob_ocs.png" id="1_08mp4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3w4qi"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(560, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vt6v1"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(640, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rl24"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(720, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yvr6s"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(800, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ffjf"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(480, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1m0kj"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(320, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n4ru2"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(880, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_018ml"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(320, 0, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5fww8"]
+atlas = ExtResource("1_08mp4")
+region = Rect2(400, 0, 80, 80)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3w4qi")
+}],
+"loop": true,
+"name": &"Dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vt6v1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rl24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yvr6s")
+}],
+"loop": true,
+"name": &"Decomposition",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_5ffjf")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1m0kj")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n4ru2")
+}],
+"loop": true,
+"name": &"Skeleton",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_018ml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5fww8")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

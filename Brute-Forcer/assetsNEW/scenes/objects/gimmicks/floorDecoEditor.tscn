@@ -1,0 +1,53 @@
+[gd_scene load_steps=15 format=3 uid="uid://b1je84ep5orrq"]
+
+[ext_resource type="Script" uid="uid://bnm8klway4sda" path="res://assetsNEW/scenes/objects/gimmicks/floor_deco_editor.gd" id="1_y1uec"]
+[ext_resource type="Texture2D" uid="uid://bthafovf02phk" path="res://assetsNEW/graphics/stage/deco/W0/bgtiles.png" id="2_4ev50"]
+[ext_resource type="Texture2D" uid="uid://krvp2vvyclnt" path="res://assetsNEW/graphics/menu/menu_bg.png" id="3_gvbsq"]
+[ext_resource type="Texture2D" uid="uid://gmtkuun4bg4e" path="res://assetsNEW/graphics/stage/deco/W1/dirt.png" id="4_1sl0r"]
+[ext_resource type="Texture2D" uid="uid://bdadlnttkjhjp" path="res://assetsNEW/graphics/editor/erm.png" id="4_jotpe"]
+[ext_resource type="Texture2D" uid="uid://d2kv4415jt5n5" path="res://assetsNEW/graphics/stage/deco/W2/bg_ground.png" id="5_h21d5"]
+[ext_resource type="Texture2D" uid="uid://dyv61cdsom01a" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_tiles.png" id="6_lyr1o"]
+[ext_resource type="Texture2D" uid="uid://bfy3d5h3kyslx" path="res://assetsNEW/graphics/stage/deco/W3/mart_floor.png" id="7_gjlmc"]
+[ext_resource type="Texture2D" uid="uid://b4nmedbwwn4vx" path="res://assetsNEW/graphics/stage/deco/W3/arcadefloor.png" id="8_xpg7b"]
+[ext_resource type="Texture2D" uid="uid://dc2ee5jvdi1g7" path="res://assetsNEW/graphics/stage/deco/W4/snow_floor.png" id="9_p0de7"]
+[ext_resource type="Texture2D" uid="uid://ctvvcjvqppov2" path="res://assetsNEW/graphics/stage/deco/W4/metal_floor.png" id="10_gvbsq"]
+[ext_resource type="Texture2D" uid="uid://fynctk0jqm3l" path="res://assetsNEW/graphics/stage/deco/W5/real_grass_floor.png" id="11_8q2mu"]
+[ext_resource type="Texture2D" uid="uid://dmenhq4hggo4c" path="res://assetsNEW/graphics/stage/deco/W1/floor_editor.png" id="12_1sl0r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jibci"]
+radius = 12.0
+
+[node name="DecoFloor" type="Area2D" groups=["editorPoint"]]
+z_index = -2
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("1_y1uec")
+decoTypes = Array[Texture]([ExtResource("2_4ev50"), ExtResource("3_gvbsq"), ExtResource("4_1sl0r"), ExtResource("5_h21d5"), ExtResource("6_lyr1o"), ExtResource("7_gjlmc"), ExtResource("8_xpg7b"), ExtResource("9_p0de7"), ExtResource("10_gvbsq"), ExtResource("11_8q2mu"), ExtResource("12_1sl0r")])
+
+[node name="SandEditor" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(9.53674e-07, 9.53674e-07)
+scale = Vector2(0.101266, 0.10148)
+texture = ExtResource("2_4ev50")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+texture_repeat = 2
+texture = ExtResource("2_4ev50")
+texture_scale = Vector2(2, 2)
+polygon = PackedVector2Array(-24, -24, 0, -24, 24, -24, 24, -0.0403981, 24, 24, 0, 24, -24, 24, -24, -0.0403981)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-8, -8, -8, 8, 8, 8, 8, -8)
+
+[node name="points" type="Node2D" parent="."]
+
+[node name="point1" type="Area2D" parent="points" groups=["editorObject"]]
+position = Vector2(-24, -24)
+
+[node name="Erm" type="Sprite2D" parent="points/point1"]
+texture = ExtResource("4_jotpe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="points/point1"]
+shape = SubResource("CircleShape2D_jibci")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

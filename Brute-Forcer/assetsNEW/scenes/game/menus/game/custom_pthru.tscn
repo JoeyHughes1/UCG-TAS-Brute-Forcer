@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cojma2iay3y8t"]
+
+[ext_resource type="Script" uid="uid://b2xle6x4dks6x" path="res://assetsNEW/scenes/game/menus/game/custom_pthru.gd" id="1_ypqx0"]
+[ext_resource type="AudioStream" uid="uid://dyitabbdpeabg" path="res://assetsNEW/sounds/game/skip.ogg" id="3_t0k5k"]
+
+[node name="customPThru" type="Node2D"]
+script = ExtResource("1_ypqx0")
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="skip" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("3_t0k5k")
+bus = &"Sound"

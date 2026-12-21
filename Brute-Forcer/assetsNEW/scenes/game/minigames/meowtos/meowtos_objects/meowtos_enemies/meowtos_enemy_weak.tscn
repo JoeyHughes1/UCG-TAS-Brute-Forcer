@@ -1,0 +1,40 @@
+[gd_scene load_steps=5 format=3 uid="uid://b4uofkmct6an"]
+
+[ext_resource type="Script" uid="uid://6kgm64uap6un" path="res://assetsNEW/scenes/game/minigames/meowtos/meowtos_objects/meowtos_enemies/meowtos_enemy_weak.gd" id="1_upybt"]
+[ext_resource type="Texture2D" uid="uid://by4e8g3rsatjr" path="res://assetsNEW/graphics/player/costume_wires_ghost.png" id="2_rj8ff"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c46q1"]
+size = Vector2(32, 32)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sg4wa"]
+radius = 0.5
+
+[node name="MeowtosEnemyWeak" type="CharacterBody2D" node_paths=PackedStringArray("nav")]
+collision_layer = 4
+collision_mask = 7
+script = ExtResource("1_upybt")
+nav = NodePath("NavigationAgent2D")
+weight = 75.0
+mass = 70.0
+speed = 100.0
+score_value = 300
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(3.57628e-07, -3.57628e-07)
+scale = Vector2(0.0588235, 0.0588235)
+texture = ExtResource("2_rj8ff")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_c46q1")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+path_desired_distance = 8.0
+target_desired_distance = 8.0
+path_max_distance = 128.0
+
+[node name="Pitbox" type="Area2D" parent="."]
+collision_layer = 16
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pitbox"]
+shape = SubResource("CircleShape2D_sg4wa")

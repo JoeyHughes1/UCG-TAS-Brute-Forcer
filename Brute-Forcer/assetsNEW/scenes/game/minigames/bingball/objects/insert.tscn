@@ -1,0 +1,53 @@
+[gd_scene load_steps=6 format=3 uid="uid://hql757ytaywf"]
+
+[ext_resource type="Script" uid="uid://cg8w7dtnnfk88" path="res://assetsNEW/scenes/game/minigames/bingball/objects/insert.gd" id="1_8eaas"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xgi3c"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(1, 1, 1, 0)
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c566p"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rn5dh"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(0.745098, 0.745098, 0.745098, 1)
+metallic_specular = 0.75
+roughness = 0.25
+texture_filter = 0
+
+[sub_resource type="QuadMesh" id="QuadMesh_8eaas"]
+orientation = 1
+
+[node name="Insert" type="Node3D" node_paths=PackedStringArray("scale_node", "light")]
+script = ExtResource("1_8eaas")
+scale_node = NodePath("Scale")
+light = NodePath("Scale/Light")
+overlay_material = SubResource("StandardMaterial3D_xgi3c")
+lit_material = SubResource("StandardMaterial3D_c566p")
+unlit_material = SubResource("StandardMaterial3D_rn5dh")
+
+[node name="Scale" type="Node3D" parent="."]
+
+[node name="Light" type="MeshInstance3D" parent="Scale"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+material_override = SubResource("StandardMaterial3D_rn5dh")
+mesh = SubResource("QuadMesh_8eaas")
+
+[node name="Overlay" type="MeshInstance3D" parent="Scale"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+mesh = SubResource("QuadMesh_8eaas")
+surface_material_override/0 = SubResource("StandardMaterial3D_xgi3c")

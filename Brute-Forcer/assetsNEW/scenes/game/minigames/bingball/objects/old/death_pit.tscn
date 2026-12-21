@@ -1,0 +1,67 @@
+[gd_scene load_steps=9 format=3 uid="uid://c14si253t3dr8"]
+
+[ext_resource type="Script" uid="uid://ckyihdvbmocme" path="res://assetsNEW/scenes/game/minigames/bingball/objects/old/death_pit.gd" id="1_2ehik"]
+[ext_resource type="Texture2D" uid="uid://bu4dwr7l6pwcv" path="res://assetsNEW/graphics/player/costume_uncanny.png" id="2_6b34d"]
+
+[sub_resource type="Gradient" id="Gradient_6b34d"]
+offsets = PackedFloat32Array(0.363636, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_kgsae"]
+gradient = SubResource("Gradient_6b34d")
+width = 32
+height = 32
+fill_from = Vector2(0, 1)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2ehik"]
+size = Vector2(1, 0.25)
+
+[sub_resource type="Curve" id="Curve_6b34d"]
+_data = [Vector2(0, 1), 0.0, -0.0324888, 0, 0, Vector2(1, 0), -0.0551211, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_kgsae"]
+width = 32
+curve = SubResource("Curve_6b34d")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_2ehik"]
+resource_local_to_scene = true
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(25, 12.5, 0)
+direction = Vector3(0, -1, 0)
+spread = 20.0
+initial_velocity_min = 100.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, 120, 0)
+scale_min = 0.03
+scale_max = 0.03
+scale_curve = SubResource("CurveTexture_kgsae")
+
+[node name="DeathPit" type="Node2D" node_paths=PackedStringArray("hitbox", "particles", "gradient")]
+script = ExtResource("1_2ehik")
+size = Vector2(50, 50)
+hitbox = NodePath("BallDetector/CollisionShape2D")
+particles = NodePath("GPUParticles2D")
+gradient = NodePath("Gradient")
+
+[node name="Gradient" type="Sprite2D" parent="."]
+scale = Vector2(1.5625, 1.5625)
+texture = SubResource("GradientTexture2D_kgsae")
+
+[node name="BallDetector" type="Area2D" parent="."]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BallDetector"]
+scale = Vector2(50, 50)
+shape = SubResource("RectangleShape2D_2ehik")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+position = Vector2(0, 25)
+amount = 64
+texture = ExtResource("2_6b34d")
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_2ehik")
+
+[connection signal="body_entered" from="BallDetector" to="." method="_on_ball_detector_body_entered"]

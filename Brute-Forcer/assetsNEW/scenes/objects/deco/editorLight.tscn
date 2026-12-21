@@ -1,0 +1,25 @@
+[gd_scene load_steps=6 format=3 uid="uid://d0yoqxxx42kuv"]
+
+[ext_resource type="Script" uid="uid://b4d4cnsyhimmy" path="res://assetsNEW/scenes/objects/deco/editor_light.gd" id="1_8ahtw"]
+[ext_resource type="Texture2D" uid="uid://bfapalie2d4gv" path="res://assetsNEW/graphics/stage/deco/W6/light.png" id="2_m072e"]
+[ext_resource type="Texture2D" uid="uid://xrqfnceihoy" path="res://assetsNEW/graphics/editor/lamp.png" id="3_8ahtw"]
+[ext_resource type="Script" uid="uid://cnn7v7h4sal8b" path="res://assetsNEW/scenes/objects/deco/editorLightPoint.gd" id="3_m072e"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vj3sv"]
+
+[node name="light" type="Area2D"]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("1_8ahtw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_vj3sv")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+texture = ExtResource("2_m072e")
+script = ExtResource("3_m072e")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.333333)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_8ahtw")

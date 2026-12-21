@@ -1,0 +1,160 @@
+[gd_scene load_steps=13 format=3 uid="uid://c4bk25rwcqwo8"]
+
+[ext_resource type="Script" uid="uid://nl82ysf25g6v" path="res://assetsNEW/scenes/game/minigames/meowtos/meowtos_scenes/meowtos_startup.gd" id="1_u2n7q"]
+[ext_resource type="Texture2D" uid="uid://bst7kbotp1kvp" path="res://assetsNEW/graphics/HUD/thoughts/Static/static.png" id="2_bqsyv"]
+[ext_resource type="FontFile" uid="uid://ctfksye0kw1g6" path="res://assetsNEW/fonts/novem___.ttf" id="2_nnu3r"]
+[ext_resource type="AudioStream" uid="uid://dqqyywpe7rais" path="res://assetsNEW/sounds/menu/static.ogg" id="4_3ewo5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ewo5"]
+atlas = ExtResource("2_bqsyv")
+region = Rect2(0, 0, 109, 89)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_agk1u"]
+atlas = ExtResource("2_bqsyv")
+region = Rect2(109, 0, 109, 89)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p2t3r"]
+atlas = ExtResource("2_bqsyv")
+region = Rect2(218, 0, 109, 89)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rfcgv"]
+atlas = ExtResource("2_bqsyv")
+region = Rect2(327, 0, 109, 89)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lwd5w"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ewo5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_agk1u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p2t3r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rfcgv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 25.0
+}]
+
+[sub_resource type="Animation" id="Animation_agk1u"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Startup/ramok:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Startup/romok:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_3ewo5"]
+resource_name = "startup"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Startup/ramok:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.83333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Startup/romok:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.46667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_agk1u"]
+_data = {
+&"RESET": SubResource("Animation_agk1u"),
+&"startup": SubResource("Animation_3ewo5")
+}
+
+[node name="MeowtosStartup" type="Node2D"]
+script = ExtResource("1_u2n7q")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 4
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="CanvasLayer"]
+position = Vector2(380, 256)
+scale = Vector2(7.85321, 6.47191)
+sprite_frames = SubResource("SpriteFrames_lwd5w")
+autoplay = "default"
+frame_progress = 0.055984
+
+[node name="Startup" type="Node2D" parent="."]
+
+[node name="Polygon2D" type="Polygon2D" parent="Startup"]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="ramok" type="Label" parent="Startup"]
+visible = false
+offset_left = 288.0
+offset_top = 32.0
+offset_right = 544.0
+offset_bottom = 64.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_nnu3r")
+theme_override_font_sizes/font_size = 20
+text = "RAM ok"
+vertical_alignment = 1
+
+[node name="romok" type="Label" parent="Startup"]
+visible = false
+offset_left = 288.0
+offset_top = 80.0
+offset_right = 544.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_nnu3r")
+theme_override_font_sizes/font_size = 20
+text = "ROM ok"
+vertical_alignment = 1
+
+[node name="static" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_3ewo5")
+pitch_scale = 0.05
+autoplay = true
+bus = &"Sound"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_agk1u")
+}
+
+[connection signal="finished" from="static" to="." method="_on_static_finished"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

@@ -1,0 +1,379 @@
+[gd_scene load_steps=40 format=3 uid="uid://dhnuoxv0d1t0j"]
+
+[ext_resource type="PackedScene" uid="uid://cix1fn18f8fhs" path="res://assetsNEW/graphics/minigames/bingball/models/pinball_base.glb" id="1_mu1ek"]
+[ext_resource type="Script" uid="uid://dnihdtjvvd4dv" path="res://assetsNEW/scenes/game/minigames/bingball/tables/stonks/stonks.gd" id="1_nnjoc"]
+[ext_resource type="PackedScene" uid="uid://ydbr877l658u" path="res://assetsNEW/scenes/game/minigames/bingball/tables/stonks/flavor_animations/flavor_money.tscn" id="2_0vvfs"]
+[ext_resource type="Texture2D" uid="uid://fbrq0je2jia7" path="res://assetsNEW/graphics/minigames/bingball/textures/tables/stonks.png" id="2_70l6a"]
+[ext_resource type="PackedScene" uid="uid://bbveuqb264nrm" path="res://assetsNEW/scenes/game/minigames/bingball/objects/pinball.tscn" id="3_sangs"]
+[ext_resource type="Texture2D" uid="uid://b7g1nmyxol22w" path="res://assetsNEW/graphics/minigames/bingball/sky_green_wires.png" id="4_fw8s4"]
+[ext_resource type="PackedScene" uid="uid://cc4mrk5448yfl" path="res://assetsNEW/scenes/game/minigames/bingball/objects/plunger.tscn" id="4_ga8kh"]
+[ext_resource type="Script" uid="uid://bdn2e25x56mca" path="res://assetsNEW/scenes/game/minigames/bingball/objects/camera_pivot.gd" id="4_l0gik"]
+[ext_resource type="Script" uid="uid://dva3pv1w0m50x" path="res://assetsNEW/scenes/game/minigames/bingball/objects/rotate_random.gd" id="4_u45tf"]
+[ext_resource type="Texture2D" uid="uid://omunbdfogdaf" path="res://assetsNEW/graphics/minigames/bingball/night_campfire.png" id="5_g85th"]
+[ext_resource type="PackedScene" uid="uid://b2cywg726pnro" path="res://assetsNEW/scenes/game/minigames/bingball/objects/flipper.tscn" id="5_jpgqp"]
+[ext_resource type="PackedScene" uid="uid://cgrm6anc0jbvo" path="res://assetsNEW/scenes/game/minigames/bingball/objects/pop_bumper.tscn" id="6_qjpea"]
+[ext_resource type="PackedScene" uid="uid://cb1ocktmt3t5p" path="res://assetsNEW/scenes/game/minigames/bingball/objects/slingshot.tscn" id="7_2wpej"]
+[ext_resource type="PackedScene" uid="uid://c1056o0oacxvw" path="res://assetsNEW/scenes/game/minigames/bingball/objects/rail_path.tscn" id="10_2wpej"]
+[ext_resource type="Script" uid="uid://cuu0hccdklod8" path="res://assetsNEW/scenes/game/minigames/bingball/objects/loss_zone.gd" id="10_remty"]
+[ext_resource type="PackedScene" uid="uid://dbau5ppy1afs7" path="res://assetsNEW/scenes/game/minigames/bingball/objects/rollover.tscn" id="12_0vvfs"]
+[ext_resource type="PackedScene" uid="uid://cxshhe6iipj2v" path="res://assetsNEW/scenes/game/minigames/bingball/objects/pinball_score_popup.tscn" id="17_57vuo"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_u45tf"]
+flip_faces = true
+radius = 100.0
+height = 200.0
+radial_segments = 4
+rings = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rrc0m"]
+shading_mode = 0
+albedo_texture = ExtResource("4_fw8s4")
+uv1_scale = Vector3(0.008, 0.008, 0.008)
+uv1_triplanar = true
+uv1_world_triplanar = true
+texture_filter = 0
+
+[sub_resource type="Curve3D" id="Curve3D_jpgqp"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 5.48172, 4.4447, 0, 0, 0, 0, 0, 0, 0, 6.22129, -3.97828),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_0vvfs"]
+panorama = ExtResource("5_g85th")
+filter = false
+
+[sub_resource type="Sky" id="Sky_fw8s4"]
+sky_material = SubResource("PanoramaSkyMaterial_0vvfs")
+radiance_size = 0
+
+[sub_resource type="Environment" id="Environment_g85th"]
+background_mode = 1
+background_camera_feed_id = 3
+sky = SubResource("Sky_fw8s4")
+ambient_light_source = 3
+reflected_light_source = 2
+tonemap_mode = 2
+tonemap_exposure = 1.25
+glow_intensity = 0.25
+glow_bloom = 0.1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sangs"]
+albedo_texture = ExtResource("2_70l6a")
+metallic = 0.41
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u45tf"]
+size = Vector3(0.437805, 0.496582, 13.7932)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_remty"]
+size = Vector3(5.3869, 0.76059, 0.788513)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_57vuo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2wpej"]
+size = Vector3(7.07373, 1, 16.5466)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ga8kh"]
+size = Vector3(0.675781, 0.364838, 13.5592)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2wpej"]
+resource_local_to_scene = true
+roughness = 0.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nnjoc"]
+resource_local_to_scene = true
+roughness = 0.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0vvfs"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(1, 1, 1, 0)
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fw8s4"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(1, 1, 1, 0)
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qjpea"]
+resource_local_to_scene = true
+roughness = 0.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u45tf"]
+resource_local_to_scene = true
+roughness = 0.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_remty"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(1, 1, 1, 0)
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_57vuo"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(1, 1, 1, 0)
+metallic_specular = 0.0
+texture_filter = 0
+
+[sub_resource type="Curve3D" id="Curve3D_57vuo"]
+_data = {
+"points": PackedVector3Array(-0.0132906, 0.00445366, 0.271997, 0.0132906, -0.00445366, -0.271997, 0, 0, 0, 0.0727289, -0.130366, 0.298494, -0.0727289, 0.130366, -0.298494, -0.0498617, 0.203613, -0.84824, 0.274573, -0.129534, 0.21576, -0.274573, 0.129534, -0.21576, -0.462134, 0.508182, -1.25565, 0.216532, -0.000634193, 0.0995889, -0.216532, 0.000634193, -0.0995889, -1.0482, 0.630521, -1.6522, 0.534439, -0.0118446, 0.0358138, -0.534439, 0.0118446, -0.0358138, -2.33819, 0.861717, -1.57845, 0.441014, 0.00688553, -0.083024, -0.441014, -0.00688553, 0.083024, -4.18624, 0.794281, -1.56158, 0.411254, 0.133089, -0.148691, -0.411254, -0.133089, 0.148691, -5.34526, 0.698674, -1.46042, -0.191046, 0.12569, -0.0909472, 0.191046, -0.12569, 0.0909472, -5.35801, 0.409144, -0.696282, -0.39844, 0.0348983, 0.030293, 0.39844, -0.0348983, -0.030293, -4.69275, 0.0846128, -0.672765),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0.22696, -0.0351609, 0.0294483, -0.172206, -0.265787)
+}
+point_count = 9
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_smejx"]
+resource_local_to_scene = true
+metallic = 0.75
+metallic_specular = 0.0
+roughness = 0.25
+
+[node name="Stonks" type="Node3D" node_paths=PackedStringArray("ball_spawn", "camera_pivot")]
+script = ExtResource("1_nnjoc")
+flavor_animations = Array[PackedScene]([ExtResource("2_0vvfs")])
+ball_spawn = NodePath("PlayingField/BallSpawn")
+camera_pivot = NodePath("Environment/CameraPivot")
+pinball_scene = ExtResource("3_sangs")
+
+[node name="Environment" type="Node3D" parent="."]
+
+[node name="WeirdBG" type="MeshInstance3D" parent="Environment"]
+mesh = SubResource("SphereMesh_u45tf")
+skeleton = NodePath("../CameraPivot/Camera3D")
+surface_material_override/0 = SubResource("StandardMaterial3D_rrc0m")
+script = ExtResource("4_u45tf")
+new_angle_interval = 4.0
+speed = 0.5
+metadata/_edit_lock_ = true
+
+[node name="CameraPath" type="Path3D" parent="Environment"]
+curve = SubResource("Curve3D_jpgqp")
+
+[node name="CameraPivot" type="Node3D" parent="Environment" node_paths=PackedStringArray("path")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.3765, 5.64348)
+script = ExtResource("4_l0gik")
+path = NodePath("../CameraPath")
+follow_speed = 8.0
+metadata/_edit_lock_ = true
+
+[node name="Camera3D" type="Camera3D" parent="Environment/CameraPivot"]
+transform = Transform3D(1, 0, 0, 0, 0.637451, 0.770491, 0, -0.770491, 0.637451, 0, 3.22831, 4.00729)
+metadata/_edit_lock_ = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment"]
+environment = SubResource("Environment_g85th")
+
+[node name="Lights" type="Node3D" parent="Environment"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, 0)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Environment/Lights"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0)
+light_color = Color(1, 0.801781, 0.508382, 1)
+spot_range = 20.0
+spot_attenuation = 0.5
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Environment/Lights"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 4, 0, 4)
+light_color = Color(1, 0.801781, 0.508382, 1)
+spot_range = 20.0
+spot_attenuation = 0.5
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="Environment/Lights"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 4, 0, -4)
+light_color = Color(1, 0.801781, 0.508382, 1)
+spot_range = 20.0
+spot_attenuation = 0.5
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="Environment/Lights"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -4, 0, -4)
+light_color = Color(1, 0.801781, 0.508382, 1)
+spot_range = 20.0
+spot_attenuation = 0.5
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="Environment/Lights"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -4, 0, 4)
+light_color = Color(1, 0.801781, 0.508382, 1)
+spot_range = 20.0
+spot_attenuation = 0.5
+
+[node name="pinball_base" parent="." instance=ExtResource("1_mu1ek")]
+metadata/_edit_lock_ = true
+
+[node name="Table" parent="pinball_base" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.138249, 0)
+surface_material_override/0 = SubResource("StandardMaterial3D_sangs")
+metadata/_edit_lock_ = true
+
+[node name="StaticBody3D" parent="pinball_base/Table" index="0"]
+collision_priority = 10.0
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape3D" parent="pinball_base/Table/StaticBody3D" index="0"]
+metadata/_edit_lock_ = true
+
+[node name="Glass" parent="pinball_base" index="1"]
+metadata/_edit_lock_ = true
+
+[node name="PlayingField" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.996314, -0.0857821, 0, 0.0857821, 0.996314, 0, 4.32949, 0)
+
+[node name="LauncherZone" type="Area3D" parent="PlayingField"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.85772, 0, 0)
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayingField/LauncherZone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00393677, 0.25171, 0.673706)
+shape = SubResource("BoxShape3D_u45tf")
+debug_color = Color(0.835294, 0.0666667, 1, 1)
+
+[node name="LossZone" type="Area3D" parent="PlayingField"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.26224)
+collision_layer = 0
+collision_mask = 16
+script = ExtResource("10_remty")
+
+[node name="BottomOfMachine" type="CollisionShape3D" parent="PlayingField/LossZone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.333282, 0.409474, -0.105742)
+shape = SubResource("BoxShape3D_remty")
+debug_color = Color(1, 0, 0, 1)
+
+[node name="KillPlane" type="CollisionShape3D" parent="PlayingField/LossZone"]
+transform = Transform3D(1, 0, 0, 0, 0.996314, 0.0857821, 0, -0.0857821, 0.996314, 0, -5, -6.891)
+shape = SubResource("WorldBoundaryShape3D_57vuo")
+debug_color = Color(1, 0, 0, 1)
+
+[node name="Plunger" parent="PlayingField" instance=ExtResource("4_ga8kh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.84847, 0.232977, 7.53548)
+
+[node name="LevelCollision" type="Node3D" parent="PlayingField"]
+
+[node name="EscapePreventor" type="StaticBody3D" parent="PlayingField/LevelCollision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+visible = false
+collision_priority = 10.0
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayingField/LevelCollision/EscapePreventor"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0612793, 2.38419e-06, -0.234742)
+shape = SubResource("BoxShape3D_2wpej")
+metadata/_edit_lock_ = true
+
+[node name="PlungerLaneWall" type="CSGBox3D" parent="PlayingField/LevelCollision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.237, 0.699)
+use_collision = true
+size = Vector3(0.25, 0.5, 13.9452)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="PlayingField/LevelCollision/PlungerLaneWall"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayingField/LevelCollision/PlungerLaneWall/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.259766, 0.419593, 0.17851)
+shape = SubResource("BoxShape3D_ga8kh")
+
+[node name="RolloverWalls" type="Node3D" parent="PlayingField/LevelCollision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.978)
+
+[node name="RolloverWall" type="CSGPolygon3D" parent="PlayingField/LevelCollision/RolloverWalls"]
+transform = Transform3D(0.25, 0, 0, 0, -1.11759e-08, -0.25, 0, 0.25, -1.11759e-08, -1.25096, 9.53674e-07, -0.38669)
+use_collision = true
+polygon = PackedVector2Array(-8.53944, -4.71166, 0, -3, 1, -2, 1, 2, 0, 3, -7.87566, 4.14237)
+depth = 1.5
+
+[node name="RolloverWall2" type="CSGPolygon3D" parent="PlayingField/LevelCollision/RolloverWalls"]
+transform = Transform3D(0.25, 0, 0, 0, -1.11759e-08, -0.25, 0, 0.25, -1.11759e-08, -0.250957, 1.43051e-06, -0.38669)
+use_collision = true
+polygon = PackedVector2Array(-1, -2, 0, -3, 1, -2, 1, 2, 0, 3, -1, 2)
+depth = 1.5
+
+[node name="RolloverWall3" type="CSGPolygon3D" parent="PlayingField/LevelCollision/RolloverWalls"]
+transform = Transform3D(0.25, 0, 0, 0, -1.11759e-08, -0.25, 0, 0.25, -1.11759e-08, 0.749043, 1.90735e-06, -0.38669)
+use_collision = true
+polygon = PackedVector2Array(-1, -2, 0, -3, 1, -2, 1, 2, 0, 3, -1, 2)
+depth = 1.5
+
+[node name="RolloverWall4" type="CSGPolygon3D" parent="PlayingField/LevelCollision/RolloverWalls"]
+transform = Transform3D(0.25, 0, 0, 0, -1.11759e-08, -0.25, 0, 0.25, -1.11759e-08, 1.74904, 2.38419e-06, -0.38669)
+use_collision = true
+polygon = PackedVector2Array(-1, -2, 0, -3, 2.46576, -10.0266, 2.73505, 4.09601, 0, 3, -1, 2)
+depth = 1.5
+
+[node name="FieldCenter" type="Node3D" parent="PlayingField"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0, 0)
+
+[node name="Flippers" type="Node3D" parent="PlayingField/FieldCenter"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.98023e-08, 5.087)
+
+[node name="RightFlipper" parent="PlayingField/FieldCenter/Flippers" instance=ExtResource("5_jpgqp")]
+transform = Transform3D(1.1, 0, 0, 0, 1, 0, 0, 0, 1, 2.68261, 0, 0)
+start_angle = -1.309
+activated_angle = -2.35619
+
+[node name="LeftFlipper" parent="PlayingField/FieldCenter/Flippers" instance=ExtResource("5_jpgqp")]
+transform = Transform3D(1.1, 0, 0, 0, 1, 0, 0, 0, 1, -2.49214, 0, 0)
+input_action = &"PinballLeft"
+start_angle = 1.309
+activated_angle = 2.35619
+
+[node name="PopBumper" parent="PlayingField/FieldCenter" instance=ExtResource("6_qjpea")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.83932, 1.15484e-07, 2.43415)
+score = 200
+cap_material = SubResource("StandardMaterial3D_2wpej")
+base_material = SubResource("StandardMaterial3D_nnjoc")
+top_graphic_material = SubResource("StandardMaterial3D_0vvfs")
+ring_graphic_material = SubResource("StandardMaterial3D_fw8s4")
+
+[node name="PopBumper2" parent="PlayingField/FieldCenter" instance=ExtResource("6_qjpea")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0632083, 2.06404e-07, 5.48093)
+score = 200
+cap_material = SubResource("StandardMaterial3D_qjpea")
+base_material = SubResource("StandardMaterial3D_u45tf")
+top_graphic_material = SubResource("StandardMaterial3D_remty")
+ring_graphic_material = SubResource("StandardMaterial3D_57vuo")
+
+[node name="Slingshot" parent="PlayingField/FieldCenter" instance=ExtResource("7_2wpej")]
+transform = Transform3D(-0.888217, 0, 0.459425, 0, 1, 0, -0.459425, 0, -0.888217, -1.77642, 2.98023e-07, -3.00376)
+length = 1.5
+
+[node name="InitRollovers" type="Node3D" parent="PlayingField"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.241134, -7.45058e-09, -5.40473)
+
+[node name="Rollover1" parent="PlayingField/InitRollovers" instance=ExtResource("12_0vvfs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.76837e-07, 0)
+
+[node name="Rollover2" parent="PlayingField/InitRollovers" instance=ExtResource("12_0vvfs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.00595, -4.76837e-07, 0)
+
+[node name="Rollover3" parent="PlayingField/InitRollovers" instance=ExtResource("12_0vvfs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.00952, -4.76837e-07, 0)
+
+[node name="BallSpawn" type="Marker3D" parent="PlayingField"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.85243, 0.261217, 3.12744)
+
+[node name="PinballScorePopup" parent="PlayingField" instance=ExtResource("17_57vuo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435779, 3.72529e-09)
+
+[node name="RailPath" parent="PlayingField" instance=ExtResource("10_2wpej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.854, 0.1641, -5.85623)
+curve = SubResource("Curve3D_57vuo")
+rail_material = SubResource("StandardMaterial3D_smejx")
+
+[connection signal="body_entered" from="PlayingField/LauncherZone" to="." method="_on_launcher_zone_entered"]
+[connection signal="body_exited" from="PlayingField/LauncherZone" to="." method="_on_launcher_zone_exited"]
+
+[editable path="pinball_base"]

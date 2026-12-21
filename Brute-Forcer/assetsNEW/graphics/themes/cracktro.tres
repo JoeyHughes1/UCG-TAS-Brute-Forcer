@@ -1,0 +1,151 @@
+[gd_resource type="Theme" load_steps=27 format=3 uid="uid://msogj1ca837a"]
+
+[ext_resource type="Texture2D" uid="uid://p25kfc72gwk" path="res://assetsNEW/graphics/menu/cracktro_box_inverted.png" id="1_fk2xu"]
+[ext_resource type="Texture2D" uid="uid://bprp4847h1wc" path="res://assetsNEW/graphics/menu/cracktro_box.png" id="2_qlcgv"]
+[ext_resource type="Texture2D" uid="uid://bm62mouir1r2q" path="res://assetsNEW/graphics/menu/cracktro_checkbox.png" id="3_yisrd"]
+[ext_resource type="Texture2D" uid="uid://c4i88hmtsmqc6" path="res://assetsNEW/graphics/menu/cracktro_rainbow_bar.png" id="4_c2k5j"]
+[ext_resource type="Texture2D" uid="uid://demkmerv4flv2" path="res://assetsNEW/graphics/menu/cracktro_rainbow_bar_bright.png" id="5_0pg00"]
+[ext_resource type="Texture2D" uid="uid://cv11haovrrtve" path="res://assetsNEW/graphics/menu/cracktro_option_caret.png" id="6_qlcgv"]
+[ext_resource type="FontFile" uid="uid://dpia2gy0fwoeu" path="res://assetsNEW/fonts/ZxSpectrum7Bold-1GpEB.ttf" id="6_wsbcp"]
+[ext_resource type="Texture2D" uid="uid://bde3wsl7t1gjk" path="res://assetsNEW/graphics/menu/cracktro_box_opaque.png" id="7_yisrd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_je0cr"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kecu1"]
+texture = ExtResource("1_fk2xu")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+draw_center = false
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jrqtb"]
+texture = ExtResource("2_qlcgv")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+draw_center = false
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_70qj6"]
+texture = ExtResource("2_qlcgv")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+draw_center = false
+
+[sub_resource type="Gradient" id="Gradient_ggyff"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_kecu1"]
+gradient = SubResource("Gradient_ggyff")
+width = 8
+
+[sub_resource type="Gradient" id="Gradient_kpkje"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rkn2i"]
+gradient = SubResource("Gradient_kpkje")
+width = 1
+height = 20
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_je0cr"]
+texture = ExtResource("4_c2k5j")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 1.0
+expand_margin_bottom = 4.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ggyff"]
+texture = ExtResource("5_0pg00")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 1.0
+expand_margin_bottom = 4.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rkn2i"]
+texture = ExtResource("2_qlcgv")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+expand_margin_top = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="Gradient" id="Gradient_yisrd"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_c2k5j"]
+gradient = SubResource("Gradient_yisrd")
+width = 1
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_yisrd"]
+gradient = SubResource("Gradient_yisrd")
+width = 1
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_0pg00"]
+gradient = SubResource("Gradient_yisrd")
+width = 1
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_wsbcp"]
+gradient = SubResource("Gradient_yisrd")
+width = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rh11r"]
+draw_center = false
+border_width_top = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_detail = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c2k5j"]
+texture = ExtResource("7_yisrd")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[resource]
+default_font = ExtResource("6_wsbcp")
+default_font_size = 20
+Button/styles/focus = SubResource("StyleBoxEmpty_je0cr")
+Button/styles/hover = SubResource("StyleBoxTexture_kecu1")
+Button/styles/normal = SubResource("StyleBoxTexture_jrqtb")
+Button/styles/pressed = SubResource("StyleBoxTexture_70qj6")
+CheckBox/icons/checked = ExtResource("3_yisrd")
+CheckBox/icons/unchecked = SubResource("GradientTexture1D_kecu1")
+CheckBox/styles/hover = SubResource("StyleBoxTexture_kecu1")
+CheckBox/styles/hover_pressed = SubResource("StyleBoxTexture_kecu1")
+CheckBox/styles/normal = SubResource("StyleBoxTexture_jrqtb")
+CheckBox/styles/pressed = SubResource("StyleBoxTexture_jrqtb")
+HSlider/icons/grabber = SubResource("GradientTexture2D_rkn2i")
+HSlider/icons/grabber_disabled = SubResource("GradientTexture2D_rkn2i")
+HSlider/icons/grabber_highlight = SubResource("GradientTexture2D_rkn2i")
+HSlider/styles/grabber_area = SubResource("StyleBoxTexture_je0cr")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxTexture_ggyff")
+HSlider/styles/slider = SubResource("StyleBoxTexture_rkn2i")
+OptionButton/icons/arrow = ExtResource("6_qlcgv")
+PopupMenu/colors/font_color = Color(1, 1, 1, 1)
+PopupMenu/colors/font_hover_color = Color(1, 1, 1, 1)
+PopupMenu/font_sizes/font_size = 20
+PopupMenu/icons/radio_checked = SubResource("GradientTexture1D_c2k5j")
+PopupMenu/icons/radio_checked_disabled = SubResource("GradientTexture1D_yisrd")
+PopupMenu/icons/radio_unchecked = SubResource("GradientTexture1D_0pg00")
+PopupMenu/icons/radio_unchecked_disabled = SubResource("GradientTexture1D_wsbcp")
+PopupMenu/styles/hover = SubResource("StyleBoxFlat_rh11r")
+PopupMenu/styles/panel = SubResource("StyleBoxTexture_c2k5j")

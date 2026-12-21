@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://c3633qfeydkk1"]
+
+[ext_resource type="Script" uid="uid://cj8rjivs344hw" path="res://game.gd" id="1_e2o6t"]
+[ext_resource type="TileSet" uid="uid://vgujhautmk5n" path="res://bnw.tres" id="2_feb5d"]
+[ext_resource type="TileSet" uid="uid://nueboimuw1vx" path="res://numbers.tres" id="3_fc0e3"]
+[ext_resource type="AudioStream" uid="uid://cco37hqa0oyia" path="res://time.ogg" id="3_feb5d"]
+
+[node name="Game" type="Node2D" unique_id=756754613]
+script = ExtResource("1_e2o6t")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=531279033]
+offset_right = 64.0
+offset_bottom = 1.0
+color = Color(0, 0, 0, 1)
+
+[node name="TimeDead" type="ColorRect" parent="." unique_id=82235982]
+offset_right = 4.0
+offset_bottom = 1.0
+color = Color(1, 0, 0, 1)
+
+[node name="Time" type="ColorRect" parent="." unique_id=1281946722]
+unique_name_in_owner = true
+offset_right = 4.0
+offset_bottom = 1.0
+color = Color(0, 1, 0, 1)
+
+[node name="Score" type="ColorRect" parent="." unique_id=1944772258]
+unique_name_in_owner = true
+offset_left = 60.0
+offset_right = 64.0
+offset_bottom = 1.0
+color = Color(0.2509804, 0.2509804, 0.2509804, 1)
+
+[node name="HighScore" type="ColorRect" parent="." unique_id=1635073315]
+unique_name_in_owner = true
+offset_left = 4.0
+offset_right = 8.0
+offset_bottom = 1.0
+color = Color(0.2509804, 0.2509804, 0.2509804, 1)
+
+[node name="LevelMap" type="TileMapLayer" parent="." unique_id=1629446570]
+unique_name_in_owner = true
+tile_set = ExtResource("2_feb5d")
+
+[node name="Numbers" type="TileMapLayer" parent="." unique_id=140046992]
+unique_name_in_owner = true
+tile_set = ExtResource("3_fc0e3")
+
+[node name="HighScore2" type="TileMapLayer" parent="." unique_id=911833051]
+unique_name_in_owner = true
+tile_set = ExtResource("3_fc0e3")
+
+[node name="Player" type="Node2D" parent="." unique_id=1374071921]
+unique_name_in_owner = true
+
+[node name="ColorRect" type="ColorRect" parent="Player" unique_id=482365721]
+offset_left = 8.0
+offset_right = 9.0
+offset_bottom = 1.0
+color = Color(0, 0, 1, 1)
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=826282704]
+unique_name_in_owner = true
+stream = ExtResource("3_feb5d")
+
+[node name="TimerSound" type="AudioStreamPlayer" parent="." unique_id=1519221861]
+unique_name_in_owner = true
+stream = ExtResource("3_feb5d")
+
+[node name="Timer" type="Timer" parent="." unique_id=615218750]
+unique_name_in_owner = true
+wait_time = 10.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

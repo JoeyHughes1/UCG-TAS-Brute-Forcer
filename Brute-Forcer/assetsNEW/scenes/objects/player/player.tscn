@@ -1,0 +1,445 @@
+[gd_scene load_steps=66 format=3 uid="uid://b68tiqag02djh"]
+
+[ext_resource type="Script" uid="uid://qny0nn40y3ou" path="res://assetsNEW/scenes/objects/player/player.gd" id="1_7ohvu"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="2_rtel5"]
+[ext_resource type="Texture2D" uid="uid://c7olyrpl0smag" path="res://assetsNEW/graphics/minigames/bartbash/boom.png" id="3_6lwfl"]
+[ext_resource type="Texture2D" uid="uid://mwtjmm3vbwkt" path="res://assetsNEW/graphics/misc/power_sweat.png" id="3_yhbxo"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="4_jrlwl"]
+[ext_resource type="Texture2D" uid="uid://c87nvkuiiyaev" path="res://assetsNEW/graphics/misc/swim_goggles.png" id="4_kd6o3"]
+[ext_resource type="Script" uid="uid://d370ub14uiyqe" path="res://assetsNEW/scenes/objects/player/PSpawn.gd" id="4_qjuwv"]
+[ext_resource type="Script" uid="uid://dtasoho0utppg" path="res://assetsNEW/scenes/objects/player/PIdle.gd" id="5_qf273"]
+[ext_resource type="Script" uid="uid://bnu5wll5xi5jp" path="res://assetsNEW/scenes/objects/player/PMoving.gd" id="6_gcm8k"]
+[ext_resource type="Script" uid="uid://bq6efemssuq36" path="res://assetsNEW/scenes/objects/player/PWin.gd" id="7_cdmgb"]
+[ext_resource type="Script" uid="uid://ck3mw5isnllq1" path="res://assetsNEW/scenes/objects/player/PWinFake.gd" id="8_30bwp"]
+[ext_resource type="Script" uid="uid://006l6nqgex7a" path="res://assetsNEW/scenes/objects/player/PLose.gd" id="8_f7yvm"]
+[ext_resource type="Script" uid="uid://rljlf5poujo1" path="res://assetsNEW/scenes/objects/player/PTelekinetic.gd" id="9_f0vrp"]
+[ext_resource type="Script" uid="uid://btg50t71vjm2k" path="res://assetsNEW/scenes/objects/player/PJump.gd" id="9_gsfid"]
+[ext_resource type="Script" uid="uid://cckvqppsk6ofv" path="res://assetsNEW/scenes/objects/player/PCustom.gd" id="10_8mtpi"]
+[ext_resource type="AudioStream" uid="uid://hofbjuq47wyr" path="res://assetsNEW/sounds/game/levelStart.ogg" id="10_42xay"]
+[ext_resource type="AudioStream" uid="uid://e7gm10shjhg5" path="res://assetsNEW/sounds/player/wallBump.ogg" id="11_o57mq"]
+[ext_resource type="AudioStream" uid="uid://drv28pkreh4ey" path="res://assetsNEW/sounds/player/hit.ogg" id="11_pnov4"]
+[ext_resource type="AudioStream" uid="uid://bektb03jcgu0x" path="res://assetsNEW/sounds/player/cancel.ogg" id="12_5ripr"]
+[ext_resource type="Script" uid="uid://bew0oanuug3tj" path="res://assetsNEW/scenes/objects/player/PParry.gd" id="12_vqtlf"]
+[ext_resource type="AudioStream" uid="uid://cgo38rfga3rjj" path="res://assetsNEW/sounds/player/grab.ogg" id="12_wg17j"]
+[ext_resource type="AudioStream" uid="uid://n4geuuaeg764" path="res://assetsNEW/sounds/collectibles/boost.ogg" id="13_2ypbj"]
+[ext_resource type="AudioStream" uid="uid://cati7k2yyyal2" path="res://assetsNEW/sounds/player/push.ogg" id="13_xdn1m"]
+[ext_resource type="Script" uid="uid://cuprc8e5bqbv5" path="res://assetsNEW/scenes/objects/player/PAttractIdle.gd" id="14_tci4g"]
+[ext_resource type="AudioStream" uid="uid://c8tj7n6w6ifaa" path="res://assetsNEW/sounds/player/notif.ogg" id="16_1y3t1"]
+[ext_resource type="AudioStream" uid="uid://b7xhrgaokm338" path="res://assetsNEW/sounds/block/glass.ogg" id="19_plqw3"]
+[ext_resource type="AudioStream" uid="uid://dpixws8nnajxh" path="res://assetsNEW/sounds/player/hit_dizzy.ogg" id="20_8h0g4"]
+[ext_resource type="AudioStream" uid="uid://b48eh6qufmah5" path="res://assetsNEW/sounds/minigame/meowl_die.ogg" id="20_hke0j"]
+[ext_resource type="AudioStream" uid="uid://d4euscm3tkfrc" path="res://assetsNEW/sounds/player/parry.ogg" id="22_m4n0c"]
+[ext_resource type="AudioStream" uid="uid://bk6ld86i4cyjf" path="res://assetsNEW/sounds/player/water_death.ogg" id="28_mf3lu"]
+[ext_resource type="AudioStream" uid="uid://b74ight1ynu5n" path="res://assetsNEW/sounds/player/sticky_cat.ogg" id="28_q677c"]
+[ext_resource type="AudioStream" uid="uid://ckesos4t44tvn" path="res://assetsNEW/sounds/modifier/mod_jump.ogg" id="28_yhbxo"]
+[ext_resource type="AudioStream" uid="uid://bns4ihgbtidb7" path="res://assetsNEW/sounds/player/water_splash1.ogg" id="29_4ap1b"]
+[ext_resource type="AudioStream" uid="uid://b6noclqtfdptp" path="res://assetsNEW/sounds/player/water_splash2.ogg" id="30_r811c"]
+[ext_resource type="AudioStream" uid="uid://csj8vbehteek2" path="res://assetsNEW/sounds/player/water_splash3.ogg" id="31_8h0g4"]
+[ext_resource type="AudioStream" uid="uid://8da1mfxc2r51" path="res://assetsNEW/sounds/modifier/telekinesis_wobble.ogg" id="35_r811c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kd6o3"]
+atlas = ExtResource("3_yhbxo")
+region = Rect2(0, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mf3lu"]
+atlas = ExtResource("3_yhbxo")
+region = Rect2(64, 0, 64, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wqwta"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kd6o3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mf3lu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kgee8"]
+radius = 15.8
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gtk1a"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(0, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_arfp0"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(71, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4ma6"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(142, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6bgrx"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(213, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dcfym"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(284, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0loje"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(355, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pcxro"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(426, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_by881"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(497, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wyak"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(568, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2sqnm"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(639, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_klipv"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(710, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28o54"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(781, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jcey7"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(852, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2lrt4"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(923, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5jeua"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(994, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_urmdh"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(1065, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2oqiw"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(1136, 0, 71, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hke0j"]
+atlas = ExtResource("3_6lwfl")
+region = Rect2(0, 0, 33, 25)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6lwfl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gtk1a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_arfp0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a4ma6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6bgrx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dcfym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0loje")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pcxro")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_by881")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8wyak")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2sqnm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_klipv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_28o54")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jcey7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2lrt4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5jeua")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_urmdh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2oqiw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hke0j")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="Animation" id="Animation_jrlwl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_2jq8o"]
+resource_name = "Show"
+length = 5.0
+step = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_q677c"]
+_data = {
+&"RESET": SubResource("Animation_jrlwl"),
+&"Show": SubResource("Animation_2jq8o")
+}
+
+[sub_resource type="Gradient" id="Gradient_2jq8o"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_q677c"]
+gradient = SubResource("Gradient_2jq8o")
+width = 32
+height = 4
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_bf5pi"]
+streams_count = 3
+stream_0/stream = ExtResource("29_4ap1b")
+stream_1/stream = ExtResource("30_r811c")
+stream_2/stream = ExtResource("31_8h0g4")
+
+[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("state", "hit_dir")]
+collision_layer = 2
+collision_mask = 9
+script = ExtResource("1_7ohvu")
+state = NodePath("States/PSpawn")
+hit_dir = NodePath("HitDirection")
+jump_collision_mask = 65536
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.064, 0.064)
+texture = ExtResource("2_rtel5")
+
+[node name="Sweat" type="AnimatedSprite2D" parent="Sprite2D"]
+visible = false
+modulate = Color(1, 1, 1, 0.686275)
+position = Vector2(4.19617e-05, -312.5)
+scale = Vector2(19.5312, 19.5313)
+sprite_frames = SubResource("SpriteFrames_wqwta")
+autoplay = "default"
+
+[node name="Goggles" type="Sprite2D" parent="Sprite2D"]
+visible = false
+position = Vector2(-62.5, -31.25)
+scale = Vector2(0.866, 0.866)
+texture = ExtResource("4_kd6o3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_kgee8")
+
+[node name="WallExplosion" type="AnimatedSprite2D" parent="."]
+visible = false
+sprite_frames = SubResource("SpriteFrames_6lwfl")
+
+[node name="AfterImages" type="Node" parent="."]
+
+[node name="Speech" type="Polygon2D" parent="."]
+visible = false
+polygon = PackedVector2Array(-4, -28, 0, -20, 4, -28, 64, -28, 64, -118, -64, -118, -64, -28)
+
+[node name="SpeechLabel" type="RichTextLabel" parent="Speech"]
+offset_left = -64.0
+offset_top = -118.0
+offset_right = 64.0
+offset_bottom = -28.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_constants/line_separation = -6
+theme_override_fonts/normal_font = ExtResource("4_jrlwl")
+theme_override_font_sizes/normal_font_size = 12
+text = "help me!"
+scroll_active = false
+autowrap_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SpeechPlayer" type="AnimationPlayer" parent="Speech"]
+libraries = {
+&"": SubResource("AnimationLibrary_q677c")
+}
+
+[node name="HitDirection" type="Line2D" parent="."]
+z_index = 1
+points = PackedVector2Array(0, 0, 0, 0)
+width = 4.0
+default_color = Color(0.501961, 0, 0, 1)
+
+[node name="JumpyPos" type="Node2D" parent="."]
+position = Vector2(0, -24)
+
+[node name="JumpyBar" type="Sprite2D" parent="JumpyPos"]
+modulate = Color(1, 0.523167, 0.215533, 1)
+scale = Vector2(1e-05, 1)
+texture = SubResource("GradientTexture2D_q677c")
+
+[node name="States" type="Node" parent="."]
+
+[node name="PSpawn" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("4_qjuwv")
+player = NodePath("../..")
+
+[node name="PIdle" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("5_qf273")
+player = NodePath("../..")
+
+[node name="PMoving" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("6_gcm8k")
+jumpy_distance = 1024.0
+dizzy_intensity = 1.309
+player = NodePath("../..")
+
+[node name="PWin" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("7_cdmgb")
+player = NodePath("../..")
+
+[node name="PLose" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("8_f7yvm")
+player = NodePath("../..")
+
+[node name="PTelekinetic" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("9_f0vrp")
+jumpy_distance = 1024.0
+dizzy_intensity = 1.309
+player = NodePath("../..")
+
+[node name="PJump" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("9_gsfid")
+player = NodePath("../..")
+
+[node name="PCustom" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("10_8mtpi")
+player = NodePath("../..")
+
+[node name="PParry" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("12_vqtlf")
+player = NodePath("../..")
+
+[node name="PWinFake" type="Node" parent="States"]
+script = ExtResource("8_30bwp")
+
+[node name="PAttractIdle" type="Node" parent="States" node_paths=PackedStringArray("player")]
+script = ExtResource("14_tci4g")
+player = NodePath("../..")
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="Join" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("10_42xay")
+bus = &"Sound"
+
+[node name="Launched" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("11_pnov4")
+bus = &"Sound"
+
+[node name="LaunchedDizzy" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("20_8h0g4")
+bus = &"Sound"
+
+[node name="Burst" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("13_2ypbj")
+bus = &"Sound"
+
+[node name="WallBump" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("11_o57mq")
+bus = &"Sound"
+
+[node name="WallClink" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("19_plqw3")
+bus = &"Sound"
+
+[node name="Push" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("13_xdn1m")
+bus = &"Sound"
+
+[node name="Grab" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("12_wg17j")
+bus = &"Sound"
+
+[node name="GrabCancel" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("12_5ripr")
+bus = &"Sound"
+
+[node name="PickUp" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("16_1y3t1")
+bus = &"Sound"
+
+[node name="WallDeath" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("20_hke0j")
+bus = &"Sound"
+
+[node name="WaterDeath" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_mf3lu")
+bus = &"Sound"
+
+[node name="WaterSplash" type="AudioStreamPlayer" parent="Sounds"]
+stream = SubResource("AudioStreamRandomizer_bf5pi")
+bus = &"Sound"
+
+[node name="Parry" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("22_m4n0c")
+bus = &"Sound"
+
+[node name="Jump" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_yhbxo")
+bus = &"Sound"
+
+[node name="Stick" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_q677c")
+bus = &"Sound"
+
+[node name="Telekinesis" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("35_r811c")
+volume_db = 4.0
+bus = &"Sound"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]

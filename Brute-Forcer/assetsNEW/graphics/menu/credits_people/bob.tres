@@ -1,0 +1,70 @@
+[gd_resource type="SpriteFrames" load_steps=9 format=3 uid="uid://cvvh5g1sywffi"]
+
+[ext_resource type="Texture2D" uid="uid://c3jswo030751y" path="res://assetsNEW/graphics/menu/credits_people/basement_bobmunculous.png" id="1_ixrvo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3bj7"]
+atlas = ExtResource("1_ixrvo")
+region = Rect2(320, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1m4gp"]
+atlas = ExtResource("1_ixrvo")
+region = Rect2(480, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5dhud"]
+atlas = ExtResource("1_ixrvo")
+region = Rect2(160, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_64jh3"]
+atlas = ExtResource("1_ixrvo")
+region = Rect2(0, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb10d"]
+atlas = ExtResource("1_ixrvo")
+region = Rect2(0, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kspp2"]
+atlas = ExtResource("1_ixrvo")
+region = Rect2(160, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2g75r"]
+atlas = ExtResource("1_ixrvo")
+region = Rect2(320, 0, 160, 160)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a3bj7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1m4gp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5dhud")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_64jh3")
+}],
+"loop": true,
+"name": &"Hurt",
+"speed": 103.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eb10d")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kspp2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2g75r")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 20.0
+}]

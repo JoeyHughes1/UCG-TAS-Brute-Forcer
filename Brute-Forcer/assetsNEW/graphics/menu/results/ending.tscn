@@ -1,0 +1,1548 @@
+[gd_scene load_steps=33 format=3 uid="uid://1gc0ydnoxaeu"]
+
+[ext_resource type="Script" uid="uid://bdxn3temypkux" path="res://assetsNEW/graphics/menu/results/ending.gd" id="1_tse20"]
+[ext_resource type="Texture2D" uid="uid://7wsaof4fkiat" path="res://assetsNEW/graphics/menu/results/endingcutscenebg.png" id="1_wns0m"]
+[ext_resource type="Texture2D" uid="uid://83p5bfewdt8u" path="res://assetsNEW/graphics/menu/results/endingcutscenebgTrees.png" id="2_7fwjm"]
+[ext_resource type="Texture2D" uid="uid://das1lrlxgyoon" path="res://assetsNEW/graphics/menu/results/canny_moon.png" id="2_r3jeq"]
+[ext_resource type="Texture2D" uid="uid://bq26vrpqqgkm2" path="res://assetsNEW/graphics/menu/results/leaf.png" id="3_7fwjm"]
+[ext_resource type="Texture2D" uid="uid://bed4vxuiixg67" path="res://assetsNEW/graphics/menu/results/endingcutscenebgTreesFront.png" id="3_tse20"]
+[ext_resource type="Texture2D" uid="uid://cv6402u0bk2fl" path="res://assetsNEW/graphics/stage/deco/W5/real_tree_1.png" id="5_dta6n"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="6_r3jeq"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="7_j37s7"]
+[ext_resource type="AudioStream" uid="uid://waijxwqw6fqj" path="res://assetsNEW/music/musGoodEnd.ogg" id="8_e8j2t"]
+[ext_resource type="Texture2D" uid="uid://7ici141r0frn" path="res://assetsNEW/graphics/misc/fake_light_test.png" id="10_j37s7"]
+[ext_resource type="FontFile" uid="uid://c27pecmqdqiop" path="res://assetsNEW/fonts/Thunderman.ttf" id="11_j37s7"]
+[ext_resource type="Texture2D" uid="uid://dv74muuqfeiy0" path="res://assetsNEW/graphics/HUD/r_uncanny.png" id="13_e8j2t"]
+
+[sub_resource type="Curve" id="Curve_j37s7"]
+_data = [Vector2(0, 1), 0.0, -2.64983, 0, 0, Vector2(1, 0.331712), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_6j03p"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.698492, 0.696629), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Curve" id="Curve_r3jeq"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, -360), 0.0, 0.0, 0, 0, Vector2(1, 360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_j37s7"]
+curve = SubResource("Curve_r3jeq")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_e8j2t"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(256, 1, 1)
+angle_min = -1.99999
+angle_max = 2.00001
+angle_curve = SubResource("CurveTexture_j37s7")
+direction = Vector3(0, -1, 0)
+spread = 0.0
+initial_velocity_min = 40.0
+initial_velocity_max = 90.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.01
+scale_max = 0.03
+
+[sub_resource type="Curve" id="Curve_e8j2t"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.45098, 0.595506), 0.0, 0.0, 0, 0, Vector2(0.985294, 0.247191), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_3wrsn"]
+curve = SubResource("Curve_e8j2t")
+
+[sub_resource type="Curve" id="Curve_0ax7d"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 2), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_g3or5"]
+curve = SubResource("Curve_0ax7d")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_3s6ci"]
+lifetime_randomness = 0.62
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(0, -320, 0)
+emission_shape = 3
+emission_box_extents = Vector3(0, 256, 256)
+direction = Vector3(-5, -1, 0)
+spread = 23.462
+initial_velocity_min = 434.34
+initial_velocity_max = 717.17
+gravity = Vector3(0, 0, 0)
+scale_min = 0.5
+scale_curve = SubResource("CurveTexture_g3or5")
+color = Color(1, 1, 1, 0.0980392)
+alpha_curve = SubResource("CurveTexture_3wrsn")
+turbulence_noise_strength = 13.85
+turbulence_noise_scale = 6.399
+turbulence_noise_speed = Vector3(-5, -2, 0)
+turbulence_noise_speed_random = 4.0
+turbulence_influence_min = 0.0
+turbulence_influence_max = 0.124
+turbulence_initial_displacement_min = 1.49012e-06
+turbulence_initial_displacement_max = 1.49012e-06
+
+[sub_resource type="Curve" id="Curve_qhtnr"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.45098, 0.595506), 0.0, 0.0, 0, 0, Vector2(0.985294, 0.247191), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_qfapg"]
+curve = SubResource("Curve_qhtnr")
+
+[sub_resource type="Curve" id="Curve_8cl6e"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 2), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_sj28j"]
+curve = SubResource("Curve_8cl6e")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_8k5y2"]
+lifetime_randomness = 0.62
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(0, -320, 0)
+emission_shape = 3
+emission_box_extents = Vector3(0, 256, 256)
+direction = Vector3(-5, -1, 0)
+spread = 23.462
+initial_velocity_min = 434.34
+initial_velocity_max = 717.17
+gravity = Vector3(0, 0, 0)
+scale_min = 0.0
+scale_max = 1.5
+scale_curve = SubResource("CurveTexture_sj28j")
+color = Color(1, 1, 1, 0.0588235)
+alpha_curve = SubResource("CurveTexture_qfapg")
+turbulence_noise_strength = 13.85
+turbulence_noise_scale = 6.399
+turbulence_noise_speed = Vector3(-5, -2, 0)
+turbulence_noise_speed_random = 4.0
+turbulence_influence_min = 0.0
+turbulence_influence_max = 0.124
+turbulence_initial_displacement_min = 1.49012e-06
+turbulence_initial_displacement_max = 1.49012e-06
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_7fwjm"]
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(0, -320, 0)
+emission_shape = 3
+emission_box_extents = Vector3(0, 256, 256)
+direction = Vector3(-5, -1, 0)
+spread = 23.462
+initial_velocity_min = 434.34
+initial_velocity_max = 717.17
+gravity = Vector3(0, 600, 0)
+scale_min = 0.0
+scale_max = 2.0
+scale_curve = SubResource("CurveTexture_sj28j")
+color = Color(1, 1, 1, 0.0588235)
+alpha_curve = SubResource("CurveTexture_qfapg")
+turbulence_noise_strength = 13.85
+turbulence_noise_scale = 6.399
+turbulence_noise_speed = Vector3(-5, -2, 0)
+turbulence_noise_speed_random = 4.0
+turbulence_influence_min = 0.0
+turbulence_influence_max = 0.124
+turbulence_initial_displacement_min = 1.49012e-06
+turbulence_initial_displacement_max = 1.49012e-06
+
+[sub_resource type="Animation" id="Animation_pkso0"]
+resource_name = "Credits"
+length = 158.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Overlay:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1.5, 4, 5, 6, 7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PlayerFirst:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.16667, 3.5),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(360, 600), Vector2(360, 600), Vector2(608, 184)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PlayerFirst:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2.16667, 3.5),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(0.3, 0.3), Vector2(0.3, 0.3), Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("InitialBG:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 5.56667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Bg:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(-0.0333333, 8, 125),
+"transitions": PackedFloat32Array(1, 0.75, 1),
+"update": 0,
+"values": [Vector2(256, -2480), Vector2(256, -2480), Vector2(256, 512)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("PlayerSecond:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 8, 11, 81.6667, 82.6667, 85.6667, 140),
+"transitions": PackedFloat32Array(1, 0.5, 1, 0.5, -2, 1, 1),
+"update": 0,
+"values": [Vector2(512, 544), Vector2(512, 544), Vector2(512, 272), Vector2(512, 245.718), Vector2(512, 149.358), Vector2(512, 213.358), Vector2(512, 224)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("PlayerSecond:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.064, 0.064)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("ScrollUp:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 11, 140),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 512), Vector2(0, 512), Vector2(0, -5376)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("PlayerSecond:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(8, 158.7),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [0.0, 314.159]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("snowMist2:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 5.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("snowMist2:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(5.2, 9.1, 14.9333, 65.7, 81.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Bg/EndingcutscenebgTreesFront:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0.0333333, 7.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Bg/EndingcutscenebgTreesFront:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 7.83333, 9.8),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(256, 2634.28), Vector2(256, 2634.28), Vector2(256, 3934.28)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Bg/EndingcutscenebgTrees:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 7.83333, 9.8),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(256, 2418.28), Vector2(256, 2418.28), Vector2(256, 3718.28)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Bg/GPUParticles2D:emitting")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(8.33333),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("blud:modulate")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 66.0333, 81.6667, 82.2333),
+"transitions": PackedFloat32Array(1, 1, 0.5, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("cloudBurst:emitting")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(79.4, 80.71),
+"transitions": PackedFloat32Array(0.965936, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("CannyMoon:position")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0, 81.4333, 150.033, 153.7),
+"transitions": PackedFloat32Array(1, 0.5, 2, 1),
+"update": 0,
+"values": [Vector2(784, -2728), Vector2(656, -215.965), Vector2(656, 128), Vector2(656, -512)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("RUncanny:position")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0, 156.7, 157.533),
+"transitions": PackedFloat32Array(1, 2, 1),
+"update": 0,
+"values": [Vector2(504, 560), Vector2(504, 560), Vector2(504, 250)]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Jumpscare:visible")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0.0333333, 157.367, 157.467),
+"transitions": PackedFloat32Array(1, 0.933033, 1),
+"update": 1,
+"values": [false, false, true]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("TheOthers:emitting")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(-0.0333333, 81.6667, 137.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("SCARY:playing")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0, 157.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_u8sgc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Overlay:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PlayerFirst:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(360, 600)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PlayerFirst:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.3, 0.3)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("InitialBG:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Bg:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(256, -2488)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("PlayerSecond:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(512, 544)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("PlayerSecond:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.064, 0.064)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("ScrollUp:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 512)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("PlayerSecond:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("snowMist2:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("snowMist2:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Bg/EndingcutscenebgTreesFront:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Bg/EndingcutscenebgTrees:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(256, 2418.28)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Bg/EndingcutscenebgTreesFront:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(256, 2634.28)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Bg/GPUParticles2D:emitting")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("blud:modulate")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("cloudBurst:emitting")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("CannyMoon:position")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(784, -2728)]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("RUncanny:position")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(504, 560)]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Jumpscare:visible")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("TheOthers:emitting")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("SCARY:playing")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_u8sgc"]
+_data = {
+&"Credits": SubResource("Animation_pkso0"),
+&"RESET": SubResource("Animation_u8sgc")
+}
+
+[node name="Ending" type="Node2D"]
+script = ExtResource("1_tse20")
+
+[node name="BgBack" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="Bg" type="Sprite2D" parent="."]
+position = Vector2(256, -2488)
+texture = ExtResource("1_wns0m")
+centered = false
+
+[node name="EndingcutscenebgTrees" type="Sprite2D" parent="Bg"]
+position = Vector2(256, 2418.28)
+texture = ExtResource("2_7fwjm")
+
+[node name="GPUParticles2D" type="CPUParticles2D" parent="Bg"]
+position = Vector2(248, 3000)
+emitting = false
+amount = 63
+texture = ExtResource("3_7fwjm")
+lifetime = 8.0
+one_shot = true
+preprocess = 0.1
+speed_scale = 1.5
+explosiveness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(16, 0)
+direction = Vector2(0, -1)
+spread = 60.0
+gravity = Vector2(0, 120)
+initial_velocity_min = 100.0
+initial_velocity_max = 300.0
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+angular_velocity_curve = SubResource("Curve_j37s7")
+angle_min = -720.0
+angle_max = 720.0
+scale_amount_min = 0.1
+scale_amount_max = 0.5
+scale_amount_curve = SubResource("Curve_6j03p")
+
+[node name="EndingcutscenebgTreesFront" type="Sprite2D" parent="Bg"]
+visible = false
+z_index = 2
+z_as_relative = false
+position = Vector2(256, 2634.28)
+texture = ExtResource("3_tse20")
+
+[node name="CannyMoon" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.431373)
+position = Vector2(784, -2728)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("2_r3jeq")
+
+[node name="TheOthers" type="GPUParticles2D" parent="."]
+modulate = Color(1, 1, 1, 0.435294)
+position = Vector2(512, 576)
+emitting = false
+amount = 64
+texture = ExtResource("6_r3jeq")
+lifetime = 15.0
+process_material = SubResource("ParticleProcessMaterial_e8j2t")
+
+[node name="InitialBG" type="Polygon2D" parent="."]
+clip_children = 2
+color = Color(0, 0.54902, 1, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="snowMist" type="GPUParticles2D" parent="InitialBG"]
+position = Vector2(832, 512)
+amount = 400
+texture = ExtResource("10_j37s7")
+lifetime = 5.0
+preprocess = 1.0
+speed_scale = 0.3
+visibility_rect = Rect2(-256, -256, 512, 512)
+process_material = SubResource("ParticleProcessMaterial_3s6ci")
+
+[node name="Sprite2D8" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.48, 0.524, 0.6, 1)
+position = Vector2(160, 272)
+rotation = -4.45583
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D9" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.48, 0.524, 0.6, 1)
+position = Vector2(240, -56)
+rotation = -4.45583
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D10" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.48, 0.524, 0.6, 1)
+position = Vector2(816, 536)
+rotation = 0.907571
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D11" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.48, 0.524, 0.6, 1)
+position = Vector2(584, -224)
+rotation = 1.78722
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D7" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.8, 0.873333, 1, 1)
+position = Vector2(712.393, -200.893)
+rotation = -2.88677
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D5" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.8, 0.873333, 1, 1)
+position = Vector2(80.3932, 239.107)
+rotation = 1.54985
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.8, 0.873333, 1, 1)
+position = Vector2(272.393, -8.89276)
+rotation = 2.0909
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D2" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.8, 0.873333, 1, 1)
+position = Vector2(296.393, 487.107)
+rotation = 0.479966
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D3" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.8, 0.873333, 1, 1)
+position = Vector2(864.393, 447.107)
+rotation = -0.771436
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D4" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.8, 0.873333, 1, 1)
+position = Vector2(576.393, 599.107)
+rotation = 0.0296706
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="Sprite2D6" type="Sprite2D" parent="InitialBG"]
+modulate = Color(0.8, 0.873333, 1, 1)
+position = Vector2(960.393, 7.10723)
+rotation = -2.00713
+scale = Vector2(0.316, 0.316)
+texture = ExtResource("5_dta6n")
+
+[node name="PlayerFirst" type="Sprite2D" parent="."]
+position = Vector2(360, 600)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_r3jeq")
+
+[node name="PlayerSecond" type="Sprite2D" parent="."]
+position = Vector2(512, 544)
+scale = Vector2(0.064, 0.064)
+texture = ExtResource("6_r3jeq")
+
+[node name="snowMist2" type="GPUParticles2D" parent="."]
+visible = false
+position = Vector2(864, -72)
+rotation = -1.5708
+amount = 820
+texture = ExtResource("10_j37s7")
+lifetime = 2.0
+preprocess = 1.0
+visibility_rect = Rect2(-256, -256, 512, 512)
+process_material = SubResource("ParticleProcessMaterial_8k5y2")
+
+[node name="cloudBurst" type="GPUParticles2D" parent="."]
+position = Vector2(128, 736)
+rotation = 1.5708
+emitting = false
+amount = 1000
+texture = ExtResource("10_j37s7")
+lifetime = 5.0
+one_shot = true
+explosiveness = 1.0
+visibility_rect = Rect2(-256, -256, 512, 512)
+process_material = SubResource("ParticleProcessMaterial_7fwjm")
+
+[node name="Skipping__" type="Label" parent="."]
+visible = false
+z_index = 15
+offset_left = 320.0
+offset_top = 480.0
+offset_right = 752.0
+offset_bottom = 512.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("7_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "GAME_CutsceneFF"
+horizontal_alignment = 2
+
+[node name="SkipAlert" type="Label" parent="."]
+visible = false
+z_index = 15
+offset_left = 320.0
+offset_top = 480.0
+offset_right = 752.0
+offset_bottom = 512.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("7_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "GAME_CutsceneFFInfo"
+horizontal_alignment = 2
+
+[node name="ScrollUp" type="Node2D" parent="."]
+z_index = 100
+position = Vector2(0, 512)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollUp"]
+offset_left = 264.0
+offset_right = 888.0
+offset_bottom = 4672.0
+
+[node name="Label" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(0.320833, 0, 0.55, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "UNCANNY CAT GOLF
+"
+
+[node name="Label18" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Made with Godot Engine 4.4.1
+https://godotengine.org/license/
+
+
+"
+
+[node name="Label2" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Project Lead:"
+
+[node name="Label17" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "SH2K (SlappyHappy2000)
+
+
+"
+
+[node name="Label3" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Project Team (Canny Crew):"
+
+[node name="Label19" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "SH2K (SlappyHappy2000)
+fogwaves
+greenhead352
+mbx8_rt
+bibizu
+BlakeTheGuy
+
+
+"
+
+[node name="Label4" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Programming:"
+
+[node name="Label20" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "fogwaves
+greenhead352
+SH2K (SlappyHappy2000)
+bibizu
+BlakeTheGuy
+Penny Rigate
+
+
+"
+
+[node name="Label5" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Level Design:"
+
+[node name="Label21" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "SH2K (SlappyHappy2000)
+mbx8_rt
+fogwaves
+greenhead352
+Celestialamber
+bibizu
+
+
+"
+
+[node name="Label6" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Graphics:"
+
+[node name="Label22" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Cool Text Graphics Generator
+GifCities
+Various Other Sources (no doy)
+Canny Crew
+
+
+"
+
+[node name="Label7" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Music:"
+
+[node name="Label23" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "SH2K (SlappyHappy2000)
+fogwaves
+Penny Rigate
+
+
+"
+
+[node name="Label8" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Sound Effects:"
+
+[node name="Label24" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Half Life 2 (Stalker Scream)
+Stock Libraries
+Various Other Sources (yeah)
+Canny Crew
+Penny Rigate
+
+
+"
+
+[node name="Label9" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Playtesting:"
+
+[node name="Label25" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Celestialamber
+Penny Rigate
+BOBBYBOBBYBOBBYBOBBYBOBBYBOBBYBOBBYBOBBY
+MiraculousMoth
+H-L (hyphen-lost)
+sharpiegremlin
+Rheanna Price
+Mother Rigate
+
+"
+
+[node name="Label10" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(0.320833, 0, 0.55, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "ADDITIONAL CONTRIBUTIONS:
+"
+
+[node name="Label11" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Telekinesis modifier idea
+and initial implementation:"
+
+[node name="Label26" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "lerp32
+
+
+"
+
+[node name="Label12" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Features from the
+“Uncanny Cat Golf: Polished” mod:"
+
+[node name="Label27" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Celebreton
+
+
+"
+
+[node name="Label13" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Glowstick City Advertising Team:"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label27" type="Label" parent="ScrollUp/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Arcecer
+DarkTomato
+Astromint81
+5_Cell
+thatcdguy
+Samuran
+countryballdude
+AlexKubrat
+f0rrest_th3_dumb4ss   
+imgooglyeyes
+aplaidpattern
+drbodie
+Tektonikal
+Celestialamber
+Antonov225
+Canny Crew
+
+
+"
+
+[node name="Label28" type="Label" parent="ScrollUp/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "freggaman
+amdiux
+BlockO98
+TwistedTurk
+mysha09
+MeticulousCorn
+BOBBYBOBBYBOBBYBOBBYBOBBYB
+alleopold
+vocho95
+Yuri Maiden
+grimlockxiii
+TDMbest
+Sera
+PaperLoogi
+Falcondwr
+
+
+"
+
+[node name="Label14" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "All of the Thought Displayer
+animation submissions:"
+
+[node name="Label28" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "The Uncanny Cat Golf Discord
+
+
+"
+
+[node name="Label48" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Late tool for Thought Displayer
+animation setup:"
+
+[node name="Label49" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "MiraculousMoth
+
+
+"
+
+[node name="Label50" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Title screen Crowd voices:"
+
+[node name="Label51" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Penny Rigate
+BOBBYBOBBYBOBBYBOBBYBOBBYBOBBYBOBBYBOBBY
+
+"
+
+[node name="Label52" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Slideshow Setup Assistant:"
+
+[node name="Label53" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "BOBBYBOBBYBOBBYBOBBYBOBBYBOBBYBOBBYBOBBY
+
+
+"
+
+[node name="Label15" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Evil:"
+
+[node name="Label29" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Evil Robert
+
+
+"
+
+[node name="Label16" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(0.320833, 0, 0.55, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "SPECIAL THANKS TO:
+"
+
+[node name="Label30" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Professor Jones"
+
+[node name="Label36" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "for making it all possible
+and"
+
+[node name="Label38" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Lavonicus"
+
+[node name="Label39" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "for taking his picture
+
+
+"
+
+[node name="Label31" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "bibizu, BlakeTheGuy, Rheanna Price"
+
+[node name="Label40" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "for being there since the very start
+
+
+"
+
+[node name="Label42" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Minnie the Cat"
+
+[node name="Label43" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Lovely special appearance!
+Courtesy of my friends:"
+
+[node name="Label44" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Luke Cadman + James Steiger
+
+
+"
+
+[node name="Label45" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Rudy"
+
+[node name="Label46" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Lovely special appearance!
+Courtesy of my friend:"
+
+[node name="Label47" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Penny Rigate
+
+
+"
+
+[node name="Label32" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Holger Schemel/Artsoft Entertainment"
+
+[node name="Label41" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "for the endless inspiration I got from
+the game “Rocks’n’Diamonds”
+
+
+"
+
+[node name="Label33" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "My family
+
+
+"
+
+[node name="Label34" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "Everyone else who has supported
+me and said nice things and did not
+throw tomatoes
+
+
+"
+
+[node name="Label35" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.784314, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.54902, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "And…
+"
+
+[node name="Label37" type="Label" parent="ScrollUp/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(0.320833, 0, 0.55, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("11_j37s7")
+theme_override_font_sizes/font_size = 18
+text = "A million thanks to YOU for playing!"
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_e8j2t")
+bus = &"Music"
+
+[node name="Timer" type="Timer" parent="Music"]
+wait_time = 0.5
+one_shot = true
+autostart = true
+
+[node name="SCARY" type="AudioStreamPlayer" parent="."]
+bus = &"Sound"
+
+[node name="Overlay" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="CreditsAnim" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_u8sgc")
+}
+autoplay = "Credits"
+
+[node name="blud" type="ColorRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+z_index = 10
+offset_left = 256.0
+offset_right = 768.0
+offset_bottom = 512.0
+
+[node name="RUncanny" type="Sprite2D" parent="."]
+position = Vector2(504, 560)
+scale = Vector2(0.064, 0.064)
+texture = ExtResource("13_e8j2t")
+
+[node name="Jumpscare" type="Sprite2D" parent="."]
+visible = false
+z_index = 1000
+position = Vector2(512, 256)
+texture = ExtResource("13_e8j2t")
+
+[connection signal="timeout" from="Music/Timer" to="Music" method="play"]
+[connection signal="animation_finished" from="CreditsAnim" to="." method="_on_credits_anim_animation_finished"]

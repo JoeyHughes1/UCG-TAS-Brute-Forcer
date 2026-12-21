@@ -1,0 +1,420 @@
+[gd_scene load_steps=15 format=4 uid="uid://d3v6bo4feclot"]
+
+[ext_resource type="Script" uid="uid://b0tqavska2gdi" path="res://assetsNEW/scenes/game/levels/uncanny/uncanny_level.gd" id="1_8v5lm"]
+[ext_resource type="Shader" uid="uid://dcgchtiy6vm57" path="res://assetsNEW/graphics/shaders/colorswap.gdshader" id="2_8tj1i"]
+[ext_resource type="PackedScene" uid="uid://bjeqvrljkdf0m" path="res://assetsNEW/scenes/objects/uncanny_mode/sewer_water.tscn" id="2_nvcdt"]
+[ext_resource type="Texture2D" uid="uid://gmtkuun4bg4e" path="res://assetsNEW/graphics/stage/deco/W1/dirt.png" id="2_xpfnf"]
+[ext_resource type="TileSet" uid="uid://m6jn6mhs3i0e" path="res://assetsNEW/scenes/tiles/normalmap_tiles.tres" id="5_8tj1i"]
+[ext_resource type="PackedScene" uid="uid://b78ujddaswirp" path="res://assetsNEW/scenes/objects/uncanny_mode/player_ghost.tscn" id="5_wbrmh"]
+[ext_resource type="PackedScene" uid="uid://q8u03ctqefh7" path="res://assetsNEW/scenes/HUD/uncanny_hud.tscn" id="6_ic0sr"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nvcdt"]
+shader = ExtResource("2_8tj1i")
+shader_parameter/HighShade = Color(1, 0.72873, 0.473312, 1)
+shader_parameter/MidShade = Color(0.693739, 0.274765, 0, 1)
+shader_parameter/LowShade = Color(0.31592, 0.107463, 2.40654e-08, 1)
+shader_parameter/ExtraShade = Color(0, 0, 0, 1)
+shader_parameter/alpha = 1.0
+
+[sub_resource type="Gradient" id="Gradient_xpfnf"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.125, 0.5, 0.625, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.971607, 0.971607, 0.971607, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wbrmh"]
+gradient = SubResource("Gradient_xpfnf")
+width = 128
+
+[sub_resource type="Gradient" id="Gradient_8tj1i"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0.125, 0.5, 0.625, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.971607, 0.971607, 0.971607, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nvcdt"]
+gradient = SubResource("Gradient_8tj1i")
+width = 128
+height = 128
+fill = 2
+
+[sub_resource type="Gradient" id="Gradient_nvcdt"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 0.375, 0.5, 0.875)
+colors = PackedColorArray(0, 0, 0, 1, 0.971607, 0.971607, 0.971607, 1, 1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xpfnf"]
+gradient = SubResource("Gradient_nvcdt")
+width = 128
+height = 128
+fill = 2
+fill_from = Vector2(1, 1)
+fill_to = Vector2(0, 0)
+
+[node name="U-2" type="Node2D" node_paths=PackedStringArray("camera", "HUD", "rounds", "golfer_folder", "player_ghost")]
+script = ExtResource("1_8v5lm")
+music = 4
+bounds = 2048
+extra_time = 10.0
+camera = NodePath("Camera2D")
+HUD = NodePath("UncannyHUD")
+rounds = [NodePath("Round1"), NodePath("Round2")]
+golfer_folder = NodePath("Golfers")
+player_ghost = NodePath("PlayerGhost")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(-128, 0)
+limit_left = -2304
+limit_top = -2048
+limit_right = 2048
+limit_bottom = 2048
+
+[node name="Background" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="Background"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Floors" type="Node2D" parent="."]
+
+[node name="Bottom" type="Node2D" parent="Floors"]
+
+[node name="Dirt" type="Polygon2D" parent="Floors/Bottom"]
+texture_repeat = 2
+texture = ExtResource("2_xpfnf")
+polygon = PackedVector2Array(-224, -192, 96, -192, 96, -320, 224, -320, 224, -64, -224, -64)
+
+[node name="Waters" type="Node2D" parent="Floors"]
+
+[node name="Water" parent="Floors/Waters" instance=ExtResource("2_nvcdt")]
+polygon = PackedVector2Array(96, -192, 96, -320, 224, -320, 224, -64, 96, -64, -224, -64, -224, -192)
+
+[node name="Tiles" type="Node2D" parent="."]
+
+[node name="NTiles1" type="TileMapLayer" parent="Tiles"]
+material = SubResource("ShaderMaterial_nvcdt")
+tile_map_data = PackedByteArray("AAD1/wIAAQAIAAMAAAD1/wMAAQAGAAMAAAD2/wIAAQAGAAMAAAD2/wMAAQAIAAMAAAD3/wIAAQAIAAMAAAD3/wMAAQAGAAMAAAD4/wIAAQAGAAMAAAD4/wMAAQAIAAMAAAD5/wIAAQAIAAMAAAD5/wMAAQAGAAMAAAD6/wIAAQAGAAMAAAD6/wMAAQAIAAMAAADz/wIAAQAIAAMAAADz/wMAAQAGAAMAAAD0/wIAAQAGAAMAAAD0/wMAAQAIAAMAAAD7/wIAAQAIAAMAAAD7/wMAAQAGAAMAAAD8/wIAAQAGAAMAAAD8/wMAAQAIAAMAAADy//z/AQAGAAMAAADy//3/AQAIAAMAAADz//z/AQAIAAMAAADz//3/AQAGAAMAAAD0//z/AQAGAAMAAAD0//3/AQAIAAMAAAD1//z/AQAIAAMAAAD1//3/AQAGAAMAAAD2//z/AQAGAAMAAAD2//3/AQAIAAMAAAD3//z/AQAIAAMAAAD3//3/AQAGAAMAAAD4//z/AQAGAAMAAAD4//3/AQAIAAMAAAD5//z/AQAIAAMAAAD5//3/AQAGAAMAAAD6//z/AQAGAAMAAAD6//3/AQAIAAMAAAD7//z/AQAIAAMAAAD7//3/AQAGAAMAAAD8//z/AQAGAAMAAAD8//3/AQAIAAMAAAD9//z/AQAIAAMAAAD9//3/AQAGAAMAAAD+//z/AQAGAAMAAAD+//3/AQAIAAMAAAD///z/AQAIAAMAAAD///3/AQAGAAMAAAAAAPz/AQAGAAMAAAAAAP3/AQAIAAMAAAABAPz/AQAIAAMAAAABAP3/AQAGAAMAAAACAPz/AQAGAAMAAAACAP3/AQAIAAMAAAADAPz/AQAIAAMAAAADAP3/AQAGAAMAAAACAP7/AQAGAAMAAAACAP//AQAIAAMAAAADAP7/AQAIAAMAAAADAP//AQAGAAMAAAAAAP7/AQAGAAMAAAAAAP//AQAIAAMAAAABAP7/AQAIAAMAAAABAP//AQAGAAMAAAD+//7/AQAGAAMAAAD+////AQAIAAMAAAD///7/AQAIAAMAAAD/////AQAGAAMAAAD+/wAAAQAGAAMAAAD+/wEAAQAIAAMAAAD//wAAAQAIAAMAAAD//wEAAQAGAAMAAAD8/wAAAQAGAAMAAAD8/wEAAQAIAAMAAAD9/wAAAQAIAAMAAAD9/wEAAQAGAAMAAAD8//7/AQAGAAMAAAD8////AQAIAAMAAAD9//7/AQAIAAMAAAD9////AQAGAAMAAAD6//7/AQAGAAMAAAD6////AQAIAAMAAAD7//7/AQAIAAMAAAD7////AQAGAAMAAAD4//7/AQAGAAMAAAD4////AQAIAAMAAAD5//7/AQAIAAMAAAD5////AQAGAAMAAAD2//7/AQAGAAMAAAD2////AQAIAAMAAAD3//7/AQAIAAMAAAD3////AQAGAAMAAAD0//7/AQAGAAMAAAD0////AQAIAAMAAAD1//7/AQAIAAMAAAD1////AQAGAAMAAADy//7/AQAGAAMAAADy////AQAIAAMAAADz//7/AQAIAAMAAADz////AQAGAAMAAADy/wAAAQAGAAMAAADy/wEAAQAIAAMAAADz/wAAAQAIAAMAAADz/wEAAQAGAAMAAAD0/wAAAQAGAAMAAAD0/wEAAQAIAAMAAAD1/wAAAQAIAAMAAAD1/wEAAQAGAAMAAAD2/wAAAQAGAAMAAAD2/wEAAQAIAAMAAAD3/wAAAQAIAAMAAAD3/wEAAQAGAAMAAAD4/wAAAQAGAAMAAAD4/wEAAQAIAAMAAAD5/wAAAQAIAAMAAAD5/wEAAQAGAAMAAAD6/wAAAQAGAAMAAAD6/wEAAQAIAAMAAAD7/wAAAQAIAAMAAAD7/wEAAQAGAAMAAAAEAPz/AQAGAAMAAAAEAP3/AQAIAAMAAAAFAPz/AQAIAAMAAAAFAP3/AQAGAAMAAAAEAP7/AQAGAAMAAAAEAP//AQAIAAMAAAAFAP7/AQAIAAMAAAAFAP//AQAGAAMAAAAEAAAAAQAGAAMAAAAEAAEAAQAIAAMAAAAFAAAAAQAIAAMAAAAFAAEAAQAGAAMAAAACAAAAAQAGAAMAAAACAAEAAQAIAAMAAAADAAAAAQAIAAMAAAADAAEAAQAGAAMAAAAAAAAAAQAGAAMAAAAAAAEAAQAIAAMAAAABAAAAAQAIAAMAAAABAAEAAQAGAAMAAADy/wIAAQAGAAMAAADy/wMAAQAIAAMAAAD9/wIAAQAIAAMAAAD9/wMAAQAGAAMAAAD+/wIAAQAGAAMAAAD+/wMAAQAIAAMAAAD//wIAAQAIAAMAAAD//wMAAQAGAAMAAAAAAAIAAQAGAAMAAAAAAAMAAQAIAAMAAAABAAIAAQAIAAMAAAABAAMAAQAGAAMAAAACAAIAAQAGAAMAAAACAAMAAQAIAAMAAAADAAIAAQAIAAMAAAADAAMAAQAGAAMAAAAEAAIAAQAGAAMAAAAEAAMAAQAIAAMAAAAFAAIAAQAIAAMAAAAFAAMAAQAGAAMAAADy//L/AQAGAAMAAADy//P/AQAIAAMAAADz//L/AQAIAAMAAADz//P/AQAGAAMAAAD0//L/AQAGAAMAAAD0//P/AQAIAAMAAAD1//L/AQAIAAMAAAD1//P/AQAGAAMAAAD2//L/AQAGAAMAAAD2//P/AQAIAAMAAAD3//L/AQAIAAMAAAD3//P/AQAGAAMAAAD4//L/AQAGAAMAAAD4//P/AQAIAAMAAAD5//L/AQAIAAMAAAD5//P/AQAGAAMAAAD6//L/AQAGAAMAAAD6//P/AQAIAAMAAAD7//L/AQAIAAMAAAD7//P/AQAGAAMAAAD8//L/AQAGAAMAAAD8//P/AQAIAAMAAAD9//L/AQAIAAMAAAD9//P/AQAGAAMAAAD+//L/AQAGAAMAAAD+//P/AQAIAAMAAAD///L/AQAIAAMAAAD///P/AQAGAAMAAAAAAPL/AQAGAAMAAAAAAPP/AQAIAAMAAAABAPL/AQAIAAMAAAABAPP/AQAGAAMAAAACAPL/AQAGAAMAAAACAPP/AQAIAAMAAAADAPL/AQAIAAMAAAADAPP/AQAGAAMAAAAEAPL/AQAGAAMAAAAEAPP/AQAIAAMAAAAFAPL/AQAIAAMAAAAFAPP/AQAGAAMAAAAEAPD/AQAGAAMAAAAEAPH/AQAIAAMAAAAFAPD/AQAIAAMAAAAFAPH/AQAGAAMAAAACAPD/AQAGAAMAAAACAPH/AQAIAAMAAAADAPD/AQAIAAMAAAADAPH/AQAGAAMAAAAAAPD/AQAGAAMAAAAAAPH/AQAIAAMAAAABAPD/AQAIAAMAAAABAPH/AQAGAAMAAAD+//D/AQAGAAMAAAD+//H/AQAIAAMAAAD///D/AQAIAAMAAAD///H/AQAGAAMAAAD8//D/AQAGAAMAAAD8//H/AQAIAAMAAAD9//D/AQAIAAMAAAD9//H/AQAGAAMAAAD6//D/AQAGAAMAAAD6//H/AQAIAAMAAAD7//D/AQAIAAMAAAD7//H/AQAGAAMAAAD4//D/AQAGAAMAAAD4//H/AQAIAAMAAAD5//D/AQAIAAMAAAD5//H/AQAGAAMAAAD2//D/AQAGAAMAAAD2//H/AQAIAAMAAAD3//D/AQAIAAMAAAD3//H/AQAGAAMAAAD0//D/AQAGAAMAAAD0//H/AQAIAAMAAAD1//D/AQAIAAMAAAD1//H/AQAGAAMAAADy//D/AQAGAAMAAADy//H/AQAIAAMAAADz//D/AQAIAAMAAADz//H/AQAGAAMAAADy/+7/AQAGAAMAAADy/+//AQAIAAMAAADz/+7/AQAIAAMAAADz/+//AQAGAAMAAAD0/+7/AQAGAAMAAAD0/+//AQAIAAMAAAD1/+7/AQAIAAMAAAD1/+//AQAGAAMAAAD2/+7/AQAGAAMAAAD2/+//AQAIAAMAAAD3/+7/AQAIAAMAAAD3/+//AQAGAAMAAAD4/+7/AQAGAAMAAAD4/+//AQAIAAMAAAD5/+7/AQAIAAMAAAD5/+//AQAGAAMAAAD6/+7/AQAGAAMAAAD6/+//AQAIAAMAAAD7/+7/AQAIAAMAAAD7/+//AQAGAAMAAAD8/+7/AQAGAAMAAAD8/+//AQAIAAMAAAD9/+7/AQAIAAMAAAD9/+//AQAGAAMAAAD+/+7/AQAGAAMAAAD+/+//AQAIAAMAAAD//+7/AQAIAAMAAAD//+//AQAGAAMAAAAAAO7/AQAGAAMAAAAAAO//AQAIAAMAAAABAO7/AQAIAAMAAAABAO//AQAGAAMAAAACAO7/AQAGAAMAAAACAO//AQAIAAMAAAADAO7/AQAIAAMAAAADAO//AQAGAAMAAAAEAO//AQAIAAMAAAAEAOz/AQAGAAMAAAAFAO3/AQAGAAMAAAACAOz/AQAGAAMAAAACAO3/AQAIAAMAAAADAO3/AQAGAAMAAAAAAOz/AQAGAAMAAAAAAO3/AQAIAAMAAAABAOz/AQAIAAMAAAABAO3/AQAGAAMAAAD+/+z/AQAGAAMAAAD+/+3/AQAIAAMAAAD//+z/AQAIAAMAAAD//+3/AQAGAAMAAAD8/+z/AQAGAAMAAAD8/+3/AQAIAAMAAAD9/+z/AQAIAAMAAAD9/+3/AQAGAAMAAAD6/+z/AQAGAAMAAAD6/+3/AQAIAAMAAAD7/+z/AQAIAAMAAAD7/+3/AQAGAAMAAAD4/+z/AQAGAAMAAAD4/+3/AQAIAAMAAAD5/+z/AQAIAAMAAAD5/+3/AQAGAAMAAAD2/+z/AQAGAAMAAAD2/+3/AQAIAAMAAAD3/+z/AQAIAAMAAAD3/+3/AQAGAAMAAAD0/+z/AQAGAAMAAAD0/+3/AQAIAAMAAAD1/+z/AQAIAAMAAAD1/+3/AQAGAAMAAADy/+z/AQAGAAMAAADy/+3/AQAIAAMAAADz/+z/AQAIAAMAAADz/+3/AQAGAAMAAAAFAO//AQAGAAMAAAAFAO7/AQAIAAMAAAAEAO7/AQAGAAMAAAAEAO3/AQAIAAMAAAADAOz/AQAIAAMAAAAFAOz/AQAIAAMAAAAGAPz/AQAGAAMAAAAGAP3/AQAIAAMAAAAHAPz/AQAIAAMAAAAHAP3/AQAGAAMAAAAGAP7/AQAGAAMAAAAGAP//AQAIAAMAAAAHAP7/AQAIAAMAAAAHAP//AQAGAAMAAAAGAAAAAQAGAAMAAAAGAAEAAQAIAAMAAAAHAAAAAQAIAAMAAAAHAAEAAQAGAAMAAAAGAAIAAQAGAAMAAAAGAAMAAQAIAAMAAAAHAAIAAQAIAAMAAAAHAAMAAQAGAAMAAAAIAAIAAQAGAAMAAAAIAAMAAQAIAAMAAAAJAAIAAQAIAAMAAAAJAAMAAQAGAAMAAAAKAAIAAQAGAAMAAAAKAAMAAQAIAAMAAAALAAIAAQAIAAMAAAALAAMAAQAGAAMAAAAMAAIAAQAGAAMAAAAMAAMAAQAIAAMAAAANAAIAAQAIAAMAAAANAAMAAQAGAAMAAAAMAAAAAQAGAAMAAAAMAAEAAQAIAAMAAAANAAAAAQAIAAMAAAANAAEAAQAGAAMAAAAMAP7/AQAGAAMAAAAMAP//AQAIAAMAAAANAP7/AQAIAAMAAAANAP//AQAGAAMAAAAMAPz/AQAGAAMAAAAMAP3/AQAIAAMAAAANAPz/AQAIAAMAAAANAP3/AQAGAAMAAAAKAPz/AQAGAAMAAAAKAP3/AQAIAAMAAAALAPz/AQAIAAMAAAALAP3/AQAGAAMAAAAIAPz/AQAGAAMAAAAIAP3/AQAIAAMAAAAJAPz/AQAIAAMAAAAJAP3/AQAGAAMAAAAIAP7/AQAGAAMAAAAIAP//AQAIAAMAAAAJAP7/AQAIAAMAAAAJAP//AQAGAAMAAAAKAP7/AQAGAAMAAAAKAP//AQAIAAMAAAALAP7/AQAIAAMAAAALAP//AQAGAAMAAAAKAAAAAQAGAAMAAAAKAAEAAQAIAAMAAAALAAAAAQAIAAMAAAALAAEAAQAGAAMAAAAIAAAAAQAGAAMAAAAIAAEAAQAIAAMAAAAJAAAAAQAIAAMAAAAJAAEAAQAGAAMAAAAOAAIAAQAGAAMAAAAOAAMAAQAIAAMAAAAPAAIAAQAIAAMAAAAPAAMAAQAGAAMAAAAOAAAAAQAGAAMAAAAOAAEAAQAIAAMAAAAPAAAAAQAIAAMAAAAPAAEAAQAGAAMAAAAOAP7/AQAGAAMAAAAOAP//AQAIAAMAAAAPAP7/AQAIAAMAAAAPAP//AQAGAAMAAAAOAPz/AQAGAAMAAAAOAP3/AQAIAAMAAAAPAPz/AQAIAAMAAAAPAP3/AQAGAAMAAAAOAPr/AQAGAAMAAAAOAPv/AQAIAAMAAAAPAPr/AQAIAAMAAAAPAPv/AQAGAAMAAAAOAPj/AQAGAAMAAAAOAPn/AQAIAAMAAAAPAPj/AQAIAAMAAAAPAPn/AQAGAAMAAAAOAPb/AQAGAAMAAAAOAPf/AQAIAAMAAAAPAPb/AQAIAAMAAAAPAPf/AQAGAAMAAAAOAPT/AQAGAAMAAAAOAPX/AQAIAAMAAAAPAPT/AQAIAAMAAAAPAPX/AQAGAAMAAAAOAPL/AQAGAAMAAAAOAPP/AQAIAAMAAAAPAPL/AQAIAAMAAAAPAPP/AQAGAAMAAAAOAPD/AQAGAAMAAAAOAPH/AQAIAAMAAAAPAPD/AQAIAAMAAAAPAPH/AQAGAAMAAAAOAO7/AQAGAAMAAAAOAO//AQAIAAMAAAAPAO7/AQAIAAMAAAAPAO//AQAGAAMAAAAOAOz/AQAGAAMAAAAOAO3/AQAIAAMAAAAPAOz/AQAIAAMAAAAPAO3/AQAGAAMAAAAQAOz/AQAGAAMAAAAQAO3/AQAIAAMAAAARAOz/AQAIAAMAAAARAO3/AQAGAAMAAAAQAO7/AQAGAAMAAAAQAO//AQAIAAMAAAARAO7/AQAIAAMAAAARAO//AQAGAAMAAAAQAPD/AQAGAAMAAAAQAPH/AQAIAAMAAAARAPD/AQAIAAMAAAARAPH/AQAGAAMAAAAQAPL/AQAGAAMAAAAQAPP/AQAIAAMAAAARAPL/AQAIAAMAAAARAPP/AQAGAAMAAAAQAPT/AQAGAAMAAAAQAPX/AQAIAAMAAAARAPT/AQAIAAMAAAARAPX/AQAGAAMAAAAQAPb/AQAGAAMAAAAQAPf/AQAIAAMAAAARAPb/AQAIAAMAAAARAPf/AQAGAAMAAAAQAPj/AQAGAAMAAAAQAPn/AQAIAAMAAAARAPj/AQAIAAMAAAARAPn/AQAGAAMAAAAQAPr/AQAGAAMAAAAQAPv/AQAIAAMAAAARAPr/AQAIAAMAAAARAPv/AQAGAAMAAAAQAPz/AQAGAAMAAAAQAP3/AQAIAAMAAAARAPz/AQAIAAMAAAARAP3/AQAGAAMAAAAQAP7/AQAGAAMAAAAQAP//AQAIAAMAAAARAP7/AQAIAAMAAAARAP//AQAGAAMAAAAQAAAAAQAGAAMAAAAQAAEAAQAIAAMAAAARAAAAAQAIAAMAAAARAAEAAQAGAAMAAAAQAAIAAQAGAAMAAAAQAAMAAQAIAAMAAAARAAIAAQAIAAMAAAARAAMAAQAGAAMAAAASAAIAAQAGAAMAAAASAAMAAQAIAAMAAAATAAIAAQAIAAMAAAATAAMAAQAGAAMAAAASAAAAAQAGAAMAAAASAAEAAQAIAAMAAAATAAAAAQAIAAMAAAATAAEAAQAGAAMAAAASAP7/AQAGAAMAAAASAP//AQAIAAMAAAATAP7/AQAIAAMAAAATAP//AQAGAAMAAAASAPz/AQAGAAMAAAASAP3/AQAIAAMAAAATAPz/AQAIAAMAAAATAP3/AQAGAAMAAAASAPr/AQAGAAMAAAASAPv/AQAIAAMAAAATAPr/AQAIAAMAAAATAPv/AQAGAAMAAAASAPj/AQAGAAMAAAASAPn/AQAIAAMAAAATAPj/AQAIAAMAAAATAPn/AQAGAAMAAAASAPb/AQAGAAMAAAASAPf/AQAIAAMAAAATAPb/AQAIAAMAAAATAPf/AQAGAAMAAAASAPT/AQAGAAMAAAASAPX/AQAIAAMAAAATAPT/AQAIAAMAAAATAPX/AQAGAAMAAAASAPL/AQAGAAMAAAASAPP/AQAIAAMAAAATAPL/AQAIAAMAAAATAPP/AQAGAAMAAAASAPD/AQAGAAMAAAASAPH/AQAIAAMAAAATAPD/AQAIAAMAAAATAPH/AQAGAAMAAAASAO7/AQAGAAMAAAASAO//AQAIAAMAAAATAO7/AQAIAAMAAAATAO//AQAGAAMAAAASAOz/AQAGAAMAAAASAO3/AQAIAAMAAAATAOz/AQAIAAMAAAATAO3/AQAGAAMAAAAUAOz/AQAGAAMAAAAUAO3/AQAIAAMAAAAVAOz/AQAIAAMAAAAVAO3/AQAGAAMAAAAUAO7/AQAGAAMAAAAUAO//AQAIAAMAAAAVAO7/AQAIAAMAAAAVAO//AQAGAAMAAAAUAPD/AQAGAAMAAAAUAPH/AQAIAAMAAAAVAPD/AQAIAAMAAAAVAPH/AQAGAAMAAAAUAPL/AQAGAAMAAAAUAPP/AQAIAAMAAAAVAPL/AQAIAAMAAAAVAPP/AQAGAAMAAAAUAPT/AQAGAAMAAAAUAPX/AQAIAAMAAAAVAPT/AQAIAAMAAAAVAPX/AQAGAAMAAAAUAPb/AQAGAAMAAAAUAPf/AQAIAAMAAAAVAPb/AQAIAAMAAAAVAPf/AQAGAAMAAAAUAPj/AQAGAAMAAAAUAPn/AQAIAAMAAAAVAPj/AQAIAAMAAAAVAPn/AQAGAAMAAAAUAPr/AQAGAAMAAAAUAPv/AQAIAAMAAAAVAPr/AQAIAAMAAAAVAPv/AQAGAAMAAAAUAPz/AQAGAAMAAAAUAP3/AQAIAAMAAAAVAPz/AQAIAAMAAAAVAP3/AQAGAAMAAAAUAP7/AQAGAAMAAAAUAP//AQAIAAMAAAAVAP7/AQAIAAMAAAAVAP//AQAGAAMAAAAUAAAAAQAGAAMAAAAUAAEAAQAIAAMAAAAVAAAAAQAIAAMAAAAVAAEAAQAGAAMAAAAUAAIAAQAGAAMAAAAUAAMAAQAIAAMAAAAVAAIAAQAIAAMAAAAVAAMAAQAGAAMAAAA=")
+tile_set = ExtResource("5_8tj1i")
+
+[node name="Deco" type="Node2D" parent="."]
+
+[node name="Darkness" type="CanvasModulate" parent="Deco"]
+color = Color(0.05, 0.05, 0.05, 1)
+
+[node name="Lights" type="Node2D" parent="Deco"]
+
+[node name="EdgeLight6" type="PointLight2D" parent="Deco/Lights"]
+position = Vector2(-31.8238, -64.0003)
+rotation = -1.57079
+scale = Vector2(1, 6)
+color = Color(1, 0.313726, 0.431373, 1)
+texture = SubResource("GradientTexture2D_wbrmh")
+height = 8.0
+
+[node name="EdgeLight14" type="PointLight2D" parent="Deco/Lights"]
+position = Vector2(224, -224)
+rotation = -3.14159
+scale = Vector2(1, 3)
+color = Color(1, 0.313726, 0.431373, 1)
+texture = SubResource("GradientTexture2D_wbrmh")
+height = 8.0
+
+[node name="EdgeLight16" type="PointLight2D" parent="Deco/Lights"]
+position = Vector2(96, -288)
+rotation = -6.28318
+color = Color(1, 0.313726, 0.431373, 1)
+texture = SubResource("GradientTexture2D_wbrmh")
+height = 8.0
+
+[node name="EdgeLight9" type="PointLight2D" parent="Deco/Lights"]
+position = Vector2(-160, -192)
+rotation = -4.71238
+scale = Vector2(1, 2)
+color = Color(1, 0.313726, 0.431373, 1)
+texture = SubResource("GradientTexture2D_wbrmh")
+height = 8.0
+
+[node name="EdgeLight10" type="PointLight2D" parent="Deco/Lights"]
+position = Vector2(-32, -192)
+rotation = -4.71238
+scale = Vector2(1, 2)
+color = Color(1, 0.313726, 0.431373, 1)
+texture = SubResource("GradientTexture2D_wbrmh")
+height = 8.0
+
+[node name="ConvexCornerLight" type="PointLight2D" parent="Deco/Lights"]
+position = Vector2(96, -192)
+color = Color(1, 0.313726, 0.431373, 1)
+texture = SubResource("GradientTexture2D_nvcdt")
+height = 8.0
+
+[node name="ConcaveCornerLight" type="PointLight2D" parent="Deco/Lights"]
+position = Vector2(224, -64)
+rotation = 3.14159
+color = Color(1, 0.313726, 0.431373, 1)
+texture = SubResource("GradientTexture2D_xpfnf")
+height = 8.0
+
+[node name="Line2D" type="Line2D" parent="Deco/Lights"]
+points = PackedVector2Array(-224, -64, 224, -64, 224, -320)
+width = 4.0
+default_color = Color(1, 0.314553, 0.432601, 1)
+
+[node name="Line2D2" type="Line2D" parent="Deco/Lights"]
+points = PackedVector2Array(96, -320, 96, -192, -224, -192)
+width = 4.0
+default_color = Color(1, 0.314553, 0.432601, 1)
+
+[node name="Round1" type="Node2D" parent="."]
+visible = false
+
+[node name="Marker2D" type="Marker2D" parent="Round1"]
+position = Vector2(-736, -416)
+
+[node name="Marker2D2" type="Marker2D" parent="Round1"]
+position = Vector2(-544, -800)
+
+[node name="Marker2D3" type="Marker2D" parent="Round1"]
+position = Vector2(-32, -672)
+
+[node name="Marker2D4" type="Marker2D" parent="Round1"]
+position = Vector2(608, -864)
+
+[node name="Marker2D5" type="Marker2D" parent="Round1"]
+position = Vector2(416, -96)
+
+[node name="Marker2D6" type="Marker2D" parent="Round1"]
+position = Vector2(928, 288)
+
+[node name="Marker2D7" type="Marker2D" parent="Round1"]
+position = Vector2(288, 608)
+
+[node name="Marker2D8" type="Marker2D" parent="Round1"]
+position = Vector2(736, 928)
+
+[node name="Marker2D9" type="Marker2D" parent="Round1"]
+position = Vector2(-672, 480)
+
+[node name="Marker2D10" type="Marker2D" parent="Round1"]
+position = Vector2(-416, 736)
+
+[node name="Marker2D11" type="Marker2D" parent="Round1"]
+position = Vector2(-288, 416)
+
+[node name="Marker2D12" type="Marker2D" parent="Round1"]
+position = Vector2(-928, 96)
+
+[node name="Marker2D13" type="Marker2D" parent="Round1"]
+position = Vector2(-96, 416)
+
+[node name="Marker2D14" type="Marker2D" parent="Round1"]
+position = Vector2(-928, 864)
+
+[node name="Round2" type="Node2D" parent="."]
+visible = false
+
+[node name="Marker2D" type="Marker2D" parent="Round2"]
+position = Vector2(-416, -160)
+
+[node name="Marker2D2" type="Marker2D" parent="Round2"]
+position = Vector2(-352, -544)
+
+[node name="Marker2D3" type="Marker2D" parent="Round2"]
+position = Vector2(-864, -864)
+
+[node name="Marker2D4" type="Marker2D" parent="Round2"]
+position = Vector2(928, -928)
+
+[node name="Marker2D5" type="Marker2D" parent="Round2"]
+position = Vector2(736, -864)
+
+[node name="Marker2D6" type="Marker2D" parent="Round2"]
+position = Vector2(928, -736)
+
+[node name="Marker2D7" type="Marker2D" parent="Round2"]
+position = Vector2(416, -736)
+
+[node name="Marker2D8" type="Marker2D" parent="Round2"]
+position = Vector2(672, -352)
+
+[node name="Marker2D9" type="Marker2D" parent="Round2"]
+position = Vector2(160, -352)
+
+[node name="Marker2D10" type="Marker2D" parent="Round2"]
+position = Vector2(416, 800)
+
+[node name="Marker2D11" type="Marker2D" parent="Round2"]
+position = Vector2(-928, 864)
+
+[node name="Marker2D12" type="Marker2D" parent="Round2"]
+position = Vector2(-544, 936)
+
+[node name="Marker2D13" type="Marker2D" parent="Round2"]
+position = Vector2(-160, 880)
+
+[node name="Marker2D14" type="Marker2D" parent="Round2"]
+position = Vector2(904, 920)
+
+[node name="Marker2D15" type="Marker2D" parent="Round2"]
+position = Vector2(648, 608)
+
+[node name="Marker2D16" type="Marker2D" parent="Round2"]
+position = Vector2(872, 264)
+
+[node name="Marker2D17" type="Marker2D" parent="Round2"]
+position = Vector2(-808, 104)
+
+[node name="Marker2D18" type="Marker2D" parent="Round2"]
+position = Vector2(-888, -272)
+
+[node name="Marker2D19" type="Marker2D" parent="Round2"]
+position = Vector2(-856, -552)
+
+[node name="Round3" type="Node2D" parent="."]
+visible = false
+
+[node name="Marker2D" type="Marker2D" parent="Round3"]
+position = Vector2(-736, -416)
+
+[node name="Marker2D2" type="Marker2D" parent="Round3"]
+position = Vector2(-544, -800)
+
+[node name="Marker2D3" type="Marker2D" parent="Round3"]
+position = Vector2(-32, -672)
+
+[node name="Marker2D4" type="Marker2D" parent="Round3"]
+position = Vector2(608, -864)
+
+[node name="Marker2D5" type="Marker2D" parent="Round3"]
+position = Vector2(416, -96)
+
+[node name="Marker2D6" type="Marker2D" parent="Round3"]
+position = Vector2(928, 288)
+
+[node name="Marker2D7" type="Marker2D" parent="Round3"]
+position = Vector2(288, 608)
+
+[node name="Marker2D8" type="Marker2D" parent="Round3"]
+position = Vector2(736, 928)
+
+[node name="Marker2D9" type="Marker2D" parent="Round3"]
+position = Vector2(-672, 480)
+
+[node name="Marker2D10" type="Marker2D" parent="Round3"]
+position = Vector2(-416, 736)
+
+[node name="Marker2D11" type="Marker2D" parent="Round3"]
+position = Vector2(-288, 416)
+
+[node name="Marker2D12" type="Marker2D" parent="Round3"]
+position = Vector2(-928, 96)
+
+[node name="Marker2D13" type="Marker2D" parent="Round3"]
+position = Vector2(-96, 416)
+
+[node name="Marker2D14" type="Marker2D" parent="Round3"]
+position = Vector2(-928, 864)
+
+[node name="Round4" type="Node2D" parent="."]
+visible = false
+
+[node name="Marker2D" type="Marker2D" parent="Round4"]
+position = Vector2(-736, -416)
+
+[node name="Marker2D2" type="Marker2D" parent="Round4"]
+position = Vector2(-544, -800)
+
+[node name="Marker2D3" type="Marker2D" parent="Round4"]
+position = Vector2(-32, -672)
+
+[node name="Marker2D4" type="Marker2D" parent="Round4"]
+position = Vector2(608, -864)
+
+[node name="Marker2D5" type="Marker2D" parent="Round4"]
+position = Vector2(416, -96)
+
+[node name="Marker2D6" type="Marker2D" parent="Round4"]
+position = Vector2(928, 288)
+
+[node name="Marker2D7" type="Marker2D" parent="Round4"]
+position = Vector2(288, 608)
+
+[node name="Marker2D8" type="Marker2D" parent="Round4"]
+position = Vector2(736, 928)
+
+[node name="Marker2D9" type="Marker2D" parent="Round4"]
+position = Vector2(-672, 480)
+
+[node name="Marker2D10" type="Marker2D" parent="Round4"]
+position = Vector2(-416, 736)
+
+[node name="Marker2D11" type="Marker2D" parent="Round4"]
+position = Vector2(-288, 416)
+
+[node name="Marker2D12" type="Marker2D" parent="Round4"]
+position = Vector2(-928, 96)
+
+[node name="Marker2D13" type="Marker2D" parent="Round4"]
+position = Vector2(-96, 416)
+
+[node name="Marker2D14" type="Marker2D" parent="Round4"]
+position = Vector2(-928, 864)
+
+[node name="Round5" type="Node2D" parent="."]
+visible = false
+
+[node name="Marker2D" type="Marker2D" parent="Round5"]
+position = Vector2(-736, -416)
+
+[node name="Marker2D2" type="Marker2D" parent="Round5"]
+position = Vector2(-544, -800)
+
+[node name="Marker2D3" type="Marker2D" parent="Round5"]
+position = Vector2(-32, -672)
+
+[node name="Marker2D4" type="Marker2D" parent="Round5"]
+position = Vector2(608, -864)
+
+[node name="Marker2D5" type="Marker2D" parent="Round5"]
+position = Vector2(416, -96)
+
+[node name="Marker2D6" type="Marker2D" parent="Round5"]
+position = Vector2(928, 288)
+
+[node name="Marker2D7" type="Marker2D" parent="Round5"]
+position = Vector2(288, 608)
+
+[node name="Marker2D8" type="Marker2D" parent="Round5"]
+position = Vector2(736, 928)
+
+[node name="Marker2D9" type="Marker2D" parent="Round5"]
+position = Vector2(-672, 480)
+
+[node name="Marker2D10" type="Marker2D" parent="Round5"]
+position = Vector2(-416, 736)
+
+[node name="Marker2D11" type="Marker2D" parent="Round5"]
+position = Vector2(-288, 416)
+
+[node name="Marker2D12" type="Marker2D" parent="Round5"]
+position = Vector2(-928, 96)
+
+[node name="Marker2D13" type="Marker2D" parent="Round5"]
+position = Vector2(-96, 416)
+
+[node name="Marker2D14" type="Marker2D" parent="Round5"]
+position = Vector2(-928, 864)
+
+[node name="Golfers" type="Node2D" parent="."]
+
+[node name="PlayerGhost" parent="." node_paths=PackedStringArray("level") instance=ExtResource("5_wbrmh")]
+level = NodePath("..")
+
+[node name="UncannyHUD" parent="." node_paths=PackedStringArray("level") instance=ExtResource("6_ic0sr")]
+level = NodePath("..")
+
+[connection signal="ready" from="Deco/Darkness" to="Deco/Darkness" method="show"]
+[connection signal="ready" from="UncannyHUD" to="UncannyHUD" method="show"]

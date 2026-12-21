@@ -1,0 +1,64 @@
+[gd_scene load_steps=9 format=3 uid="uid://ceom8gwwu1e0h"]
+
+[ext_resource type="Script" uid="uid://5gv1ahnbqqlo" path="res://assetsNEW/scenes/menu_objects/costume_house/house_item.gd" id="1_brk8u"]
+[ext_resource type="Texture2D" uid="uid://cd2thamrg60on" path="res://assetsNEW/graphics/costume_house/poster_diffuse.png" id="2_4554t"]
+[ext_resource type="Texture2D" uid="uid://kem18kieovyb" path="res://assetsNEW/graphics/costume_house/poster_outline.png" id="2_l4c84"]
+[ext_resource type="BitMap" uid="uid://cl7nv721pi8wc" path="res://assetsNEW/graphics/costume_house/poster_mask.png" id="3_3y0wm"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="5_3y0wm"]
+
+[sub_resource type="Gradient" id="Gradient_l4c84"]
+offsets = PackedFloat32Array(1)
+colors = PackedColorArray(1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_3y0wm"]
+gradient = SubResource("Gradient_l4c84")
+width = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_u6upo"]
+light_mode = 1
+
+[node name="UcgPoster" type="Node2D" node_paths=PackedStringArray("button", "default_visual", "locked_visual", "label")]
+script = ExtResource("1_brk8u")
+switch_scene = true
+go_to = 12
+button = NodePath("Button")
+default_visual = NodePath("Unlocked")
+locked_visual = NodePath("Locked")
+label = NodePath("Name")
+metadata/_custom_type_script = "uid://5gv1ahnbqqlo"
+
+[node name="Button" type="TextureButton" parent="."]
+offset_left = -112.0
+offset_top = -144.0
+offset_right = 112.0
+offset_bottom = 144.0
+texture_pressed = SubResource("GradientTexture1D_3y0wm")
+texture_hover = ExtResource("2_l4c84")
+texture_click_mask = ExtResource("3_3y0wm")
+
+[node name="Locked" type="Sprite2D" parent="."]
+modulate = Color(0, 0, 0, 1)
+texture = ExtResource("2_4554t")
+
+[node name="Unlocked" type="Sprite2D" parent="."]
+texture = ExtResource("2_4554t")
+
+[node name="Name" type="Label" parent="."]
+z_index = 50
+material = SubResource("CanvasItemMaterial_u6upo")
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -256.0
+offset_top = -200.0
+offset_bottom = -168.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(2, 2)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("5_3y0wm")
+theme_override_font_sizes/font_size = 20
+text = "Club Canny"
+horizontal_alignment = 1

@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c3tp2flhb72w"
+
+[deps]
+
+files=["res://assetsNEW/translations/UCG_T.Translation Notes.translation", "res://assetsNEW/translations/UCG_T.en.translation", "res://assetsNEW/translations/UCG_T.fr.translation", "res://assetsNEW/translations/UCG_T.ru.translation", "res://assetsNEW/translations/UCG_T.ja.translation", "res://assetsNEW/translations/UCG_T.ro.translation", "res://assetsNEW/translations/UCG_T.bi.translation", "res://assetsNEW/translations/UCG_T.ko.translation"]
+
+source_file="res://assetsNEW/translations/UCG_T.csv"
+dest_files=["res://assetsNEW/translations/UCG_T.Translation Notes.translation", "res://assetsNEW/translations/UCG_T.en.translation", "res://assetsNEW/translations/UCG_T.fr.translation", "res://assetsNEW/translations/UCG_T.ru.translation", "res://assetsNEW/translations/UCG_T.ja.translation", "res://assetsNEW/translations/UCG_T.ro.translation", "res://assetsNEW/translations/UCG_T.bi.translation", "res://assetsNEW/translations/UCG_T.ko.translation"]
+
+[params]
+
+compress=false
+delimiter=0

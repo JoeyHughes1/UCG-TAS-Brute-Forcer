@@ -1,0 +1,61 @@
+[gd_scene load_steps=10 format=3 uid="uid://34bnoyfiqhuj"]
+
+[ext_resource type="Script" uid="uid://bpf2hpjut0ig" path="res://assetsNEW/scenes/menu_objects/buttons/modifier_button.gd" id="1_jpa6s"]
+[ext_resource type="Texture2D" uid="uid://b07rtvmoi2trt" path="res://assetsNEW/graphics/editor/on.png" id="1_s132y"]
+[ext_resource type="Texture2D" uid="uid://dle70buflusdr" path="res://assetsNEW/graphics/menu/toggle_normal.png" id="1_ynile"]
+[ext_resource type="Texture2D" uid="uid://dplvf2vdguy7v" path="res://assetsNEW/graphics/editor/off.png" id="2_ynile"]
+[ext_resource type="Texture2D" uid="uid://bonw7lmng0el8" path="res://assetsNEW/graphics/menu/menu_lock.png" id="4_vu0y3"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cywxb"]
+texture = ExtResource("1_ynile")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+modulate_color = Color(1.39, 1.39, 1.39, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ynile"]
+texture = ExtResource("1_ynile")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+modulate_color = Color(0.501961, 0.501961, 0.501961, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vmtdw"]
+texture = ExtResource("1_ynile")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4nc1i"]
+texture = ExtResource("1_ynile")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[node name="ModifierButton" type="CheckButton" groups=["modifier_buttons"]]
+offset_right = 20.0
+offset_bottom = 20.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+mouse_filter = 1
+theme_override_styles/focus = SubResource("StyleBoxTexture_cywxb")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ynile")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_cywxb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cywxb")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_vmtdw")
+theme_override_styles/normal = SubResource("StyleBoxTexture_4nc1i")
+theme_override_icons/checked = ExtResource("1_s132y")
+theme_override_icons/unchecked = ExtResource("2_ynile")
+theme_override_icons/checked_disabled = ExtResource("4_vu0y3")
+theme_override_icons/unchecked_disabled = ExtResource("4_vu0y3")
+action_mode = 0
+clip_text = true
+icon_alignment = 1
+script = ExtResource("1_jpa6s")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

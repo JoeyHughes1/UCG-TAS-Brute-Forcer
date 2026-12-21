@@ -1,0 +1,82 @@
+[gd_resource type="SpriteFrames" load_steps=10 format=3 uid="uid://fso5w3sul2df"]
+
+[ext_resource type="Texture2D" uid="uid://deoa44es5auxu" path="res://assetsNEW/graphics/menu/credits_people/credits_rob_ocs.png" id="1_iqq7q"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqq7q"]
+atlas = ExtResource("1_iqq7q")
+region = Rect2(800, 80, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ecik"]
+atlas = ExtResource("1_iqq7q")
+region = Rect2(880, 80, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sn07m"]
+atlas = ExtResource("1_iqq7q")
+region = Rect2(0, 160, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sejic"]
+atlas = ExtResource("1_iqq7q")
+region = Rect2(80, 160, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8dxg"]
+atlas = ExtResource("1_iqq7q")
+region = Rect2(640, 80, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ko4es"]
+atlas = ExtResource("1_iqq7q")
+region = Rect2(160, 160, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0btr1"]
+atlas = ExtResource("1_iqq7q")
+region = Rect2(640, 80, 80, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vi0s"]
+atlas = ExtResource("1_iqq7q")
+region = Rect2(720, 80, 80, 80)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqq7q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ecik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sn07m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sejic")
+}],
+"loop": true,
+"name": &"Hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8dxg")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ko4es")
+}],
+"loop": true,
+"name": &"Shock",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0btr1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5vi0s")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 5.0
+}]

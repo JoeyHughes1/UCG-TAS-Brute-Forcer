@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3 uid="uid://cae2pkqfmb8go"]
+
+[ext_resource type="Script" uid="uid://bubr28xqu2x4x" path="res://assetsNEW/scenes/objects/gimmicks/portal.gd" id="1_gewpy"]
+[ext_resource type="Texture2D" uid="uid://dobfsj1wkra3r" path="res://assetsNEW/graphics/gimmicks/portal_new.png" id="2_f04ti"]
+[ext_resource type="AudioStream" uid="uid://cspdxm81rgp7y" path="res://assetsNEW/sounds/gimmicks/portal.ogg" id="3_f04ti"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b0a10"]
+atlas = ExtResource("2_f04ti")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h6my6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b0a10")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0onhj"]
+size = Vector2(16, 16)
+
+[node name="Portal" type="Area2D" node_paths=PackedStringArray("graphic", "collision")]
+collision_layer = 32768
+collision_mask = 2
+script = ExtResource("1_gewpy")
+graphic = NodePath("AnimatedSprite2D")
+collision = NodePath("CollisionShape2D")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_h6my6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_0onhj")
+
+[node name="sfxPortal" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_f04ti")
+bus = &"Sound"

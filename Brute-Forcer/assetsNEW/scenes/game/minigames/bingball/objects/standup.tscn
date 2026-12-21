@@ -1,0 +1,133 @@
+[gd_scene load_steps=12 format=3 uid="uid://k8uy8i6obgiu"]
+
+[ext_resource type="Script" uid="uid://c4urgfyy0hbun" path="res://assetsNEW/scenes/game/minigames/bingball/objects/standup.gd" id="1_gq2wr"]
+[ext_resource type="Material" uid="uid://0sr5tnxuto6l" path="res://assetsNEW/graphics/minigames/bingball/models/materials/chrome.material" id="2_31ekk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gq2wr"]
+resource_local_to_scene = true
+roughness = 0.5
+
+[sub_resource type="Animation" id="Animation_31ekk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Offset/Graphics:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gq2wr"]
+resource_name = "press"
+length = 0.1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Offset/Graphics:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, -0.065)]
+}
+
+[sub_resource type="Animation" id="Animation_uagqr"]
+resource_name = "unpress"
+length = 0.1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Offset/Graphics:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, -0.065), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_uagqr"]
+_data = {
+&"RESET": SubResource("Animation_31ekk"),
+&"press": SubResource("Animation_gq2wr"),
+&"unpress": SubResource("Animation_uagqr")
+}
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_2ar53"]
+height = 0.1
+radius = 0.15
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_31ekk"]
+height = 0.1
+radius = 0.15
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_uagqr"]
+top_radius = 0.15
+bottom_radius = 0.15
+height = 0.025
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_gq2wr"]
+top_radius = 0.1
+bottom_radius = 0.1
+height = 0.1
+radial_segments = 8
+rings = 1
+
+[node name="Standup" type="Node3D" node_paths=PackedStringArray("animations")]
+script = ExtResource("1_gq2wr")
+animations = NodePath("AnimationPlayer")
+button_material = SubResource("StandardMaterial3D_gq2wr")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_uagqr")
+}
+
+[node name="Offset" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Offset"]
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Offset/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.1)
+shape = SubResource("CylinderShape3D_2ar53")
+
+[node name="BallDetector" type="Area3D" parent="Offset"]
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Offset/BallDetector"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
+shape = SubResource("CylinderShape3D_31ekk")
+debug_color = Color(1.01075e-06, 0.784041, 0.13269, 0.42)
+
+[node name="Graphics" type="Node3D" parent="Offset"]
+
+[node name="ButtonMesh" type="MeshInstance3D" parent="Offset/Graphics"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
+mesh = SubResource("CylinderMesh_uagqr")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_gq2wr")
+
+[node name="RodMesh" type="MeshInstance3D" parent="Offset/Graphics"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.05)
+mesh = SubResource("CylinderMesh_gq2wr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("2_31ekk")
+
+[node name="PressedSound" type="AudioStreamPlayer" parent="."]
+
+[connection signal="body_entered" from="Offset/BallDetector" to="." method="_on_ball_detector_body_entered"]

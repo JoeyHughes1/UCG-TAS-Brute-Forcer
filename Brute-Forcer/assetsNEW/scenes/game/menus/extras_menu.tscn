@@ -1,0 +1,143 @@
+[gd_scene load_steps=14 format=3 uid="uid://86h2p4y0prc"]
+
+[ext_resource type="Script" uid="uid://cpep1j5uc4dwr" path="res://assetsNEW/scenes/game/menus/menu.gd" id="1_wmsei"]
+[ext_resource type="Texture2D" uid="uid://cbxp3nnmtw62a" path="res://assetsNEW/graphics/menu/metal_sheet.png" id="2_wo004"]
+[ext_resource type="Texture2D" uid="uid://b4qt7wocralc5" path="res://assetsNEW/graphics/menu/menu_panel.png" id="3_tshg4"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="4_33fwq"]
+[ext_resource type="FontFile" uid="uid://bel3uqkt55264" path="res://assetsNEW/fonts/yoshisst.ttf" id="6_d15dl"]
+[ext_resource type="Texture2D" uid="uid://ns1qr4xph217" path="res://assetsNEW/graphics/menu/extras_menu/icon_costumes.png" id="7_6gej1"]
+[ext_resource type="PackedScene" uid="uid://ba3f1x135kcyv" path="res://assetsNEW/scenes/menu_objects/buttons/main_menu_button.tscn" id="7_gtipy"]
+[ext_resource type="Texture2D" uid="uid://j5ucpic6l287" path="res://assetsNEW/graphics/menu/extras_menu/icon_credits.png" id="7_j86yk"]
+[ext_resource type="Texture2D" uid="uid://bxqx3hp52hmht" path="res://assetsNEW/graphics/menu/extras_menu/icon_mystery_phone.png" id="8_mhv80"]
+[ext_resource type="Texture2D" uid="uid://xy1p0xldrfrj" path="res://assetsNEW/graphics/menu/extras_menu/icon_sound_test.png" id="9_ppgll"]
+[ext_resource type="Texture2D" uid="uid://bvaxesadlhfj5" path="res://assetsNEW/graphics/menu/extras_menu/icon_mods.png" id="10_j86yk"]
+
+[sub_resource type="Gradient" id="Gradient_33fwq"]
+offsets = PackedFloat32Array(0, 0.690141)
+colors = PackedColorArray(0, 0.8, 0.36, 1, 0, 0.583333, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6gej1"]
+gradient = SubResource("Gradient_33fwq")
+width = 512
+height = 512
+fill_from = Vector2(1, 1)
+
+[node name="ExtrasMenu" type="Node2D" node_paths=PackedStringArray("button_group")]
+script = ExtResource("1_wmsei")
+music = 1
+button_group = NodePath("Control/ScrollContainer/VBoxContainer")
+open_unlock_presents = true
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+modulate = Color(1, 1, 1, 0.509804)
+texture = SubResource("GradientTexture2D_6gej1")
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="panel_bg" type="Sprite2D" parent="."]
+position = Vector2(512, 60)
+scale = Vector2(0.64, 0.2)
+texture = ExtResource("2_wo004")
+
+[node name="panel" type="Sprite2D" parent="."]
+position = Vector2(512, 64)
+texture = ExtResource("3_tshg4")
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("4_33fwq")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 2
+
+[node name="Label" type="Label" parent="."]
+offset_left = 256.0
+offset_top = 32.0
+offset_right = 768.0
+offset_bottom = 96.0
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("6_d15dl")
+theme_override_font_sizes/font_size = 25
+text = "MENU_Extras"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 320.0
+offset_top = 128.0
+offset_right = 704.0
+offset_bottom = 512.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Control"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+follow_focus = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/ScrollContainer"]
+custom_minimum_size = Vector2(384, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="Padding" type="Control" parent="Control/ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 2)
+layout_mode = 2
+
+[node name="Credits" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("7_gtipy")]
+self_modulate = Color(0.862745, 0.772549, 1, 1)
+layout_mode = 2
+GO_TO = 12
+icon_texture = ExtResource("7_j86yk")
+main_text = "Credits"
+sub_text = "The fantastic people who helped make this wonderous experience real and inside of your house."
+
+[node name="Costumes" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("7_gtipy")]
+self_modulate = Color(1, 0.784314, 0.752941, 1)
+layout_mode = 2
+required_unlock = &"extra_costumes"
+GO_TO = 13
+icon_texture = ExtResource("7_6gej1")
+main_text = "Costumes"
+
+[node name="Phone" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("7_gtipy")]
+self_modulate = Color(0.956863, 0.960784, 0.572549, 1)
+layout_mode = 2
+required_unlock = &"extra_mystery_phone"
+GO_TO = 20
+icon_texture = ExtResource("8_mhv80")
+main_text = "EXTRA_Phone"
+sub_text = "EXTRA_PhoneD"
+
+[node name="SoundTest" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("7_gtipy")]
+self_modulate = Color(0.768627, 0.964706, 1, 1)
+layout_mode = 2
+required_unlock = &"extra_sound_test"
+GO_TO = 42
+icon_texture = ExtResource("9_ppgll")
+main_text = "Sound Test"
+
+[node name="ModLoader" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("7_gtipy")]
+self_modulate = Color(0.768627, 1, 0.768627, 1)
+layout_mode = 2
+GO_TO = 34
+icon_texture = ExtResource("10_j86yk")
+main_text = "Mods"
+sub_text = "Immense power at your fingertips."
+
+[node name="PlaytestViewer" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("7_gtipy")]
+layout_mode = 2
+GO_TO = 39
+main_text = "Playtest Viewer"
+sub_text = "A tool for making the game better."
+
+[node name="Padding2" type="Control" parent="Control/ScrollContainer/VBoxContainer"]
+layout_mode = 2

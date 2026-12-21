@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="AttractData" load_steps=10 format=3 uid="uid://d1qmojp8kqp06"]
+
+[ext_resource type="Script" uid="uid://d4g15foydi3ji" path="res://assetsNEW/scenes/game/levels/attract_data/attract_inputs.gd" id="1_sx0wi"]
+[ext_resource type="Script" uid="uid://b7vyaqdu815hj" path="res://assetsNEW/scenes/game/levels/attract_data/attract_data.gd" id="2_a8fct"]
+
+[sub_resource type="Resource" id="Resource_sx0wi"]
+script = ExtResource("1_sx0wi")
+wait_time = 70
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_a8fct"]
+script = ExtResource("1_sx0wi")
+wait_time = 130
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_7ifko"]
+script = ExtResource("1_sx0wi")
+wait_time = 130
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_vlomu"]
+script = ExtResource("1_sx0wi")
+wait_time = 30
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_t5ibp"]
+script = ExtResource("1_sx0wi")
+wait_time = 30
+power = 800.0
+direction = Vector2(0, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_3iu3v"]
+script = ExtResource("1_sx0wi")
+wait_time = 60
+power = 800.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_x0skq"]
+script = ExtResource("1_sx0wi")
+wait_time = 60
+power = 800.0
+direction = Vector2(-1, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[resource]
+script = ExtResource("2_a8fct")
+world_ID = 2
+level_ID = 16
+inputs = Array[ExtResource("1_sx0wi")]([SubResource("Resource_sx0wi"), SubResource("Resource_a8fct"), SubResource("Resource_7ifko"), SubResource("Resource_vlomu"), SubResource("Resource_t5ibp"), SubResource("Resource_3iu3v"), SubResource("Resource_x0skq")])
+demo_time = 1120
+credit = "fogwaves"
+metadata/_custom_type_script = "uid://b7vyaqdu815hj"

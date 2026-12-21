@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://d0neql2lbs21d"
+path="res://.godot/imported/sign_mask.png-6cf149003e6d2ebb3a45165a5f066cad.res"
+
+[deps]
+
+source_file="res://assetsNEW/graphics/costume_house/sign_mask.png"
+dest_files=["res://.godot/imported/sign_mask.png-6cf149003e6d2ebb3a45165a5f066cad.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

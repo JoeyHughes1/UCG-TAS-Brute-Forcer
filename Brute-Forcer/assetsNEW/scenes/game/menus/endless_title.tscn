@@ -1,0 +1,1066 @@
+[gd_scene load_steps=25 format=3 uid="uid://dhp5br3r7tmgq"]
+
+[ext_resource type="Script" uid="uid://bccxmfill1076" path="res://assetsNEW/scenes/game/menus/endless_title.gd" id="1_tby1x"]
+[ext_resource type="Shader" uid="uid://p1omcmforcdn" path="res://assetsNEW/graphics/shaders/endless_grid_bg.gdshader" id="2_rfw21"]
+[ext_resource type="Script" uid="uid://3bg4b0jdkdhw" path="res://assetsNEW/scenes/game/menus/game/endless_score.gd" id="2_u7p7j"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="4_oqlhr"]
+[ext_resource type="FontFile" uid="uid://cxpfxvkf2sk4s" path="res://assetsNEW/fonts/windows_command_prompt.ttf" id="4_rfw21"]
+[ext_resource type="FontFile" uid="uid://ctfksye0kw1g6" path="res://assetsNEW/fonts/novem___.ttf" id="5_mauh0"]
+[ext_resource type="Texture2D" uid="uid://ddekop1pmflbw" path="res://assetsNEW/graphics/HUD/endless/endless_diagram_1.png" id="6_45mpg"]
+[ext_resource type="Texture2D" uid="uid://cmgtb770onjxk" path="res://assetsNEW/graphics/HUD/endless/endless_diagram_6.png" id="6_osrsy"]
+[ext_resource type="Texture2D" uid="uid://yubrpxo0pvrj" path="res://assetsNEW/graphics/HUD/endless/endless_diagram_3.png" id="7_lxhpa"]
+[ext_resource type="Texture2D" uid="uid://2b2niia0nmj4" path="res://assetsNEW/graphics/HUD/endless/endless_diagram_2.png" id="8_52vgk"]
+[ext_resource type="Texture2D" uid="uid://ct4qkkoxpfbt1" path="res://assetsNEW/graphics/HUD/endless/endless_diagram_4.png" id="8_oqlhr"]
+[ext_resource type="Texture2D" uid="uid://bwqw5e33fbrrx" path="res://assetsNEW/graphics/HUD/endless/endless_diagram_5.png" id="9_d80ul"]
+
+[sub_resource type="Resource" id="Resource_45mpg"]
+resource_name = "FOGWAVES"
+script = ExtResource("2_u7p7j")
+name = "FOGWAVES"
+score = 1319091
+cleared = 168
+metadata/_custom_type_script = "uid://3bg4b0jdkdhw"
+
+[sub_resource type="Resource" id="Resource_52vgk"]
+resource_name = "SH2K"
+script = ExtResource("2_u7p7j")
+name = "SH2K"
+score = 924992
+cleared = 113
+metadata/_custom_type_script = "uid://3bg4b0jdkdhw"
+
+[sub_resource type="Resource" id="Resource_myarp"]
+resource_name = "PENNY RIGATE"
+script = ExtResource("2_u7p7j")
+name = "PENNY RIGATE"
+score = 116940
+cleared = 16
+metadata/_custom_type_script = "uid://3bg4b0jdkdhw"
+
+[sub_resource type="Resource" id="Resource_vor3y"]
+resource_name = "BIBIZU"
+script = ExtResource("2_u7p7j")
+name = "BIBIZU"
+score = 98330
+cleared = 14
+metadata/_custom_type_script = "uid://3bg4b0jdkdhw"
+
+[sub_resource type="Resource" id="Resource_18k8l"]
+resource_name = "TUFFKNUCKLES"
+script = ExtResource("2_u7p7j")
+name = "TUFFKNUCKLES"
+score = 500000
+cleared = 75
+metadata/_custom_type_script = "uid://3bg4b0jdkdhw"
+
+[sub_resource type="Resource" id="Resource_1ph0o"]
+resource_name = "H-L"
+script = ExtResource("2_u7p7j")
+name = "H-L"
+score = 53969
+cleared = 7
+metadata/_custom_type_script = "uid://3bg4b0jdkdhw"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mauh0"]
+shader = ExtResource("2_rfw21")
+shader_parameter/period = Vector2(128, 129)
+shader_parameter/speed = Vector2(-3, -1.5)
+shader_parameter/line_thickness = Vector2(0.999, 0.999)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u7p7j"]
+shader = ExtResource("2_rfw21")
+shader_parameter/period = Vector2(128, 129)
+shader_parameter/speed = Vector2(3, 6)
+shader_parameter/line_thickness = Vector2(0.999, 0.999)
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_mauh0"]
+color = Color(0, 1, 0, 1)
+grow_begin = 0.0
+grow_end = 0.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mauh0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mauh0"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u7p7j"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 1, 0, 1)
+
+[node name="EndlessTitle" type="Node2D" node_paths=PackedStringArray("_scroll_container", "_pages", "_score_names", "_score_scores", "_score_clears")]
+script = ExtResource("1_tby1x")
+dev_scores = Array[ExtResource("2_u7p7j")]([SubResource("Resource_45mpg"), SubResource("Resource_52vgk"), SubResource("Resource_myarp"), SubResource("Resource_vor3y"), SubResource("Resource_18k8l"), SubResource("Resource_1ph0o")])
+_scroll_container = NodePath("UI/MainArea/ScrollContainer")
+_pages = NodePath("UI/MainArea/ScrollContainer/Pages")
+_score_names = NodePath("UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name")
+_score_scores = NodePath("UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score")
+_score_clears = NodePath("UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared")
+music = 16
+
+[node name="Background" type="CanvasLayer" parent="."]
+layer = -10
+
+[node name="BG" type="Polygon2D" parent="Background"]
+z_index = -1
+texture_repeat = 2
+position = Vector2(512, 256)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-256, -256, 256, -256, 256, 256, -256, 256)
+
+[node name="ColorRect2" type="ColorRect" parent="Background"]
+material = SubResource("ShaderMaterial_mauh0")
+custom_minimum_size = Vector2(109, 89)
+offset_left = 256.0
+offset_right = 768.0
+offset_bottom = 512.0
+color = Color(0, 0.12, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="Background"]
+material = SubResource("ShaderMaterial_u7p7j")
+custom_minimum_size = Vector2(109, 89)
+offset_left = 256.0
+offset_right = 768.0
+offset_bottom = 512.0
+color = Color(0, 0.32, 0, 1)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="MainArea" type="Control" parent="UI"]
+custom_minimum_size = Vector2(512, 512)
+layout_mode = 3
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = -256.0
+offset_bottom = 256.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="REALBackButton" parent="UI/MainArea" node_paths=PackedStringArray("parent") instance=ExtResource("4_oqlhr")]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 72.0
+offset_bottom = 40.0
+parent = NodePath("../../..")
+GO_TO = 3
+
+[node name="Title" type="Label" parent="UI/MainArea"]
+layout_mode = 0
+offset_top = 32.0
+offset_right = 512.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 32
+text = "MENU_EndlessMode"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="UI/MainArea"]
+clip_contents = false
+custom_minimum_size = Vector2(512, 320)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = -160.0
+offset_bottom = 160.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+scroll_horizontal = 100
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 3
+
+[node name="Pages" type="HBoxContainer" parent="UI/MainArea/ScrollContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="Instructions6Duplicate" type="Control" parent="UI/MainArea/ScrollContainer/Pages"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/Instructions6Duplicate"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="UI/MainArea/ScrollContainer/Pages/Instructions6Duplicate/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_osrsy")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="UI/MainArea/ScrollContainer/Pages/Instructions6Duplicate/VBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EndlessDesc6"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="LeaderBoard" type="Control" parent="UI/MainArea/ScrollContainer/Pages"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -160.0
+offset_top = -306.0
+offset_right = 160.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 0
+
+[node name="Place" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer"]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="HSeparator" type="HSeparator" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_mauh0")
+
+[node name="Place0" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "1."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place1" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "2."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place2" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "3."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place3" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "4."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place4" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "5."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place5" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "6."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place6" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "7."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place7" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "8."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place8" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "9."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Place9" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Place"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "10."
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer"]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Header" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EScoresName"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="HSeparator" type="HSeparator" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_mauh0")
+
+[node name="Name0" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name1" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name2" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name3" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name4" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name5" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name6" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name7" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name8" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Name9" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Name"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer"]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Header" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EScoresScore"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="HSeparator" type="HSeparator" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_mauh0")
+
+[node name="Score0" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score1" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score2" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score3" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score4" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score5" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score6" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score7" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score8" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Score9" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Score"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer"]
+custom_minimum_size = Vector2(24, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+theme_override_constants/separation = 8
+
+[node name="Header" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EScoresCleared"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="HSeparator" type="HSeparator" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_mauh0")
+
+[node name="Cleared0" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared1" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared2" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared3" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared4" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared5" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared6" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared7" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared8" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Cleared9" type="Label" parent="UI/MainArea/ScrollContainer/Pages/LeaderBoard/HBoxContainer/Cleared"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Instructions1" type="Control" parent="UI/MainArea/ScrollContainer/Pages"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/Instructions1"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="UI/MainArea/ScrollContainer/Pages/Instructions1/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_45mpg")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="UI/MainArea/ScrollContainer/Pages/Instructions1/VBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EndlessDesc1"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Instructions2" type="Control" parent="UI/MainArea/ScrollContainer/Pages"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/Instructions2"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="UI/MainArea/ScrollContainer/Pages/Instructions2/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("8_52vgk")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="UI/MainArea/ScrollContainer/Pages/Instructions2/VBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EndlessDesc2"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Instructions3" type="Control" parent="UI/MainArea/ScrollContainer/Pages"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/Instructions3"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="UI/MainArea/ScrollContainer/Pages/Instructions3/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("7_lxhpa")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="UI/MainArea/ScrollContainer/Pages/Instructions3/VBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EndlessDesc3"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Instructions4" type="Control" parent="UI/MainArea/ScrollContainer/Pages"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/Instructions4"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="UI/MainArea/ScrollContainer/Pages/Instructions4/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("8_oqlhr")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="UI/MainArea/ScrollContainer/Pages/Instructions4/VBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EndlessDesc4"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Instructions5" type="Control" parent="UI/MainArea/ScrollContainer/Pages"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/Instructions5"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="UI/MainArea/ScrollContainer/Pages/Instructions5/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("9_d80ul")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="UI/MainArea/ScrollContainer/Pages/Instructions5/VBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EndlessDesc5"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Instructions6" type="Control" parent="UI/MainArea/ScrollContainer/Pages"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/MainArea/ScrollContainer/Pages/Instructions6"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="UI/MainArea/ScrollContainer/Pages/Instructions6/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_osrsy")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="UI/MainArea/ScrollContainer/Pages/Instructions6/VBoxContainer"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_rfw21")
+theme_override_font_sizes/font_size = 16
+text = "MENU_EndlessDesc6"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="ScrollButtons" type="HBoxContainer" parent="UI/MainArea"]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -9.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="LeftBuffer" type="Control" parent="UI/MainArea/ScrollButtons"]
+custom_minimum_size = Vector2(8, 0)
+layout_mode = 2
+
+[node name="PageBack" type="Button" parent="UI/MainArea/ScrollButtons"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_fonts/font = ExtResource("5_mauh0")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mauh0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mauh0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u7p7j")
+theme_override_styles/normal = SubResource("StyleBoxFlat_u7p7j")
+text = "<-"
+
+[node name="PageForward" type="Button" parent="UI/MainArea/ScrollButtons"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_fonts/font = ExtResource("5_mauh0")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mauh0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mauh0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u7p7j")
+theme_override_styles/normal = SubResource("StyleBoxFlat_u7p7j")
+text = "->"
+
+[node name="RightBuffer" type="Control" parent="UI/MainArea/ScrollButtons"]
+custom_minimum_size = Vector2(8, 0)
+layout_mode = 2
+
+[node name="EndlessStart" type="Button" parent="UI/MainArea"]
+layout_mode = 0
+offset_left = 232.0
+offset_top = 448.0
+offset_right = 288.0
+offset_bottom = 480.0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_fonts/font = ExtResource("5_mauh0")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/focus = SubResource("StyleBoxEmpty_mauh0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mauh0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u7p7j")
+theme_override_styles/normal = SubResource("StyleBoxFlat_u7p7j")
+text = "GO!"
+
+[connection signal="pressed" from="UI/MainArea/ScrollButtons/PageBack" to="." method="change_page" binds= [-1]]
+[connection signal="pressed" from="UI/MainArea/ScrollButtons/PageForward" to="." method="change_page" binds= [1]]
+[connection signal="pressed" from="UI/MainArea/EndlessStart" to="." method="_on_endless_start_pressed"]

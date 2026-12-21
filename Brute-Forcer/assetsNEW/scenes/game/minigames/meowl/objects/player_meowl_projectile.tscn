@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3 uid="uid://d1nsakullej2h"]
+
+[ext_resource type="Script" uid="uid://bmb22qsn0fkyy" path="res://assetsNEW/scenes/game/minigames/meowl/objects/player_meowl_projectile.gd" id="1_c21p4"]
+[ext_resource type="Texture2D" uid="uid://wt44prgalbvh" path="res://assetsNEW/graphics/minigames/meowl/beer_bottle.png" id="1_ofpcm"]
+[ext_resource type="Script" uid="uid://cggy4j6njo1gn" path="res://assetsNEW/scenes/objects/ghost/afterimage.gd" id="2_x0635"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_c21p4"]
+radius = 16.0
+
+[node name="PlayerMeowlProjectile" type="CharacterBody2D"]
+collision_layer = 128
+collision_mask = 0
+script = ExtResource("1_c21p4")
+afterimageScript = ExtResource("2_x0635")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-4.76837e-07, 4.76837e-07)
+scale = Vector2(0.444444, 0.256)
+texture = ExtResource("1_ofpcm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_c21p4")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("CircleShape2D_c21p4")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

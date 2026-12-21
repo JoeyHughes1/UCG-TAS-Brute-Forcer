@@ -1,0 +1,161 @@
+[gd_scene load_steps=17 format=3 uid="uid://beh5cmtbpbew4"]
+
+[ext_resource type="Texture2D" uid="uid://t2074ig0bixq" path="res://assetsNEW/graphics/stage/goal/goalhole.png" id="1_aw6hc"]
+[ext_resource type="Script" uid="uid://d2ko1rblcu20q" path="res://assetsNEW/scenes/objects/gimmicks/fake_goal.gd" id="1_k6fqv"]
+[ext_resource type="Texture2D" uid="uid://wjy08sisju33" path="res://assetsNEW/graphics/stage/goal/goalflag.png" id="2_k6fqv"]
+[ext_resource type="Shader" uid="uid://dbxwuwwgt55ng" path="res://assetsNEW/scenes/objects/gimmicks/fake_goal.gdshader" id="4_wrnbx"]
+[ext_resource type="Texture2D" uid="uid://oyh8vieggkqy" path="res://assetsNEW/graphics/stage/goal/goalflag_static.png" id="5_crot4"]
+[ext_resource type="PackedScene" uid="uid://ds53r8hpj8qk0" path="res://assetsNEW/scenes/objects/misc/score_popup.tscn" id="6_yjpjx"]
+[ext_resource type="AudioStream" uid="uid://celt7k1tyli4j" path="res://assetsNEW/sounds/gimmicks/fake_goal_bump.ogg" id="7_urc5c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_477va"]
+atlas = ExtResource("2_k6fqv")
+region = Rect2(0, 0, 384, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uigbc"]
+atlas = ExtResource("2_k6fqv")
+region = Rect2(384, 0, 384, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sguuo"]
+atlas = ExtResource("2_k6fqv")
+region = Rect2(768, 0, 384, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oa7gr"]
+atlas = ExtResource("2_k6fqv")
+region = Rect2(1152, 0, 384, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wrnbx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_477va")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uigbc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sguuo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oa7gr")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="Gradient" id="Gradient_crot4"]
+interpolation_mode = 2
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_yjpjx"]
+gradient = SubResource("Gradient_crot4")
+width = 16
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_urc5c"]
+resource_local_to_scene = true
+shader = ExtResource("4_wrnbx")
+shader_parameter/direction = Vector3(-1, 0, 0)
+shader_parameter/spread = 0.0
+shader_parameter/flatness = 0.0
+shader_parameter/inherit_emitter_velocity_ratio = 0.0
+shader_parameter/initial_linear_velocity_min = 16.0
+shader_parameter/initial_linear_velocity_max = 64.0
+shader_parameter/directional_velocity_min = 0.0
+shader_parameter/directional_velocity_max = 0.0
+shader_parameter/angular_velocity_min = 0.0
+shader_parameter/angular_velocity_max = 0.0
+shader_parameter/orbit_velocity_min = 0.0
+shader_parameter/orbit_velocity_max = 0.0
+shader_parameter/radial_velocity_min = 0.0
+shader_parameter/radial_velocity_max = 0.0
+shader_parameter/linear_accel_min = 0.0
+shader_parameter/linear_accel_max = 0.0
+shader_parameter/radial_accel_min = 0.0
+shader_parameter/radial_accel_max = 0.0
+shader_parameter/tangent_accel_min = 0.0
+shader_parameter/tangent_accel_max = 0.0
+shader_parameter/damping_min = 0.0
+shader_parameter/damping_max = 0.0
+shader_parameter/initial_angle_min = 0.0
+shader_parameter/initial_angle_max = 0.0
+shader_parameter/scale_min = 1.0
+shader_parameter/scale_max = 1.0
+shader_parameter/hue_variation_min = 0.0
+shader_parameter/hue_variation_max = 0.0
+shader_parameter/anim_speed_min = 0.0
+shader_parameter/anim_speed_max = 0.0
+shader_parameter/anim_offset_min = 0.0
+shader_parameter/anim_offset_max = 0.0
+shader_parameter/lifetime_randomness = 0.0
+shader_parameter/emission_shape_offset = Vector3(0, 0, 0)
+shader_parameter/emission_shape_scale = Vector3(1, 1, 1)
+shader_parameter/velocity_pivot = Vector3(0, 0, 0)
+shader_parameter/emission_box_extents = Vector3(0, 0, 0)
+shader_parameter/gravity = Vector3(0, -16, 0)
+shader_parameter/gravity_min = Vector3(0, -16, 0)
+shader_parameter/gravity_max = Vector3(0, -32, 0)
+shader_parameter/color_curve = SubResource("GradientTexture1D_yjpjx")
+shader_parameter/sprite = ExtResource("5_crot4")
+shader_parameter/sprite_size = Vector2i(48, 64)
+shader_parameter/progress = 0.0
+shader_parameter/particle_lifetime_fraction = 0.5
+shader_parameter/connect_lines = false
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_crot4"]
+radius = 16.0
+
+[node name="FakeGoal" type="Area2D" node_paths=PackedStringArray("popup")]
+collision_layer = 32
+collision_mask = 2
+script = ExtResource("1_k6fqv")
+popup = NodePath("ScorePopup")
+
+[node name="Hole" type="Sprite2D" parent="."]
+z_index = -1
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_aw6hc")
+
+[node name="Flag" type="AnimatedSprite2D" parent="."]
+unique_name_in_owner = true
+z_index = 1
+position = Vector2(32, -48)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_wrnbx")
+autoplay = "default"
+
+[node name="Dissolve" type="GPUParticles2D" parent="."]
+unique_name_in_owner = true
+z_index = 1
+position = Vector2(-16, -112)
+scale = Vector2(2, 2)
+emitting = false
+amount = 3072
+lifetime = 5.0
+one_shot = true
+explosiveness = 1.0
+draw_order = 2
+process_material = SubResource("ShaderMaterial_urc5c")
+
+[node name="DeadFlag" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+visible = false
+z_index = 1
+position = Vector2(32, -48)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_crot4")
+region_enabled = true
+region_rect = Rect2(0, 0, 384, 512)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_crot4")
+
+[node name="ScorePopup" parent="." node_paths=PackedStringArray("object") instance=ExtResource("6_yjpjx")]
+object = NodePath("..")
+preserve_obj = true
+
+[node name="sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_urc5c")
+bus = &"Sound"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

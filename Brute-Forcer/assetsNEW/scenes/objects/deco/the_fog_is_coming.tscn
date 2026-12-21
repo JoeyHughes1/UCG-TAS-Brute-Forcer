@@ -1,0 +1,59 @@
+[gd_scene load_steps=10 format=3 uid="uid://beylb5dnjvuk6"]
+
+[ext_resource type="Script" uid="uid://0l2uwm4xkdo" path="res://assetsNEW/scenes/objects/deco/the_fog_is_coming.gd" id="1_a5nds"]
+[ext_resource type="Shader" uid="uid://jmiqt241oafe" path="res://assetsNEW/graphics/shaders/the_fog_is_coming.gdshader" id="2_a5nds"]
+[ext_resource type="Shader" uid="uid://cqhtcl8bn0ky5" path="res://assetsNEW/graphics/shaders/raw_light.gdshader" id="3_y10qy"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_y10qy"]
+viewport_path = NodePath("MaskViewport")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_usu3y"]
+resource_local_to_scene = true
+shader = ExtResource("2_a5nds")
+shader_parameter/fog_mask = SubResource("ViewportTexture_y10qy")
+shader_parameter/mask_scale = 1.5
+shader_parameter/scroll_speed = Vector2(0.25, 0.1)
+
+[sub_resource type="Gradient" id="Gradient_y10qy"]
+colors = PackedColorArray(0.66, 0.66, 0.66, 0.168627, 0.0972, 0.17496, 0.27, 0.254902)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_qfapg"]
+seed = 801
+frequency = 0.004
+fractal_weighted_strength = 0.5
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_y10qy"]
+width = 1024
+height = 1024
+in_3d_space = true
+seamless = true
+seamless_blend_skirt = 1.0
+color_ramp = SubResource("Gradient_y10qy")
+noise = SubResource("FastNoiseLite_qfapg")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3cpv5"]
+shader = ExtResource("3_y10qy")
+
+[node name="Clouds" type="Sprite2D"]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_usu3y")
+texture = SubResource("NoiseTexture2D_y10qy")
+region_rect = Rect2(0, 0, 1024, 1024)
+script = ExtResource("1_a5nds")
+
+[node name="MaskViewport" type="SubViewport" parent="."]
+unique_name_in_owner = true
+canvas_item_default_texture_filter = 0
+size = Vector2i(1024, 1024)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="MaskViewport"]
+layer = 0
+
+[node name="Background" type="ColorRect" parent="MaskViewport/CanvasLayer"]
+material = SubResource("ShaderMaterial_3cpv5")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

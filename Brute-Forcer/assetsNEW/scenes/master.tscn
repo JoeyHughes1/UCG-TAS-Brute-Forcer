@@ -1,0 +1,1295 @@
+[gd_scene load_steps=116 format=3 uid="uid://blipbbly572f5"]
+
+[ext_resource type="Script" uid="uid://1g4ui1kd4pbv" path="res://assetsNEW/scenes/master.gd" id="1_1aldo"]
+[ext_resource type="PackedScene" uid="uid://dda0nihx14okl" path="res://assetsNEW/scenes/brute_forcer/brute_forcer.tscn" id="2_fly6o"]
+[ext_resource type="Texture2D" uid="uid://cd5v27phv6lcq" path="res://assetsNEW/graphics/HUD/hud_bg.png" id="6_1ww0t"]
+[ext_resource type="Texture2D" uid="uid://24tybug7sy4" path="res://assetsNEW/graphics/HUD/logo/logo_en.png" id="7_wt0r6"]
+[ext_resource type="Texture2D" uid="uid://di4jkvt166n5s" path="res://assetsNEW/graphics/HUD/hud_border.png" id="8_72yve"]
+[ext_resource type="Texture2D" uid="uid://dv4ayxbjeabfd" path="res://assetsNEW/graphics/HUD/skeleton.png" id="9_soggd"]
+[ext_resource type="Script" uid="uid://do1mwupe5uv6i" path="res://assetsNEW/scenes/skeleton.gd" id="10_6egqd"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="10_escqf"]
+[ext_resource type="AudioStream" uid="uid://bj846ieasfrq1" path="res://assetsNEW/music/musTitle.ogg" id="10_vqtrm"]
+[ext_resource type="AudioStream" uid="uid://llxccbeml7y4" path="res://assetsNEW/music/musW0.ogg" id="11_jvkwr"]
+[ext_resource type="AudioStream" uid="uid://1g41swigi4v" path="res://assetsNEW/sounds/menu/gift_open.ogg" id="12_6egqd"]
+[ext_resource type="AudioStream" uid="uid://qdys1unle2ea" path="res://assetsNEW/music/musW1.ogg" id="12_l7sko"]
+[ext_resource type="AudioStream" uid="uid://baqe62p1k8ywb" path="res://assetsNEW/music/musW2.ogg" id="13_t8sij"]
+[ext_resource type="AudioStream" uid="uid://dmp2fbgtt1q62" path="res://assetsNEW/music/musW3.ogg" id="14_vj38o"]
+[ext_resource type="AudioStream" uid="uid://haqn40jl1dxr" path="res://assetsNEW/music/musW4.ogg" id="25_3lh8a"]
+[ext_resource type="FontFile" uid="uid://b81yjagt2wxnx" path="res://assetsNEW/fonts/Omnes Pro Bold.otf" id="27_feoyr"]
+[ext_resource type="AudioStream" uid="uid://bvxyn3kxafybu" path="res://assetsNEW/sounds/gimmicks/secret_marcy.ogg" id="28_fe01r"]
+[ext_resource type="Texture2D" uid="uid://d0iq414ugvbpj" path="res://assetsNEW/graphics/HUD/secretfound.png" id="28_sxxmx"]
+[ext_resource type="AudioStream" uid="uid://j7xpb0ygo1nc" path="res://assetsNEW/sounds/game/secret_key.ogg" id="29_k71tx"]
+[ext_resource type="Texture2D" uid="uid://krvp2vvyclnt" path="res://assetsNEW/graphics/menu/menu_bg.png" id="29_ovjtt"]
+[ext_resource type="AudioStream" uid="uid://befudtgylgrio" path="res://assetsNEW/sounds/menu/select.ogg" id="30_ryk2q"]
+[ext_resource type="AudioStream" uid="uid://o1plluux4ivw" path="res://assetsNEW/sounds/menu/back.ogg" id="31_sxxmx"]
+[ext_resource type="AudioStream" uid="uid://clkyutvl5e4x4" path="res://assetsNEW/music/musWP.ogg" id="34_ekql5"]
+[ext_resource type="AudioStream" uid="uid://eetpw6i8ng88" path="res://assetsNEW/music/musWall.ogg" id="35_8ghc7"]
+[ext_resource type="AudioStream" uid="uid://cygomthbnvgi0" path="res://assetsNEW/music/musPeace.ogg" id="36_25ogw"]
+[ext_resource type="AudioStream" uid="uid://qeq0ll67gpgv" path="res://assetsNEW/music/musBoss.ogg" id="36_piiuc"]
+[ext_resource type="AudioStream" uid="uid://drb3uomw4pnte" path="res://assetsNEW/music/musEndless.ogg" id="44_axy3x"]
+[ext_resource type="AudioStream" uid="uid://cyt3q2n01cqwp" path="res://assetsNEW/music/musEndlessDemon.ogg" id="45_ave85"]
+[ext_resource type="PackedScene" uid="uid://bvlpke0olx3e1" path="res://assetsNEW/scenes/HUD/unlock_present.tscn" id="47_rsrv0"]
+[ext_resource type="AudioStream" uid="uid://h48ju2g2nnmw" path="res://assetsNEW/sounds/menu/gift_move.ogg" id="50_e3r54"]
+[ext_resource type="AudioStream" uid="uid://baslppm72d1dx" path="res://assetsNEW/music/musEndlessRad.ogg" id="55_f04tg"]
+[ext_resource type="AudioStream" uid="uid://5c37wudarr2a" path="res://assetsNEW/music/musOops.ogg" id="58_hwlr7"]
+[ext_resource type="AudioStream" uid="uid://d0pdpvf1ajgaj" path="res://assetsNEW/music/musCustomResults.ogg" id="59_8jo0e"]
+[ext_resource type="AudioStream" uid="uid://b2g1afwnpdcfx" path="res://assetsNEW/music/musEndlessTitle.ogg" id="66_54tgi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qfpo4"]
+atlas = ExtResource("28_sxxmx")
+region = Rect2(0, 0, 512, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v17kk"]
+atlas = ExtResource("28_sxxmx")
+region = Rect2(512, 0, 512, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ryk2q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qfpo4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v17kk")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="Animation" id="Animation_k71tx"]
+resource_name = "Anim"
+length = 3.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3, 3.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sound:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0333333),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_fe01r"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sound:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_fly6o"]
+resource_name = "fake"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sound:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fe01r"]
+_data = {
+&"Anim": SubResource("Animation_k71tx"),
+&"RESET": SubResource("Animation_fe01r"),
+&"fake": SubResource("Animation_fly6o")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6egqd"]
+atlas = ExtResource("9_soggd")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dddv3"]
+atlas = ExtResource("9_soggd")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ryk2q"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sxxmx"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k71tx"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2048, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe01r"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2560, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fly6o"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3072, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_piiuc"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3584, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_25ogw"]
+atlas = ExtResource("9_soggd")
+region = Rect2(4096, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_klbup"]
+atlas = ExtResource("9_soggd")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gidth"]
+atlas = ExtResource("9_soggd")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ksiuo"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_feoyr"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wwprr"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2048, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pubcq"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2560, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axy3x"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3072, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ave85"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3584, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ycaup"]
+atlas = ExtResource("9_soggd")
+region = Rect2(4096, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ovjtt"]
+atlas = ExtResource("9_soggd")
+region = Rect2(0, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4rboa"]
+atlas = ExtResource("9_soggd")
+region = Rect2(512, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slsuf"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1024, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w8ofy"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1536, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5jiae"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2048, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5dt1c"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2560, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fj0j7"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3072, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mhwq3"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3584, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f04tg"]
+atlas = ExtResource("9_soggd")
+region = Rect2(4096, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lofxf"]
+atlas = ExtResource("9_soggd")
+region = Rect2(0, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bwwi2"]
+atlas = ExtResource("9_soggd")
+region = Rect2(512, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hwlr7"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1024, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8jo0e"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1536, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ughlv"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2048, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ka17r"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2560, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rsrv0"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3072, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkkn3"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3584, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uy4tw"]
+atlas = ExtResource("9_soggd")
+region = Rect2(4096, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3r54"]
+atlas = ExtResource("9_soggd")
+region = Rect2(0, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_54tgi"]
+atlas = ExtResource("9_soggd")
+region = Rect2(512, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3cibk"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1024, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r2l6a"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1536, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_am8aq"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2048, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hkg11"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2560, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ldceg"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3072, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bfrgd"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3584, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gapis"]
+atlas = ExtResource("9_soggd")
+region = Rect2(4096, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wy2wl"]
+atlas = ExtResource("9_soggd")
+region = Rect2(0, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ue0u"]
+atlas = ExtResource("9_soggd")
+region = Rect2(512, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2qpa7"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1024, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_40mnb"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1536, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1s8wf"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2048, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_anmye"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2560, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8uun"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3072, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r83jy"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3584, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5iyub"]
+atlas = ExtResource("9_soggd")
+region = Rect2(4096, 2560, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xs7rs"]
+atlas = ExtResource("9_soggd")
+region = Rect2(0, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5rrgb"]
+atlas = ExtResource("9_soggd")
+region = Rect2(512, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nk43h"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1024, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bcjsq"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1536, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_altmp"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2048, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dn6tg"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2560, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gq3ke"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3072, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejy6"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3584, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ss3yr"]
+atlas = ExtResource("9_soggd")
+region = Rect2(4096, 3072, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnrbn"]
+atlas = ExtResource("9_soggd")
+region = Rect2(0, 3584, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oqyis"]
+atlas = ExtResource("9_soggd")
+region = Rect2(512, 3584, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awy8k"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1024, 3584, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7n7md"]
+atlas = ExtResource("9_soggd")
+region = Rect2(1536, 3584, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_no0ur"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2048, 3584, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_td6bj"]
+atlas = ExtResource("9_soggd")
+region = Rect2(2560, 3584, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yc56h"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3072, 3584, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bn3m4"]
+atlas = ExtResource("9_soggd")
+region = Rect2(3584, 3584, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76ct6"]
+atlas = ExtResource("9_soggd")
+region = Rect2(4096, 3584, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qfpo4"]
+animations = [{
+"frames": [],
+"loop": false,
+"name": &"follow naming convention skeletonX.",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6egqd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dddv3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ryk2q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sxxmx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k71tx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe01r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fly6o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_piiuc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_25ogw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_klbup")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gidth")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ksiuo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_feoyr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wwprr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pubcq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axy3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ave85")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ycaup")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ovjtt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4rboa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slsuf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w8ofy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5jiae")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5dt1c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fj0j7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mhwq3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f04tg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lofxf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bwwi2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hwlr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8jo0e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ughlv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ka17r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rsrv0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nkkn3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uy4tw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3r54")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_54tgi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3cibk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r2l6a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_am8aq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hkg11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ldceg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bfrgd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gapis")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wy2wl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ue0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2qpa7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_40mnb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1s8wf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_anmye")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8uun")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r83jy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5iyub")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xs7rs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5rrgb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nk43h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bcjsq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_altmp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dn6tg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gq3ke")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejy6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ss3yr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnrbn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oqyis")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awy8k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7n7md")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_no0ur")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_td6bj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yc56h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bn3m4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_76ct6")
+}],
+"loop": false,
+"name": &"skeleton1",
+"speed": 5.0
+}]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_ryk2q"]
+random_pitch = 1.2
+streams_count = 1
+stream_0/stream = ExtResource("31_sxxmx")
+
+[node name="Master" type="Node2D" node_paths=PackedStringArray("songs", "_menu_select", "_menu_back")]
+script = ExtResource("1_1aldo")
+game_scene_paths = Array[String](["res://assetsNEW/scenes/game/menus/pregame/game_loader.tscn", "res://assetsNEW/scenes/game/menus/title_screen.tscn", "res://assetsNEW/scenes/game/menus/main_menu.tscn", "res://assetsNEW/scenes/game/menus/game_menu.tscn", "res://assetsNEW/scenes/game/menus/pthru/pthru_select.tscn", "res://assetsNEW/scenes/game/menus/pthru/level_select.tscn", "res://assetsNEW/scenes/game/menus/game/pthru.tscn", "res://assetsNEW/scenes/HUD/pause_menu.tscn", "res://assetsNEW/scenes/game/menus/game/world_results.tscn", "res://assetsNEW/scenes/game/menus/settings_menu.tscn", "", "res://assetsNEW/scenes/game/menus/extras_menu.tscn", "res://assetsNEW/scenes/game/menus/extras/credits.tscn", "res://assetsNEW/scenes/game/menus/extras/costume_house.tscn", "res://assetsNEW/scenes/game/menus/exit_game.tscn", "res://assetsNEW/scenes/game/menus/confirm.tscn", "res://assetsNEW/scenes/game/menus/pthru/pthru_make.tscn", "", "res://assetsNEW/scenes/game/menus/minigame_menu.tscn", "uid://imbguxmhw1qp", "res://assetsNEW/scenes/game/menus/extras/mystery_phone.tscn", "", "res://assetsNEW/scenes/game/minigames/bartbash/bort_bash.tscn", "res://assetsNEW/scenes/game/minigames/meowl/meowl_game.tscn", "res://assetsNEW/graphics/menu/results/ending.tscn", "res://assetsNEW/scenes/game/menus/game/attract_demo.tscn", "res://assetsNEW/scenes/game/menus/editor_menu.tscn", "res://assetsNEW/scenes/game/menus/leveleditor/editor_player.tscn", "res://assetsNEW/scenes/game/menus/leveleditor/fullEditorUi.tscn", "res://assetsNEW/scenes/game/menus/endless_title.tscn", "res://assetsNEW/scenes/game/menus/game/endless.tscn", "res://assetsNEW/scenes/game/menus/game/endless_lose.tscn", "", "res://assetsNEW/scenes/game/menus/game/final_results.tscn", "res://assetsNEW/scenes/game/menus/extras/mods_menu.tscn", "res://assetsNEW/scenes/HUD/pause_minigame.tscn", "res://assetsNEW/scenes/game/menus/pregame/start_cracktro.tscn", "res://assetsNEW/scenes/game/menus/game/custom_pthru.tscn", "res://assetsNEW/scenes/game/menus/leveleditor/editor_end_screen.tscn", "res://assetsNEW/scenes/game/menus/debug/testing_win_viewer.tscn", "", "", "uid://cgf8okg7b4lfi", "uid://kt64m82kg8g7", "uid://dc8m0nhjc8kcj", "uid://dfwu4i1407mye"])
+songs = [NodePath("Music/Title"), NodePath("Music/Menu"), NodePath("Music/W0"), NodePath("Music/W1"), NodePath("Music/W2"), NodePath("Music/W3"), NodePath("Music/W4"), NodePath("Music/WP"), NodePath("Music/Wall"), NodePath("Music/Peace"), NodePath("Music/Boss"), NodePath("Music/Endless"), NodePath("Music/EndlessDemon"), NodePath("Music/RadicalDemon"), NodePath("Music/CustomSong"), NodePath("Music/CustomResults"), NodePath("Music/EndlessTitle"), NodePath("Music/SecretMarcy")]
+mod_icons_dir = "res://assetsNEW/graphics/HUD/modifiers"
+prism_count_unlocks = Dictionary[StringName, int]({
+&"costume_arleling": 500,
+&"costume_bingus": 150,
+&"costume_chen": 400,
+&"costume_king": 565,
+&"costume_minnie": 200,
+&"costume_pig": 375,
+&"costume_ploobie": 325,
+&"costume_robert": 250,
+&"costume_rudy": 300,
+&"costume_swag": 450,
+&"costume_true": 525,
+&"costume_wires": 100
+})
+_menu_select = NodePath("MenuSelect")
+_menu_back = NodePath("MenuBack")
+
+[node name="JoeysTasTools" parent="." instance=ExtResource("2_fly6o")]
+unique_name_in_owner = true
+
+[node name="BG" type="CanvasLayer" parent="."]
+layer = -128
+
+[node name="BG" type="Node2D" parent="BG"]
+position = Vector2(256, 0)
+
+[node name="Parallax2D" type="Parallax2D" parent="BG/BG"]
+repeat_size = Vector2(600, 600)
+autoscroll = Vector2(-10, -5)
+repeat_times = 4
+
+[node name="Polygon2D" type="Polygon2D" parent="BG/BG/Parallax2D"]
+texture_repeat = 2
+texture = ExtResource("29_ovjtt")
+polygon = PackedVector2Array(0, 0, 0, 600, 600, 600, 600, 0)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="Bg" type="Sprite2D" parent="HUD"]
+position = Vector2(128, 256)
+texture = ExtResource("6_1ww0t")
+
+[node name="GameTitle" type="Sprite2D" parent="HUD"]
+position = Vector2(124, 64)
+scale = Vector2(0.714697, 0.739884)
+texture = ExtResource("7_wt0r6")
+
+[node name="DeleteThisAfter" type="Label" parent="HUD"]
+visible = false
+offset_top = 56.0
+offset_right = 104.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_fonts/font = ExtResource("27_feoyr")
+theme_override_font_sizes/font_size = 60
+text = "PIG"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Bar" type="Sprite2D" parent="HUD"]
+position = Vector2(252, 256)
+scale = Vector2(0.999999, 64)
+texture = ExtResource("8_72yve")
+
+[node name="Thinker" type="Sprite2D" parent="HUD"]
+position = Vector2(204, 468)
+scale = Vector2(0.171875, 0.171875)
+texture = ExtResource("10_escqf")
+
+[node name="HUDMods" type="CanvasLayer" parent="."]
+layer = 8
+
+[node name="Darkener" type="ColorRect" parent="HUDMods"]
+visible = false
+custom_minimum_size = Vector2(512, 512)
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = -256.0
+offset_bottom = 256.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.901961)
+
+[node name="ModIcons" type="GridContainer" parent="HUDMods"]
+custom_minimum_size = Vector2(248, 0)
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 252.0
+offset_bottom = 4.0
+columns = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="UnlockPresents" type="Node2D" parent="HUDMods"]
+position = Vector2(227, 128)
+
+[node name="PresentSlot0" type="Node2D" parent="HUDMods/UnlockPresents"]
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot0" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot1" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-25.6, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot1" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot2" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-51.2, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot2" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot3" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-76.8, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot3" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot4" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-102.4, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot4" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot5" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-128, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot5" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot6" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-153.6, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot6" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot7" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-179.2, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot7" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot8" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-204.8, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot8" instance=ExtResource("47_rsrv0")]
+visible = false
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot9" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot9" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot10" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot10" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot11" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot11" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot12" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot12" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot13" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot13" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot14" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot14" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot15" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot15" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot16" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot16" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot17" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot17" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot18" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot18" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot19" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot19" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot20" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot20" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot21" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot21" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot22" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot22" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot23" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot23" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot24" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot24" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot25" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot25" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot26" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot26" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot27" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot27" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot28" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot28" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot29" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot29" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot30" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot30" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot31" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot31" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot32" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot32" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot33" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot33" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot34" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot34" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot35" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot35" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot36" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot36" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot37" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot37" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot38" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot38" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot39" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot39" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot40" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot40" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot41" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot41" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot42" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot42" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot43" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot43" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot44" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot44" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot45" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot45" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot46" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot46" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot47" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot47" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot48" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot48" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot49" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot49" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot50" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot50" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot51" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot51" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot52" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot52" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot53" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot53" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot54" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot54" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot55" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot55" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot56" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot56" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot57" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot57" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot58" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot58" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot59" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot59" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="PresentSlot60" type="Node2D" parent="HUDMods/UnlockPresents"]
+position = Vector2(-256, 0)
+
+[node name="UnlockPresent" parent="HUDMods/UnlockPresents/PresentSlot60" instance=ExtResource("47_rsrv0")]
+scale = Vector2(0.2, 0.2)
+
+[node name="InputEater" type="Control" parent="HUDMods"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 2
+mouse_force_pass_scroll_events = false
+
+[node name="sfxPresentGet" type="AudioStreamPlayer" parent="HUDMods"]
+stream = ExtResource("12_6egqd")
+volume_db = 2.0
+max_polyphony = 4
+bus = &"Sound"
+
+[node name="sfxPresentFly" type="AudioStreamPlayer" parent="HUDMods"]
+stream = ExtResource("50_e3r54")
+bus = &"Sound"
+
+[node name="Music" type="Node" parent="."]
+
+[node name="Title" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("10_vqtrm")
+bus = &"Music"
+
+[node name="Menu" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("10_vqtrm")
+bus = &"Music"
+
+[node name="W0" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("11_jvkwr")
+bus = &"Music"
+
+[node name="W1" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("12_l7sko")
+bus = &"Music"
+
+[node name="W2" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("13_t8sij")
+bus = &"Music"
+
+[node name="W3" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("14_vj38o")
+bus = &"Music"
+
+[node name="W4" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("25_3lh8a")
+bus = &"Music"
+
+[node name="WP" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("34_ekql5")
+bus = &"Music"
+
+[node name="Wall" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("35_8ghc7")
+bus = &"Music"
+
+[node name="Peace" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("36_25ogw")
+bus = &"Music"
+
+[node name="Boss" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("36_piiuc")
+bus = &"Music"
+
+[node name="Endless" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("44_axy3x")
+bus = &"Music"
+
+[node name="EndlessDemon" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("45_ave85")
+bus = &"Music"
+
+[node name="RadicalDemon" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("55_f04tg")
+bus = &"Music"
+
+[node name="CustomSong" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("58_hwlr7")
+bus = &"Music"
+parameters/looping = true
+
+[node name="CustomResults" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("59_8jo0e")
+bus = &"Music"
+parameters/looping = true
+
+[node name="EndlessTitle" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("66_54tgi")
+bus = &"Music"
+parameters/looping = true
+
+[node name="SecretMarcy" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("28_fe01r")
+bus = &"Music"
+parameters/looping = true
+
+[node name="SecretKeyAnim" type="CanvasLayer" parent="."]
+layer = 127
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="SecretKeyAnim"]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(512, 256)
+sprite_frames = SubResource("SpriteFrames_ryk2q")
+autoplay = "default"
+
+[node name="sound" type="AudioStreamPlayer" parent="SecretKeyAnim"]
+stream = ExtResource("29_k71tx")
+volume_db = 4.0
+bus = &"Sound"
+
+[node name="Anim" type="AnimationPlayer" parent="SecretKeyAnim"]
+libraries = {
+&"": SubResource("AnimationLibrary_fe01r")
+}
+
+[node name="skeleton" type="CanvasLayer" parent="."]
+layer = 128
+
+[node name="skeleton" type="AnimatedSprite2D" parent="skeleton"]
+position = Vector2(512, 256)
+sprite_frames = SubResource("SpriteFrames_qfpo4")
+animation = &"skeleton1"
+autoplay = "follow naming convention skeletonX."
+speed_scale = 12.0
+script = ExtResource("10_6egqd")
+probability = 1000000
+
+[node name="MenuSelect" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("30_ryk2q")
+volume_db = -2.0
+pitch_scale = 0.8
+max_polyphony = 4
+bus = &"Sound"
+
+[node name="MenuBack" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_ryk2q")
+pitch_scale = 0.9
+max_polyphony = 4
+bus = &"Sound"
+
+[connection signal="gui_input" from="HUDMods/InputEater" to="." method="_on_input_eater_gui_input"]

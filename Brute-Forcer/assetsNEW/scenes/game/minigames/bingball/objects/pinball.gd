@@ -1,0 +1,2 @@
+class_name BBPinball
+extends RigidBody3D

@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cq0euouvk44j2"]
+
+[ext_resource type="Script" uid="uid://cd486uiwwiuhp" path="res://assetsNEW/scenes/menu_objects/buttons/ps_mode_button.gd" id="1_citfq"]
+[ext_resource type="Texture2D" uid="uid://dijktr6l3cp5m" path="res://assetsNEW/graphics/menu/file_mode.png" id="2_demd2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_citfq"]
+size = Vector2(96, 128)
+
+[node name="PSModeButton" type="Area2D" node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_citfq")
+sprite = NodePath("Sprite2D")
+metadata/_custom_type_script = "uid://fro1kmpw13po"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_demd2")
+hframes = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_citfq")

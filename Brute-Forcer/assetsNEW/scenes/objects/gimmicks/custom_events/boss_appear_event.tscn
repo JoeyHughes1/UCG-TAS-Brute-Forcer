@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://c6c70ranjwkn4"]
+
+[ext_resource type="Script" uid="uid://dapbjxo5he07s" path="res://assetsNEW/scenes/objects/gimmicks/custom_events/boss_appear_event.gd" id="1_rv8hq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rv8hq"]
+radius = 8.0
+
+[node name="BossAppearEvent" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_rv8hq")
+metadata/_custom_type_script = "uid://b406fkhoqcy1a"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_rv8hq")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

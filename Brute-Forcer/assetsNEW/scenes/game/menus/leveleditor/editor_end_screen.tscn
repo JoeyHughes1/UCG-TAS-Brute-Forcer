@@ -1,0 +1,113 @@
+[gd_scene load_steps=12 format=3 uid="uid://wmmoclerfimr"]
+
+[ext_resource type="Shader" uid="uid://dmbrwrubpjdp0" path="res://assetsNEW/graphics/shaders/earthbound.gdshader" id="1_sm51f"]
+[ext_resource type="Script" uid="uid://bhdta2p8qe3jd" path="res://assetsNEW/scenes/game/menus/leveleditor/editor_end_screen.gd" id="1_xka5d"]
+[ext_resource type="Texture2D" uid="uid://b4nmedbwwn4vx" path="res://assetsNEW/graphics/stage/deco/W3/arcadefloor.png" id="2_xka5d"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="3_tr041"]
+[ext_resource type="FontFile" uid="uid://bel3uqkt55264" path="res://assetsNEW/fonts/yoshisst.ttf" id="4_premr"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="5_fvrks"]
+[ext_resource type="FontFile" uid="uid://b81yjagt2wxnx" path="res://assetsNEW/fonts/Omnes Pro Bold.otf" id="5_tr041"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="6_5by3y"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_juer3"]
+shader = ExtResource("1_sm51f")
+shader_parameter/snes_transparency = false
+shader_parameter/gba_transparency = true
+shader_parameter/horizontal_scan_line = false
+shader_parameter/vertical_scan_line = false
+shader_parameter/enable_palette_cycling = false
+shader_parameter/sprite_scroll_direction = Vector2(0, 0)
+shader_parameter/sprite_scroll_speed = 0.01
+shader_parameter/gba_transparency_scroll_direction = Vector2(0, 0)
+shader_parameter/gba_transparency_scroll_speed = 0.01
+shader_parameter/gba_transparency_value = 0.5
+shader_parameter/horizontal_wave_amplitude = 0.1
+shader_parameter/horizontal_wave_frequency = 2.0
+shader_parameter/horizontal_wave_speed = 0.06
+shader_parameter/vertical_wave_amplitude = 2.0
+shader_parameter/vertical_wave_frequency = 0.01
+shader_parameter/vertical_wave_speed = 1.0
+shader_parameter/horizontal_deform_amplitude = 1.0
+shader_parameter/horizontal_deform_frequency = 0.0
+shader_parameter/horizontal_deform_speed = 1.0
+shader_parameter/vertical_deform_amplitude = 0.0
+shader_parameter/vertical_deform_frequency = 0.0
+shader_parameter/vertical_deform_speed = 1.0
+shader_parameter/width = 0.0
+shader_parameter/height = 0.0
+shader_parameter/palette_cycling_speed = 0.1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vtpjj"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_noqxs"]
+font = ExtResource("5_fvrks")
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="editorEndScreen" type="Node2D"]
+script = ExtResource("1_xka5d")
+music = 15
+
+[node name="TextureRect" type="TextureRect" parent="."]
+material = SubResource("ShaderMaterial_juer3")
+offset_left = 256.0
+offset_right = 1280.0
+offset_bottom = 1024.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_xka5d")
+stretch_mode = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="TextureRect"]
+modulate = Color(1, 1, 1, 0.779)
+material = SubResource("ShaderMaterial_vtpjj")
+position = Vector2(512, 512)
+scale = Vector2(2, 2)
+texture = ExtResource("3_tr041")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 272.0
+offset_top = 168.0
+offset_right = 752.0
+offset_bottom = 203.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("5_tr041")
+theme_override_font_sizes/font_size = 24
+text = "GAME_CustomEndError"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 264.0
+offset_top = 208.0
+offset_right = 760.0
+offset_bottom = 309.0
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_premr")
+theme_override_font_sizes/font_size = 24
+text = "GAME_CustomSkips
+GAME_CustomStrokes
+GAME_CustomScore
+GAME_CustomTime"
+label_settings = SubResource("LabelSettings_noqxs")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ReferenceRect" type="ReferenceRect" parent="."]
+offset_left = 256.0
+offset_right = 768.0
+offset_bottom = 512.0
+border_width = 4.0
+metadata/_edit_lock_ = true
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("6_5by3y")]
+offset_left = 264.0
+offset_top = 520.0
+offset_right = 328.0
+offset_bottom = 552.0
+parent = NodePath("..")
+GO_TO = 27

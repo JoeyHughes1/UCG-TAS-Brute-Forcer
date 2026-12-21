@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://dylr0owhtldao"]
+
+[ext_resource type="Shader" uid="uid://b2n16udeochf2" path="res://assetsNEW/graphics/minigames/meowl/meowl_trans.gdshader" id="1_gnkhn"]
+
+[resource]
+shader = ExtResource("1_gnkhn")
+shader_parameter/light = 0.0

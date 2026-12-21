@@ -1,0 +1,2005 @@
+[gd_scene load_steps=59 format=3 uid="uid://denvhvkuckadw"]
+
+[ext_resource type="Script" uid="uid://hiisw8vx3dqb" path="res://assetsNEW/scenes/objects/gimmicks/coaster_3d_bg.gd" id="1_6x554"]
+[ext_resource type="ArrayMesh" uid="uid://tymplcgtw8kt" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg/chuckle_hills.res" id="2_6x554"]
+[ext_resource type="Material" uid="uid://dk58usn4slfwm" path="res://assetsNEW/graphics/materials/coaster_grass.material" id="3_gbvfi"]
+[ext_resource type="Texture2D" uid="uid://dddo4w4t5gpah" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_pole.png" id="4_1lork"]
+[ext_resource type="PackedScene" uid="uid://8vmj7c5cqn7n" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg/power_line_painted.tscn" id="5_6x554"]
+[ext_resource type="Texture2D" uid="uid://w13jpqkks0we" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_ferris.png" id="5_jcchp"]
+[ext_resource type="Script" uid="uid://7b32t31wdxxv" path="res://assetsNEW/scenes/objects/gimmicks/doom_rotation.gd" id="6_er6f7"]
+[ext_resource type="Texture2D" uid="uid://do7hlw7a720ws" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_ferrisshine.png" id="7_ko50v"]
+[ext_resource type="Texture2D" uid="uid://dhl4hwp0a1x82" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_ferriscar.png" id="8_4l8cf"]
+[ext_resource type="Texture2D" uid="uid://3b3r7cb5ykp" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_ferrisspokes.png" id="8_jcchp"]
+[ext_resource type="Texture2D" uid="uid://irwhb0orslx5" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_jawbreaker.png" id="9_i0qte"]
+[ext_resource type="Texture2D" uid="uid://bn0n3fnmsvwj" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_goal.png" id="11_er6f7"]
+[ext_resource type="Texture2D" uid="uid://ds2iynppv0ekb" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_dogfence.png" id="12_i0qte"]
+[ext_resource type="Texture2D" uid="uid://mot2juxpr0qc" path="res://assetsNEW/graphics/player/costume_dog.png" id="13_gbvfi"]
+[ext_resource type="Material" uid="uid://cvhh364de8sik" path="res://assetsNEW/graphics/materials/coaster_snow.material" id="14_gbvfi"]
+[ext_resource type="Material" uid="uid://brlvcdwnwumg7" path="res://assetsNEW/graphics/materials/coaster_pipe_green.material" id="14_h6mj8"]
+[ext_resource type="Material" uid="uid://dd8smqkp50dkl" path="res://assetsNEW/graphics/materials/coaster_pipe_pink.material" id="15_averq"]
+[ext_resource type="Material" uid="uid://u12cra4wxfff" path="res://assetsNEW/graphics/materials/coaster_grass_fade.material" id="15_vraqm"]
+[ext_resource type="Texture2D" uid="uid://bfxtm3l7kad26" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_carousel.png" id="16_2xxil"]
+[ext_resource type="Texture2D" uid="uid://bu0ra4xl5a6ab" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_chuckles.png" id="17_4c1r4"]
+[ext_resource type="Texture2D" uid="uid://imp0hsmhk7pp" path="res://assetsNEW/graphics/stage/deco/W0/terry.png" id="17_ko50v"]
+[ext_resource type="Script" uid="uid://wkek6l4iu52m" path="res://assetsNEW/scenes/objects/deco/coaster_bg_chuckle.gd" id="18_1tjjv"]
+[ext_resource type="Texture2D" uid="uid://3jb5upv76slv" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_shoppingcart.png" id="19_c2sfk"]
+[ext_resource type="Material" uid="uid://ddax6aj6d6xyk" path="res://assetsNEW/graphics/materials/coaster_frontier_wall.material" id="19_h6mj8"]
+[ext_resource type="Material" uid="uid://cm5nchny2sln3" path="res://assetsNEW/graphics/materials/universal_pitch_black.material" id="20_2xxil"]
+[ext_resource type="Texture2D" uid="uid://bn02fmsu4cqoo" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_mart.png" id="20_5qyno"]
+[ext_resource type="Material" uid="uid://cnhtwntxqcxd0" path="res://assetsNEW/graphics/materials/coaster_frontier_fence.material" id="20_averq"]
+[ext_resource type="Texture2D" uid="uid://bvam4n0aoy7sk" path="res://assetsNEW/graphics/minigames/bingball/slide_door.png" id="21_6stmy"]
+[ext_resource type="Material" uid="uid://cn1mbypevh5uc" path="res://assetsNEW/graphics/materials/coaster_frontier_building.material" id="22_averq"]
+[ext_resource type="Material" uid="uid://conujd2tkr2v1" path="res://assetsNEW/graphics/materials/coaster_chrome.material" id="23_yq0xf"]
+[ext_resource type="Texture2D" uid="uid://csj1e281chl6v" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_illusioneye.png" id="24_hkyfd"]
+[ext_resource type="Texture2D" uid="uid://dulxqrehdhhi2" path="res://assetsNEW/graphics/stage/deco/W3/coaster_poster_5alt.png" id="28_sekpd"]
+[ext_resource type="Texture2D" uid="uid://py2t1tw2dtbu" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg/no_canny_allowed.png" id="29_ocguy"]
+[ext_resource type="Texture2D" uid="uid://dsamwcspqafs1" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg/free_game_graffiti.png" id="29_rp13l"]
+[ext_resource type="Texture2D" uid="uid://dhq5iiu2b6ce6" path="res://assetsNEW/graphics/stage/deco/W3/coaster_bg_billboard.png" id="32_yq0xf"]
+
+[sub_resource type="Animation" id="Animation_62i27"]
+resource_name = "BecomeUncanny"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Deco/WorldEnvironment:environment:sky:sky_material:ground_horizon_color")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 0.533333, 0.564706, 1), Color(0.565495, 0.159992, 0.116642, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Deco/WorldEnvironment:environment:sky:sky_material:sky_horizon_color")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 0.533333, 0.564706, 1), Color(0.565495, 0.159992, 0.116642, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Deco/WorldEnvironment:environment:sky:sky_material:sky_top_color")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.709804, 0.592157, 0.886275, 1), Color(0.161796, 0.191379, 0.338472, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Deco/WorldEnvironment:environment:sky:sky_material:ground_bottom_color")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 0.533333, 0.564706, 1), Color(0.565495, 0.159992, 0.116642, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Deco/WorldEnvironment:environment:fog_light_energy")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+
+[sub_resource type="Animation" id="Animation_6x554"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Deco/WorldEnvironment:environment:sky:sky_material:ground_horizon_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0.533333, 0.564706, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Deco/WorldEnvironment:environment:sky:sky_material:sky_horizon_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0.533333, 0.564706, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Deco/WorldEnvironment:environment:sky:sky_material:sky_top_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.709804, 0.592157, 0.886275, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Deco/WorldEnvironment:environment:sky:sky_material:ground_bottom_color")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0.533333, 0.564706, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Deco/WorldEnvironment:environment:fog_light_energy")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4a6ln"]
+_data = {
+&"BecomeUncanny": SubResource("Animation_62i27"),
+&"RESET": SubResource("Animation_6x554")
+}
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6x554"]
+resource_local_to_scene = true
+sky_top_color = Color(0.709804, 0.592157, 0.886275, 1)
+sky_horizon_color = Color(1, 0.533333, 0.564706, 1)
+sky_curve = 0.2
+ground_bottom_color = Color(1, 0.533333, 0.564706, 1)
+ground_horizon_color = Color(1, 0.533333, 0.564706, 1)
+sun_angle_max = 10.0
+sun_curve = 1.03326
+
+[sub_resource type="Sky" id="Sky_i0qte"]
+resource_local_to_scene = true
+sky_material = SubResource("ProceduralSkyMaterial_6x554")
+process_mode = 3
+radiance_size = 0
+
+[sub_resource type="Environment" id="Environment_xlcxj"]
+resource_local_to_scene = true
+background_mode = 2
+sky = SubResource("Sky_i0qte")
+fog_enabled = true
+fog_light_color = Color(0.0993958, 0.0101161, 0.00591369, 1)
+fog_light_energy = 0.0
+fog_density = 0.0025
+fog_sky_affect = 0.0
+
+[sub_resource type="Animation" id="Animation_vraqm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cars:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gbvfi"]
+resource_name = "spin"
+length = 8.0
+loop_mode = 1
+step = 1.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cars:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, -6.28319)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_h6mj8"]
+_data = {
+&"RESET": SubResource("Animation_vraqm"),
+&"spin": SubResource("Animation_gbvfi")
+}
+
+[sub_resource type="SphereMesh" id="SphereMesh_i0qte"]
+radial_segments = 4
+rings = 2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vraqm"]
+top_radius = 0.25
+bottom_radius = 0.25
+height = 1.0
+radial_segments = 4
+rings = 0
+cap_top = false
+cap_bottom = false
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_crc34"]
+atlas = ExtResource("16_2xxil")
+region = Rect2(0, 0, 96, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4c1r4"]
+atlas = ExtResource("16_2xxil")
+region = Rect2(96, 0, 96, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1tjjv"]
+atlas = ExtResource("16_2xxil")
+region = Rect2(192, 0, 96, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2sfk"]
+atlas = ExtResource("16_2xxil")
+region = Rect2(288, 0, 96, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qyno"]
+atlas = ExtResource("16_2xxil")
+region = Rect2(384, 0, 96, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2ofn"]
+atlas = ExtResource("16_2xxil")
+region = Rect2(480, 0, 96, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6stmy"]
+atlas = ExtResource("16_2xxil")
+region = Rect2(576, 0, 96, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yq0xf"]
+atlas = ExtResource("16_2xxil")
+region = Rect2(672, 0, 96, 85)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hkyfd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_crc34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4c1r4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1tjjv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c2sfk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qyno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c2ofn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6stmy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yq0xf")
+}],
+"loop": true,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_6x554"]
+lightmap_size_hint = Vector2i(1002, 1002)
+material = ExtResource("3_gbvfi")
+add_uv2 = true
+size = Vector2(200, 200)
+
+[sub_resource type="Curve3D" id="Curve3D_4a6ln"]
+closed = true
+_data = {
+"points": PackedVector3Array(-28.1999, 0.145813, -0.627708, 28.1999, -0.145813, 0.627708, -0.462389, 0, 89.0461, -17.3515, -0.186859, 22.2005, 17.3515, 0.186859, -22.2005, 64.8098, 0, 64.6615, -0.352669, -1.29683, 31.882, 0.352669, 1.29683, -31.882, 90.1157, 0, 1.46352, 21.0291, 0.477276, 23.2773, -21.0291, -0.477276, -23.2773, 62.6143, 0, -65.1772, 27.483, -0.0536346, -0.672745, -27.483, 0.0536346, 0.672745, -0.549715, 0, -94.3322, 14.357, 0.111774, -15.9293, -14.357, -0.111774, 15.9293, -68.7758, 0.135147, -64.6998, -0.730171, 1.71187, -25.0167, 0.730171, -1.71187, 25.0167, -92.6175, 0, -0.500215, -16.8274, 0.254448, -20.6696, 16.8274, -0.254448, 20.6696, -66.6398, 0, 60.9639),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 8
+
+[sub_resource type="Curve3D" id="Curve3D_62i27"]
+_data = {
+"points": PackedVector3Array(-28.1999, 0.145813, -0.627708, 28.1999, -0.145813, 0.627708, -0.457221, 0.999987, 89.0462, -17.3515, -0.186859, 22.2005, 17.3515, 0.186859, -22.2005, 64.8098, 0, 64.6615, -0.352669, -1.29683, 31.882, 0.352669, 1.29683, -31.882, 90.1157, 0, 1.46352, 21.0291, 0.477276, 23.2773, -21.0291, -0.477276, -23.2773, 62.6143, 0, -65.1772, 27.483, -0.0536346, -0.672745, -27.483, 0.0536346, 0.672745, -0.549715, 0, -94.3322, 14.357, 0.111774, -15.9293, -14.357, -0.111774, 15.9293, -68.7758, 0.135147, -64.6998, -0.730171, 1.71187, -25.0167, 0.730171, -1.71187, 25.0167, -92.6175, 0, -0.500215, -16.8274, 0.254448, -20.6696, 16.8274, -0.254448, 20.6696, -66.6398, 0, 60.9639, -28.2, 0.146, -0.628, 18.086, 0, 0, -0.462, 0, 89.046, -17.5626, 0, -15.3856, 17.5626, 0, 15.3856, 63.1727, 0, 112.469, -11.1338, 0, -25.6156, 11.1338, 0, 25.6156, 101.694, 0, 163.012, 0, 0, -300, 0, 0, 0, 111.686, 1.613, 1250, 0, 0, 0, 0, 0, 0, 111.24, 1.61292, 1476.34),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 13
+
+[node name="CoasterBG" type="Node3D" node_paths=PackedStringArray("_path_follow", "_camera_parent", "_exit_path", "_frontier_decor")]
+script = ExtResource("1_6x554")
+frontier_show_threshold = 600.0
+exit_threshold = 800.0
+end_threshold = 1768.0
+_path_follow = NodePath("ChuckleLoop/Coaster")
+_camera_parent = NodePath("ChuckleLoop/Coaster/CameraParent")
+_exit_path = NodePath("ExitPath")
+_frontier_decor = NodePath("Deco/FrontierDecos")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_4a6ln")
+}
+
+[node name="Deco" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Deco"]
+environment = SubResource("Environment_xlcxj")
+
+[node name="Sun" type="DirectionalLight3D" parent="Deco"]
+transform = Transform3D(1, 0, 0, 0, 0.695913, 0.718126, 0, -0.718126, 0.695913, 0, 90.6609, 0)
+light_color = Color(0.76, 0.76, 0.76, 1)
+light_energy = 0.75
+sky_mode = 1
+
+[node name="ChuckleHills" type="MeshInstance3D" parent="Deco"]
+mesh = ExtResource("2_6x554")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("3_gbvfi")
+
+[node name="ParkLandmarks" type="Node3D" parent="Deco"]
+
+[node name="Pole" type="Sprite3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.9461, 8.79122, -26.214)
+pixel_size = 0.75
+billboard = 2
+texture_filter = 0
+texture = ExtResource("4_1lork")
+
+[node name="Pole2" type="Sprite3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.6482, 15.047, -11.6976)
+pixel_size = 0.5
+billboard = 2
+texture_filter = 0
+texture = ExtResource("4_1lork")
+
+[node name="Pole3" type="Sprite3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.3998, 1.62358, -14.79)
+pixel_size = 0.5
+billboard = 2
+texture_filter = 0
+texture = ExtResource("4_1lork")
+
+[node name="FerrisWheel" type="Sprite3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.02153, 43.9306, -17.5324)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("5_jcchp")
+hframes = 5
+script = ExtResource("6_er6f7")
+rotation_frames = Array[int]([0, 1, 2, 3, 4, 3, 2, 1])
+flipped_frames = Array[bool]([false, false, false, false, false, true, true, true])
+
+[node name="FerrisAnimations" type="AnimationPlayer" parent="Deco/ParkLandmarks/FerrisWheel"]
+libraries = {
+&"": SubResource("AnimationLibrary_h6mj8")
+}
+autoplay = "spin"
+
+[node name="FerrisShine" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel"]
+pixel_size = 0.25
+billboard = 2
+no_depth_test = true
+texture_filter = 0
+texture = ExtResource("7_ko50v")
+
+[node name="Cars" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.0656, -7.78687)
+
+[node name="Wheel" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+transform = Transform3D(0.988563, 0.15081, 0, -0.15081, 0.988563, 0, 0, 0, 1, 0, 0, 0)
+pixel_size = 0.25
+texture_filter = 0
+render_priority = -1
+texture = ExtResource("8_jcchp")
+
+[node name="CarPivot" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+
+[node name="Car" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars/CarPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+offset = Vector2(0, -8)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("8_4l8cf")
+
+[node name="CarPivot2" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+transform = Transform3D(0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Car" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars/CarPivot2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+offset = Vector2(0, -8)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("8_4l8cf")
+
+[node name="CarPivot3" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Car" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars/CarPivot3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+offset = Vector2(0, -8)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("8_4l8cf")
+
+[node name="CarPivot4" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+transform = Transform3D(-0.707107, 0.707107, 0, -0.707107, -0.707107, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Car" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars/CarPivot4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+offset = Vector2(0, -8)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("8_4l8cf")
+
+[node name="CarPivot5" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Car" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars/CarPivot5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+offset = Vector2(0, -8)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("8_4l8cf")
+
+[node name="CarPivot6" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+transform = Transform3D(-0.707106, -0.707106, 0, 0.707106, -0.707106, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Car" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars/CarPivot6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+offset = Vector2(0, -8)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("8_4l8cf")
+
+[node name="CarPivot7" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Car" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars/CarPivot7"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+offset = Vector2(0, -8)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("8_4l8cf")
+
+[node name="CarPivot8" type="Node3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars"]
+transform = Transform3D(0.707106, -0.707106, 0, 0.707106, 0.707106, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Car" type="Sprite3D" parent="Deco/ParkLandmarks/FerrisWheel/Cars/CarPivot8"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 0)
+offset = Vector2(0, -8)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("8_4l8cf")
+
+[node name="Jawbreaker" type="Sprite3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.3829, -2.01759, 28.0468)
+pixel_size = 0.35
+billboard = 2
+texture_filter = 0
+texture = ExtResource("9_i0qte")
+
+[node name="Chuckle" type="Sprite3D" parent="Deco/ParkLandmarks/Jawbreaker"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.91632, -7.06442, -13.4607)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Goal" type="Sprite3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.1841, 13.1463, -4.25776)
+pixel_size = 0.25
+billboard = 2
+texture_filter = 0
+texture = ExtResource("11_er6f7")
+
+[node name="DogPark" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.6922, -0.294963, -59.6203)
+
+[node name="Fence" type="Sprite3D" parent="Deco/ParkLandmarks/DogPark"]
+transform = Transform3D(1, 0, 0, -0.235, 1, 0, 0, 0, 1, 0, -2.78004, -5)
+rotation_edit_mode = 2
+pixel_size = 0.025
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("12_i0qte")
+region_enabled = true
+region_rect = Rect2(0, 0, 400, 128)
+
+[node name="Fence2" type="Sprite3D" parent="Deco/ParkLandmarks/DogPark"]
+transform = Transform3D(1, 0, 0, -0.233, 1, 0, 0, 0, 1, 0, -1.195, 5)
+rotation_edit_mode = 2
+pixel_size = 0.025
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("12_i0qte")
+region_enabled = true
+region_rect = Rect2(0, 0, 400, 128)
+
+[node name="Fence3" type="Sprite3D" parent="Deco/ParkLandmarks/DogPark"]
+transform = Transform3D(0, 0, 1, -0.165, 1, 0, -1, 0, 0, -5, -0.842, 0)
+rotation_edit_mode = 2
+pixel_size = 0.025
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("12_i0qte")
+region_enabled = true
+region_rect = Rect2(0, 0, 400, 128)
+
+[node name="Fence4" type="Sprite3D" parent="Deco/ParkLandmarks/DogPark"]
+transform = Transform3D(0, 0, 1, -0.165, 1, 0, -1, 0, 0, 5, -3.11407, 0)
+rotation_edit_mode = 2
+pixel_size = 0.025
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("12_i0qte")
+region_enabled = true
+region_rect = Rect2(0, 0, 400, 128)
+
+[node name="Sprite3D" type="Sprite3D" parent="Deco/ParkLandmarks/DogPark"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6745, -2.32152, 1.68639)
+pixel_size = 0.0025
+billboard = 2
+transparent = false
+texture_filter = 0
+texture = ExtResource("13_gbvfi")
+
+[node name="Sprite3D3" type="Sprite3D" parent="Deco/ParkLandmarks/DogPark"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.611048, -3.09891, 1.96083)
+pixel_size = 0.0025
+billboard = 2
+transparent = false
+texture_filter = 0
+texture = ExtResource("13_gbvfi")
+
+[node name="Sprite3D2" type="Sprite3D" parent="Deco/ParkLandmarks/DogPark"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.28477, -2.82807, -2.27158)
+pixel_size = 0.004
+billboard = 2
+transparent = false
+texture_filter = 0
+texture = ExtResource("13_gbvfi")
+
+[node name="JumblePipes" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0290637, -1.95688, -80.8977)
+
+[node name="GreenPipes" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.63275, 0)
+
+[node name="PipeJoint" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint11" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 8)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint11"]
+transform = Transform3D(1, 0, 0, 0, 8, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint11/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint2" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 4.00025, 0)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint2"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint2/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint3" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(1.91069e-15, 4.37114e-08, 1, 1, -4.37114e-08, 0, 4.37114e-08, 1, -4.37114e-08, -6, 4.00025, 0)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint3"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint3/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint4" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(1.91069e-15, 4.37114e-08, 1, 0, 1, -4.37114e-08, -1, 0, 1.91069e-15, -6, 4.00025, 4)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint4"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint4/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint5" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(-8.35187e-23, 1, -8.74228e-08, -1.91069e-15, -8.74228e-08, -1, -1, 0, 1.91069e-15, -6, 8.00025, 4)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint5"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint5/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint6" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(-1.91069e-15, -1.31134e-07, -1, 1.67037e-22, -1, 1.31134e-07, -1, 0, 1.91069e-15, -2, 8.00025, 4)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint6"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint6/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint7" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(-1.91069e-15, -1.31134e-07, -1, 1, 4.37114e-08, -7.64274e-15, 4.37114e-08, -1, 1.31134e-07, -2, 2.00025, 4)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint7"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint7/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint8" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(-4.37114e-08, 1, -8.74228e-08, 1, 4.37114e-08, -7.64274e-15, -3.82137e-15, -8.74228e-08, -1, -2, 2.00025, -2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint8"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint8/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint9" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(5.73206e-15, 4.37114e-08, 1, 1, 4.37114e-08, -7.64274e-15, -4.37114e-08, 1, -4.37114e-08, 2, 2.00025, -2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint9"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint9/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PipeJoint10" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes"]
+transform = Transform3D(5.73206e-15, 4.37114e-08, 1, 0, -1, 4.37114e-08, 1, 0, -5.73206e-15, 2, 2.00025, 2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint10"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/GreenPipes/PipeJoint10/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("14_h6mj8")
+
+[node name="PinkPipes" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.63275, 0)
+
+[node name="PipeJoint" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, -3, 2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint"]
+transform = Transform3D(1, 0, 0, 0, 9, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint2" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, -4, 6, 2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint2"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint2/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint3" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(1.91069e-15, -4.37114e-08, -1, -1, -4.37114e-08, 0, -4.37114e-08, 1, -4.37114e-08, 2, 6, 2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint3"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint3/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint4" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(4.37114e-08, -1, 8.74228e-08, -1, -4.37114e-08, 0, 3.82137e-15, -8.74228e-08, -1, 2, 6, 6)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint4"]
+transform = Transform3D(1, 0, 0, 0, 10, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint4/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint5" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(-5.73206e-15, 1.31134e-07, 1, -1, -4.37114e-08, 0, 4.37114e-08, -1, 1.31134e-07, -8, 6, 6)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint5"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint5/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint6" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(-5.73206e-15, 1.31134e-07, 1, 8.74228e-08, -1, 1.31134e-07, 1, 8.74228e-08, -5.73206e-15, -8, 6, 2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint6"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint6/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint7" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(-5.73206e-15, 1.31134e-07, 1, -1, -4.37114e-08, 0, 4.37114e-08, -1, 1.31134e-07, -8, 2, 2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint7"]
+transform = Transform3D(1, 0, 0, 0, 4, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint7/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint8" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(-4.37114e-08, 1, -1.74846e-07, -1, -4.37114e-08, 0, -7.64274e-15, 1.74846e-07, 1, -8, 2, -2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint8"]
+transform = Transform3D(1, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint8/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint9" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(1, 0, 7.64274e-15, 0, 1, -1.74846e-07, -7.64274e-15, 1.74846e-07, 1, -6, 2, -2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint9"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint9/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint10" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(-4.37114e-08, 1, -1.74846e-07, -1, -4.37114e-08, 0, -7.64274e-15, 1.74846e-07, 1, -6, 8, -2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint10"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint10/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint11" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(9.55343e-15, -2.18557e-07, -1, -1, -4.37114e-08, 0, -4.37114e-08, 1, -2.18557e-07, 0, 8, -2)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint11"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint11/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint12" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(9.55343e-15, -2.18557e-07, -1, 8.74228e-08, -1, 2.18557e-07, -1, -8.74228e-08, 9.55343e-15, 0, 8, 4)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint12"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint12/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint13" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(-4.37114e-08, 1, -1.74846e-07, -1, -4.37114e-08, 0, -7.64274e-15, 1.74846e-07, 1, 0, 2, 4)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint13"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint13/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="PipeJoint14" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes"]
+transform = Transform3D(-1, -8.74228e-08, 7.64274e-15, 8.74228e-08, -1, 1.74846e-07, -7.64274e-15, 1.74846e-07, 1, 6, 2, 4)
+mesh = SubResource("SphereMesh_i0qte")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="TubePivot" type="Node3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint14"]
+transform = Transform3D(1, 0, 0, 0, 6, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PipeTube" type="MeshInstance3D" parent="Deco/ParkLandmarks/JumblePipes/PinkPipes/PipeJoint14/TubePivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_vraqm")
+skeleton = NodePath("../../../..")
+surface_material_override/0 = ExtResource("15_averq")
+
+[node name="Carousel" type="AnimatedSprite3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.314, 1.93702, 42.3436)
+pixel_size = 0.25
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+sprite_frames = SubResource("SpriteFrames_hkyfd")
+autoplay = "default"
+frame_progress = 0.267293
+
+[node name="ChuckleCluster" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.95159, 16.1425, 27.2765)
+
+[node name="Chuckle" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.12559, -0.102573, -3.09793)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle6" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.67729, -2.79266, 5.91314)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle2" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.86987, -0.566542, 1.27626)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 1
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle7" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.962398, -0.8386, -1.35678)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 1
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle3" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8207, -1.44704, 5.01266)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 2
+
+[node name="Chuckle4" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.309389, -1.52081, 5.08611)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 3
+
+[node name="Chuckle5" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.670437, -3.34555, 9.09177)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 4
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle8" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8952, -2.07, 0.616699)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 4
+script = ExtResource("18_1tjjv")
+
+[node name="ChuckleCluster2" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.3881, 9.04052, -16.1689)
+
+[node name="Chuckle" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.7294, 2.22092, -3.09793)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle6" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.961784, -6.50342, 10.3132)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle2" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.499065, -6.27695, -9.74202)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 1
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle7" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.27441, -9.77701, -0.560112)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 1
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle3" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.29917, -0.204089, 0.75557)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 2
+
+[node name="Chuckle4" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.123, -1.1476, 6.78782)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 3
+
+[node name="Chuckle5" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.03618, -2.78451, -1.00412)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 4
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle8" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleCluster2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.32983, -4.24458, 13.7106)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 4
+script = ExtResource("18_1tjjv")
+
+[node name="ChuckleClusterJumblePipes" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6758, 11.8916, -79.9234)
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="Chuckle" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterJumblePipes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.49487, -12.2119, -3.65228)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle2" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterJumblePipes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.77129, -6.94365, -2.26008)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 1
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle3" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterJumblePipes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.66862, -2.9712, 0.886047)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 2
+
+[node name="Chuckle4" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterJumblePipes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.36016, -4.98649, 1.91033)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 3
+
+[node name="Chuckle5" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterJumblePipes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0532379, -1.01477, 2.92403)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 4
+script = ExtResource("18_1tjjv")
+
+[node name="ChuckleClusterDogPark" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.3528, -1.35453, -60.8024)
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="Chuckle" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterDogPark"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.35212, -1.73129, -1.73639)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle2" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterDogPark"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8004, -0.274544, 0.907055)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 1
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle5" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterDogPark"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.57341, -0.981049, 4.29116)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 4
+script = ExtResource("18_1tjjv")
+
+[node name="ChuckleClusterCarousel" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(0.608471, 0, -0.793576, 0, 1, 0, 0.793576, 0, 0.608471, 44.0961, -3.61581, 51.1432)
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="Chuckle" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterCarousel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.72139, -1.66489, 6.21503)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle7" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterCarousel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.21843, -1.06994, -1.58913)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle2" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterCarousel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.56261, -2.28738, -1.1203)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 1
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle6" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterCarousel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.91, -0.615168, 6.17373)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 1
+script = ExtResource("18_1tjjv")
+
+[node name="Chuckle3" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterCarousel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.63036, -1.50098, 2.83738)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 2
+
+[node name="Chuckle4" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterCarousel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.3792, 0, -13.0567)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 3
+
+[node name="Chuckle5" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleClusterCarousel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.34254, -2.44249, -7.01936)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 4
+script = ExtResource("18_1tjjv")
+
+[node name="ChuckleMart" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.4938, -1.9195, -58.1331)
+
+[node name="ShoppingCart" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleMart"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.02049, 0.0880885, -7.26598)
+pixel_size = 0.1
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("19_c2sfk")
+
+[node name="ShoppingCart2" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleMart"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.5721, -0.566442, -2.57822)
+pixel_size = 0.1
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("19_c2sfk")
+
+[node name="ShoppingCart3" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleMart"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.9554, -0.295641, -8.13933)
+pixel_size = 0.1
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("19_c2sfk")
+
+[node name="Building" type="CSGBox3D" parent="Deco/ParkLandmarks/ChuckleMart"]
+transform = Transform3D(0.539315, 0, -0.842104, 0, 1, 0, 0.842104, 0, 0.539315, -4.21004, 2.56218, 0.314816)
+size = Vector3(8.41846, 9.63608, 13.0165)
+material = ExtResource("19_h6mj8")
+
+[node name="Door" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleMart/Building"]
+transform = Transform3D(1.91069e-15, 4.37114e-08, -1, 1, -4.37114e-08, 0, -4.37114e-08, -1, -4.37114e-08, -4.27312, -2.8659, -1.15867)
+pixel_size = 0.1
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("21_6stmy")
+
+[node name="Door2" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleMart/Building"]
+transform = Transform3D(1.91069e-15, 4.37114e-08, -1, 1, -4.37114e-08, 0, -4.37114e-08, -1, -4.37114e-08, -4.27312, -2.8659, 1.031)
+pixel_size = 0.1
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("21_6stmy")
+
+[node name="Sign" type="Sprite3D" parent="Deco/ParkLandmarks/ChuckleMart/Building"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -4.24841, 2.07128, 5.60772e-07)
+pixel_size = 0.04
+double_sided = false
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("20_5qyno")
+
+[node name="HouseOfMirrors" type="Node3D" parent="Deco/ParkLandmarks"]
+transform = Transform3D(-0.356281, 0, -0.934379, 0, 1, 0, 0.934379, 0, -0.356281, 48.799, -3.87098, -21.1394)
+
+[node name="Building" type="CSGBox3D" parent="Deco/ParkLandmarks/HouseOfMirrors"]
+transform = Transform3D(0.539315, 0, -0.842104, 0, 1, 0, 0.842104, 0, 0.539315, -4.21004, 2.56218, 0.314816)
+size = Vector3(8.41846, 9.63608, 13.0165)
+material = ExtResource("23_yq0xf")
+
+[node name="Door" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors/Building"]
+transform = Transform3D(1.91069e-15, 4.37114e-08, -1, 1, -4.37114e-08, 0, -4.37114e-08, -1, -4.37114e-08, -4.27312, -2.8659, -1.15867)
+pixel_size = 0.1
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("21_6stmy")
+
+[node name="Door2" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors/Building"]
+transform = Transform3D(1.91069e-15, 4.37114e-08, -1, 1, -4.37114e-08, 0, -4.37114e-08, -1, -4.37114e-08, -4.27312, -2.8659, 1.031)
+pixel_size = 0.1
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("21_6stmy")
+
+[node name="Sign" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors/Building"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -4.24841, 3.90514, 4.27384)
+pixel_size = 0.1
+double_sided = false
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("24_hkyfd")
+
+[node name="Sign2" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors/Building"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -4.24841, 0.158088, 3.99799)
+pixel_size = 0.1
+double_sided = false
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("24_hkyfd")
+
+[node name="Sign5" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors/Building"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.385958, 2.03633, 6.65385)
+pixel_size = 0.1
+double_sided = false
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("24_hkyfd")
+
+[node name="Sign3" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors/Building"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -4.24841, -1.4664, -4.20336)
+pixel_size = 0.1
+double_sided = false
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("24_hkyfd")
+
+[node name="Sign6" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors/Building"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -1.28641, 1.89255, -6.51548)
+pixel_size = 0.1
+double_sided = false
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("24_hkyfd")
+
+[node name="Sign4" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors/Building"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -4.24841, 2.33703, -1.14662)
+pixel_size = 0.1
+double_sided = false
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("24_hkyfd")
+
+[node name="Chuckle" type="Sprite3D" parent="Deco/ParkLandmarks/HouseOfMirrors"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.81133, 9.38673, -2.11845)
+pixel_size = 0.125
+billboard = 2
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("17_4c1r4")
+hframes = 5
+frame = 3
+script = ExtResource("18_1tjjv")
+hop_height = 40.0
+hop_time = 0.5
+idle_time = 2.0
+
+[node name="FillerPlanes" type="Node3D" parent="Deco"]
+
+[node name="Grass1" type="MeshInstance3D" parent="Deco/FillerPlanes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 0)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass2" type="MeshInstance3D" parent="Deco/FillerPlanes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 200)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass3" type="MeshInstance3D" parent="Deco/FillerPlanes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 200)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass4" type="MeshInstance3D" parent="Deco/FillerPlanes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -200, 0, 200)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass5" type="MeshInstance3D" parent="Deco/FillerPlanes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -200, 0, 0)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass6" type="MeshInstance3D" parent="Deco/FillerPlanes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -200, 0, -200)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass7" type="MeshInstance3D" parent="Deco/FillerPlanes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -200)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass8" type="MeshInstance3D" parent="Deco/FillerPlanes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, -200)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="FrontierDecos" type="Node3D" parent="Deco"]
+
+[node name="FrontierLand" type="Node3D" parent="Deco/FrontierDecos"]
+
+[node name="Gravel" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="GrassFade" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("15_vraqm")
+
+[node name="GrassFade2" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("15_vraqm")
+
+[node name="GrassFade3" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("15_vraqm")
+
+[node name="Gravel2" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 600)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel3" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 800)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel4" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel5" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 600)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel6" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 800)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel7" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel8" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 600)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel9" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 800)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel10" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 1000)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel11" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 1000)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel12" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 1000)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel13" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 1200)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel14" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 1200)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel15" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 1200)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel16" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 1400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel17" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 1400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Gravel18" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 1400)
+mesh = SubResource("PlaneMesh_6x554")
+surface_material_override/0 = ExtResource("14_gbvfi")
+
+[node name="Grass10" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 0)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass9" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 200)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass11" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 0)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="Grass12" type="MeshInstance3D" parent="Deco/FrontierDecos/FrontierLand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 600, 0, 200)
+mesh = SubResource("PlaneMesh_6x554")
+
+[node name="PowerLines" type="Node3D" parent="Deco/FrontierDecos"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 600)
+
+[node name="PowerLineSet1" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet1" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet1" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet1" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet1" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet1" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet1" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet2" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -100)
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet2" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet2" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet2" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet2" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet2" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet2" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet3" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 100)
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet3" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet3" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet3" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet3" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet3" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet3" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet4" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -200)
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet4" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet4" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet4" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet4" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet4" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet4" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet5" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 200)
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet5" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet5" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet5" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet5" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet5" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet5" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet6" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 300)
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet6" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet6" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet6" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet6" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet6" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet6" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet7" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 400)
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet7" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet7" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet7" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet7" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet7" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet7" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet8" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 500)
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet8" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet8" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet8" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet8" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet8" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet8" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet9" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 600)
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet9" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet9" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet9" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet9" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet9" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet9" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet10" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 700)
+visible = false
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet10" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet10" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet10" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet10" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet10" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet10" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="PowerLineSet11" type="Node3D" parent="Deco/FrontierDecos/PowerLines"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 800)
+visible = false
+
+[node name="power_line" parent="Deco/FrontierDecos/PowerLines/PowerLineSet11" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)
+
+[node name="power_line2" parent="Deco/FrontierDecos/PowerLines/PowerLineSet11" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 100, 0, 0)
+
+[node name="power_line3" parent="Deco/FrontierDecos/PowerLines/PowerLineSet11" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 200, 0, 0)
+
+[node name="power_line4" parent="Deco/FrontierDecos/PowerLines/PowerLineSet11" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 300, 0, 0)
+
+[node name="power_line5" parent="Deco/FrontierDecos/PowerLines/PowerLineSet11" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 400, 0, 0)
+
+[node name="power_line6" parent="Deco/FrontierDecos/PowerLines/PowerLineSet11" instance=ExtResource("5_6x554")]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 500, 0, 0)
+
+[node name="Compound" type="Node3D" parent="Deco/FrontierDecos"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="ProtoWall" type="CSGBox3D" parent="Deco/FrontierDecos/Compound"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 462.307, 0, 1396.72)
+size = Vector3(680.114, 15, 300)
+material = ExtResource("19_h6mj8")
+
+[node name="PosterTom" type="Sprite3D" parent="Deco/FrontierDecos/Compound/ProtoWall"]
+transform = Transform3D(-8.74228e-08, 0, -2, 0, 2, 0, 2, 0, -8.74228e-08, -340.095, 2.3576, -130.189)
+pixel_size = 0.02
+texture_filter = 0
+texture = ExtResource("28_sekpd")
+
+[node name="PosterNoCanny" type="Sprite3D" parent="Deco/FrontierDecos/Compound/ProtoWall"]
+transform = Transform3D(-8.74228e-08, 0, -2, 0, 2, 0, 2, 0, -8.74228e-08, -340.095, 5.61482, -134.594)
+pixel_size = 0.022
+texture_filter = 0
+texture = ExtResource("29_ocguy")
+
+[node name="FreeGame" type="Sprite3D" parent="Deco/FrontierDecos/Compound/ProtoWall"]
+transform = Transform3D(-8.74228e-08, 0, -2, 0, 2, 0, 2, 0, -8.74228e-08, -340.095, 4.06837, -145.195)
+pixel_size = 0.012
+texture_filter = 0
+texture = ExtResource("29_rp13l")
+
+[node name="Hole" type="CSGPolygon3D" parent="Deco/FrontierDecos/Compound/ProtoWall"]
+transform = Transform3D(-8.74228e-08, 0, -2, 0, 2, 0, 2, 0, -8.74228e-08, -340.095, 1.02589, -140.073)
+polygon = PackedVector2Array(-0.494019, 2.72021, 0.30896, 2.1459, 0.797974, 2.48518, 1.37305, 2.41741, 0.932861, 2.23115, 0.933838, 1.83697, 1.37317, 1.68412, 1.7981, 1.67802, 1.21826, 1.4183, 1.5166, 0.504267, 1.07056, 1.00246, 0.759277, 1.07948, 0.63562, 0.77102, 0.11377, 0.316071, 0.261353, 0.92002, -0.0375977, 1.11435, -0.142456, 0.843408, -0.957031, 1.25585, -0.296509, 1.2354, -0.0130615, 1.51734, -0.0488281, 1.98588)
+depth = 0.5
+material = ExtResource("20_2xxil")
+
+[node name="ProtoFence" type="CSGBox3D" parent="Deco/FrontierDecos/Compound"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 462.307, 2.98492, 1396.72)
+size = Vector3(679, 17.983, 299)
+material = ExtResource("20_averq")
+
+[node name="Terry" type="Sprite3D" parent="Deco/FrontierDecos/Compound"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166.497, 109.988, 1445.1)
+pixel_size = 0.5
+billboard = 2
+texture_filter = 0
+texture = ExtResource("17_ko50v")
+
+[node name="Buildings" type="CSGCombiner3D" parent="Deco/FrontierDecos/Compound"]
+
+[node name="Building1" type="CSGBox3D" parent="Deco/FrontierDecos/Compound/Buildings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 462.307, 0, 1396.72)
+size = Vector3(200, 200, 200)
+material = ExtResource("22_averq")
+
+[node name="Building2" type="CSGBox3D" parent="Deco/FrontierDecos/Compound/Buildings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 399.605, 61.0161, 1464.93)
+size = Vector3(107.921, 322.032, 108.957)
+material = ExtResource("22_averq")
+
+[node name="Building3" type="CSGBox3D" parent="Deco/FrontierDecos/Compound/Buildings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 257.441, -100.857, 1362.47)
+size = Vector3(51.2158, 322.032, 49.7371)
+material = ExtResource("22_averq")
+
+[node name="Building4" type="CSGBox3D" parent="Deco/FrontierDecos/Compound/Buildings"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 159.957, 0, 1539.88)
+size = Vector3(200, 200, 200)
+material = ExtResource("22_averq")
+
+[node name="Building5" type="CSGBox3D" parent="Deco/FrontierDecos/Compound/Buildings"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 91.7437, 61.0161, 1477.18)
+size = Vector3(107.921, 322.032, 108.957)
+material = ExtResource("22_averq")
+
+[node name="Building6" type="CSGBox3D" parent="Deco/FrontierDecos/Compound/Buildings"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 194.212, -100.857, 1335.02)
+size = Vector3(51.2158, 322.032, 49.7371)
+material = ExtResource("22_averq")
+
+[node name="Billboards" type="Node3D" parent="Deco/FrontierDecos"]
+
+[node name="Billboard1" type="Sprite3D" parent="Deco/FrontierDecos/Billboards"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 130, 8, 549.371)
+pixel_size = 0.25
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("32_yq0xf")
+hframes = 3
+frame = 2
+
+[node name="Billboard2" type="Sprite3D" parent="Deco/FrontierDecos/Billboards"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 130, 8, 848.961)
+pixel_size = 0.25
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("32_yq0xf")
+hframes = 3
+
+[node name="Billboard3" type="Sprite3D" parent="Deco/FrontierDecos/Billboards"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 130, 8, 1153.43)
+pixel_size = 0.25
+alpha_cut = 1
+texture_filter = 0
+texture = ExtResource("32_yq0xf")
+hframes = 3
+frame = 1
+
+[node name="ChuckleLoop" type="Path3D" parent="."]
+curve = SubResource("Curve3D_4a6ln")
+
+[node name="Coaster" type="PathFollow3D" parent="ChuckleLoop"]
+transform = Transform3D(-0.0222486, 0.0051669, -0.999569, 0, 0.999762, 0.00516846, 0.999523, 0.000115011, -0.0222497, -0.462389, 0, 89.0461)
+
+[node name="CameraParent" type="Node3D" parent="ChuckleLoop/Coaster"]
+transform = Transform3D(0.980271, -0.197657, 0, 0.197657, 0.980271, 0, 0, 0, 1, 0, 1.958, 0)
+
+[node name="Camera3D" type="Camera3D" parent="ChuckleLoop/Coaster/CameraParent"]
+transform = Transform3D(0, 0.289033, 0.957404, 2.27374e-13, 0.957323, -0.289008, -1.00008, 0, 2.98023e-08, -7.62939e-06, 2, 0)
+current = true
+fov = 70.0
+
+[node name="ExitPath" type="Path3D" parent="."]
+curve = SubResource("Curve3D_62i27")
+
+[node name="TestCoaster" type="PathFollow3D" parent="ExitPath"]
+transform = Transform3D(-0.999636, -0.0154508, 0.0019701, -0.0154509, 0.999636, 3.53343e-07, -0.00196973, -3.00917e-05, -0.999827, 111.679, 1.613, 1253.46)
+visible = false
+progress = 1803.27
+
+[node name="CameraParent" type="Node3D" parent="ExitPath/TestCoaster"]
+transform = Transform3D(0.980271, -0.197657, 0, 0.197657, 0.980271, 0, 0, 0, 1, 0, 1.958, 0)
+
+[node name="Camera3D" type="Camera3D" parent="ExitPath/TestCoaster/CameraParent"]
+transform = Transform3D(0, 0.289033, 0.957404, 2.27374e-13, 0.957323, -0.289008, -1.00008, 0, 2.98023e-08, -7.62939e-06, 2, 0)
+fov = 70.0
+
+[connection signal="chuckle_park_left" from="." to="AnimationPlayer" method="play" binds= [&"BecomeUncanny"]]

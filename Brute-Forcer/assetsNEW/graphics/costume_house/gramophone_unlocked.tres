@@ -1,0 +1,8 @@
+[gd_resource type="CanvasTexture" load_steps=3 format=3 uid="uid://2xwojjhhqd4n"]
+
+[ext_resource type="Texture2D" uid="uid://c1nuxa40vf0sp" path="res://assetsNEW/graphics/costume_house/gramophone_diffuse.png" id="1_kvnv2"]
+[ext_resource type="Texture2D" uid="uid://diqm0x4s0skcf" path="res://assetsNEW/graphics/costume_house/gramophone_normal.png" id="2_wn6lc"]
+
+[resource]
+diffuse_texture = ExtResource("1_kvnv2")
+normal_texture = ExtResource("2_wn6lc")

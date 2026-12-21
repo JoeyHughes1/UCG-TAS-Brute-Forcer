@@ -1,0 +1,62 @@
+[gd_scene load_steps=8 format=3 uid="uid://cc4mrk5448yfl"]
+
+[ext_resource type="Script" uid="uid://bxhnxmoamnxry" path="res://assetsNEW/scenes/game/minigames/bingball/objects/plunger.gd" id="1_l3n82"]
+[ext_resource type="ArrayMesh" uid="uid://d0wxf86g62qbl" path="res://assetsNEW/graphics/minigames/bingball/models/spring.tres" id="1_t2nd1"]
+[ext_resource type="Material" uid="uid://0sr5tnxuto6l" path="res://assetsNEW/graphics/minigames/bingball/models/materials/chrome.material" id="3_as137"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_as137"]
+bounce = 1.0
+absorbent = true
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_l3n82"]
+height = 3.40752
+radius = 0.35
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_t2nd1"]
+top_radius = 0.25
+bottom_radius = 0.35
+height = 0.4
+radial_segments = 6
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_as137"]
+albedo_color = Color(0.482879, 0.232837, 0.148846, 1)
+metallic_specular = 0.0
+
+[node name="Plunger" type="Node3D" node_paths=PackedStringArray("scaled_node")]
+script = ExtResource("1_l3n82")
+spring_time = 0.1
+pull_action = &"Click"
+scaled_node = NodePath("Spring")
+
+[node name="Spring" type="Node3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Spring"]
+transform = Transform3D(0.5, 0, 0, 0, -2.18557e-08, 0.5, 0, -0.5, -2.18557e-08, 0, 0, 0)
+mesh = ExtResource("1_t2nd1")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("3_as137")
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="Spring"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.72127)
+remote_path = NodePath("../../AnimatableBody3D")
+update_scale = false
+
+[node name="AnimatableBody3D" type="AnimatableBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.72127)
+collision_layer = 2
+collision_mask = 16
+physics_material_override = SubResource("PhysicsMaterial_as137")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AnimatableBody3D"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, -6.57314e-08, 1.30376)
+shape = SubResource("CylinderShape3D_l3n82")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="AnimatableBody3D"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.2)
+mesh = SubResource("CylinderMesh_t2nd1")
+skeleton = NodePath("../../Head")
+surface_material_override/0 = SubResource("StandardMaterial3D_as137")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.72127)

@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://cl7nv721pi8wc"
+path="res://.godot/imported/poster_mask.png-57ac304b48d72513c73c17069b6fd2cf.res"
+
+[deps]
+
+source_file="res://assetsNEW/graphics/costume_house/poster_mask.png"
+dest_files=["res://.godot/imported/poster_mask.png-57ac304b48d72513c73c17069b6fd2cf.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

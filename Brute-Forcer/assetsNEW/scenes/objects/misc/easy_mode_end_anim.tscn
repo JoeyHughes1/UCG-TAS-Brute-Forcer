@@ -1,0 +1,496 @@
+[gd_scene load_steps=26 format=3 uid="uid://qvdttj1vys7j"]
+
+[ext_resource type="Texture2D" uid="uid://das1lrlxgyoon" path="res://assetsNEW/graphics/menu/results/canny_moon.png" id="1_2nqye"]
+[ext_resource type="Script" uid="uid://7bwd8x4rt3no" path="res://assetsNEW/scenes/objects/misc/easy_mode_end_anim.gd" id="1_xsl2v"]
+[ext_resource type="Texture2D" uid="uid://bfapalie2d4gv" path="res://assetsNEW/graphics/stage/deco/W6/light.png" id="2_tmif5"]
+[ext_resource type="Texture2D" uid="uid://b73k6eo820dv5" path="res://assetsNEW/graphics/stage/deco/W4/mini_star.png" id="2_xnfiv"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="4_s2o67"]
+[ext_resource type="AudioStream" uid="uid://ytfu6qk7s0gb" path="res://assetsNEW/music/musLullaby.ogg" id="4_y361k"]
+[ext_resource type="Texture2D" uid="uid://bu4dwr7l6pwcv" path="res://assetsNEW/graphics/player/costume_uncanny.png" id="6_fk73a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tmif5"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y361k"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s2o67"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fk73a"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xsl2v"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ob4v5"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7t3t5"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ij5x"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fajp1"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m2idb"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w5o4a"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sy2bt"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hunhd"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(384, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lpb2"]
+atlas = ExtResource("2_xnfiv")
+region = Rect2(416, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_valpj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tmif5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y361k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s2o67")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fk73a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xsl2v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ob4v5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7t3t5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ij5x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fajp1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m2idb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w5o4a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sy2bt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hunhd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7lpb2")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="Animation" id="Animation_tmif5"]
+resource_name = "Anim"
+length = 60.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Chandelier:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(3, 4, 11),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(0, -384), Vector2(0, -384), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Music:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3, 59),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Words:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 11, 47),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 528), Vector2(0, 528), Vector2(0, -768)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 47, 50, 53, 56),
+"transitions": PackedFloat32Array(1, 0.5, 1, 0.5, 1),
+"update": 0,
+"values": [Vector2(-48, 256), Vector2(-48, 256), Vector2(512, 256), Vector2(512, 256), Vector2(896, 256)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Polygon2D:color")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 57, 60),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_y361k"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Chandelier:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -384)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Music:playing")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Words:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 528)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-48, 256)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Polygon2D:color")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y361k"]
+_data = {
+&"Anim": SubResource("Animation_tmif5"),
+&"RESET": SubResource("Animation_y361k")
+}
+
+[node name="EasyModeEndAnim" type="CanvasLayer"]
+layer = 7
+script = ExtResource("1_xsl2v")
+
+[node name="Chandelier" type="Node2D" parent="."]
+position = Vector2(0, -384)
+
+[node name="Line2D" type="Line2D" parent="Chandelier"]
+position = Vector2(64, -8)
+points = PackedVector2Array(448, 128, 448, -128)
+width = 2.0
+default_color = Color(1, 1, 1, 0.431373)
+
+[node name="Sprite2D" type="Sprite2D" parent="Chandelier"]
+position = Vector2(512, 128)
+scale = Vector2(0.101563, 0.101563)
+texture = ExtResource("1_2nqye")
+
+[node name="Line2D2" type="Line2D" parent="Chandelier"]
+position = Vector2(-128, -30)
+points = PackedVector2Array(448, 128, 448, -128)
+width = 2.0
+default_color = Color(1, 1, 1, 0.431373)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Chandelier"]
+position = Vector2(320, 98)
+sprite_frames = SubResource("SpriteFrames_valpj")
+autoplay = "default"
+
+[node name="Line2D3" type="Line2D" parent="Chandelier"]
+position = Vector2(-56, 82)
+points = PackedVector2Array(448, 128, 448, -128)
+width = 2.0
+default_color = Color(1, 1, 1, 0.431373)
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="Chandelier"]
+position = Vector2(392, 210)
+sprite_frames = SubResource("SpriteFrames_valpj")
+autoplay = "default"
+
+[node name="Line2D4" type="Line2D" parent="Chandelier"]
+position = Vector2(152, 34)
+points = PackedVector2Array(448, 128, 448, -128)
+width = 2.0
+default_color = Color(1, 1, 1, 0.431373)
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="Chandelier"]
+position = Vector2(600, 162)
+sprite_frames = SubResource("SpriteFrames_valpj")
+autoplay = "default"
+
+[node name="Line2D5" type="Line2D" parent="Chandelier"]
+position = Vector2(240, 90)
+points = PackedVector2Array(448, 128, 448, -128)
+width = 2.0
+default_color = Color(1, 1, 1, 0.431373)
+
+[node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="Chandelier"]
+position = Vector2(688, 218)
+sprite_frames = SubResource("SpriteFrames_valpj")
+autoplay = "default"
+
+[node name="Line2D6" type="Line2D" parent="Chandelier"]
+position = Vector2(264, -30)
+points = PackedVector2Array(448, 128, 448, -128)
+width = 2.0
+default_color = Color(1, 1, 1, 0.431373)
+
+[node name="AnimatedSprite2D5" type="AnimatedSprite2D" parent="Chandelier"]
+position = Vector2(712, 98)
+sprite_frames = SubResource("SpriteFrames_valpj")
+autoplay = "default"
+
+[node name="PointLight2D" type="PointLight2D" parent="Chandelier"]
+position = Vector2(512, 128)
+energy = 0.3
+range_layer_max = 10
+texture = ExtResource("2_tmif5")
+
+[node name="PointLight2D2" type="PointLight2D" parent="Chandelier"]
+position = Vector2(392, 208)
+energy = 0.3
+range_layer_max = 10
+texture = ExtResource("2_tmif5")
+
+[node name="PointLight2D3" type="PointLight2D" parent="Chandelier"]
+position = Vector2(320, 96)
+energy = 0.3
+range_layer_max = 10
+texture = ExtResource("2_tmif5")
+
+[node name="PointLight2D4" type="PointLight2D" parent="Chandelier"]
+position = Vector2(600, 160)
+energy = 0.3
+range_layer_max = 10
+texture = ExtResource("2_tmif5")
+
+[node name="PointLight2D5" type="PointLight2D" parent="Chandelier"]
+position = Vector2(712, 96)
+energy = 0.3
+range_layer_max = 10
+texture = ExtResource("2_tmif5")
+
+[node name="PointLight2D6" type="PointLight2D" parent="Chandelier"]
+position = Vector2(688, 216)
+energy = 0.3
+range_layer_max = 10
+texture = ExtResource("2_tmif5")
+
+[node name="Words" type="Node2D" parent="."]
+position = Vector2(0, 528)
+
+[node name="Label" type="Label" parent="Words"]
+offset_left = 272.0
+offset_right = 752.0
+offset_bottom = 64.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 20
+text = "GAME_EasyEnd1"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="Words"]
+offset_left = 272.0
+offset_top = 64.0
+offset_right = 752.0
+offset_bottom = 160.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 20
+text = "GAME_EasyEnd2"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label3" type="Label" parent="Words"]
+offset_left = 272.0
+offset_top = 160.0
+offset_right = 752.0
+offset_bottom = 240.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 20
+text = "GAME_EasyEnd3"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label4" type="Label" parent="Words"]
+offset_left = 272.0
+offset_top = 240.0
+offset_right = 752.0
+offset_bottom = 320.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 20
+text = "GAME_EasyEnd4"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label5" type="Label" parent="Words"]
+offset_left = 272.0
+offset_top = 336.0
+offset_right = 752.0
+offset_bottom = 368.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 20
+text = "GAME_EasyEnd5"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label6" type="Label" parent="Words"]
+offset_left = 272.0
+offset_top = 528.0
+offset_right = 752.0
+offset_bottom = 560.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 20
+text = "GAME_EasyEnd6"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label7" type="Label" parent="Words"]
+offset_left = 272.0
+offset_top = 624.0
+offset_right = 752.0
+offset_bottom = 688.0
+theme_override_colors/font_outline_color = Color(0, 0, 1, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 20
+text = "GAME_EasyEnd7"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-48, 256)
+scale = Vector2(0.0625, 0.0625)
+texture = ExtResource("6_fk73a")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 0)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_y361k")
+}
+
+[node name="Skipping__" type="Label" parent="."]
+visible = false
+z_index = 15
+offset_left = 320.0
+offset_top = 480.0
+offset_right = 752.0
+offset_bottom = 512.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 18
+text = "GAME_CutsceneFF"
+horizontal_alignment = 2
+
+[node name="SkipAlert" type="Label" parent="."]
+visible = false
+z_index = 15
+offset_left = 320.0
+offset_top = 480.0
+offset_right = 752.0
+offset_bottom = 512.0
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("4_s2o67")
+theme_override_font_sizes/font_size = 18
+text = "GAME_CutsceneFFInfo"
+horizontal_alignment = 2
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_y361k")
+bus = &"Music"
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

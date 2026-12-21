@@ -1,0 +1,50 @@
+[gd_scene load_steps=5 format=3 uid="uid://c50jy5bkhbqa1"]
+
+[ext_resource type="Script" uid="uid://ddrb0gcwnfj2x" path="res://assetsNEW/scenes/menu_objects/costume_house/light_bulb.gd" id="1_0isuu"]
+[ext_resource type="Texture2D" uid="uid://ottpfthjvrkd" path="res://assetsNEW/graphics/costume_house/bulb_unlit.png" id="2_32u6f"]
+[ext_resource type="Texture2D" uid="uid://lluklaswnjm3" path="res://assetsNEW/graphics/costume_house/bulb_lit.png" id="2_ikiie"]
+[ext_resource type="Texture2D" uid="uid://bfapalie2d4gv" path="res://assetsNEW/graphics/stage/deco/W6/light.png" id="3_hn1vy"]
+
+[node name="LightBulb" type="Node2D" node_paths=PackedStringArray("_pivot", "_bulb", "_cord", "_lit_graphics", "_unlit_graphics")]
+script = ExtResource("1_0isuu")
+swing_max_angle = 0.0523599
+swing_speed = 0.2
+_pivot = NodePath("Pivot")
+_bulb = NodePath("Pivot/Bulb")
+_cord = NodePath("Pivot/Cord")
+_lit_graphics = NodePath("Pivot/Bulb/Lit")
+_unlit_graphics = NodePath("Pivot/Bulb/Unlit")
+
+[node name="Pivot" type="Marker2D" parent="."]
+rotation = -0.0271376
+
+[node name="Cord" type="Line2D" parent="Pivot"]
+points = PackedVector2Array(0, 0, 0, 96)
+width = 4.0
+default_color = Color(0, 0, 0, 1)
+
+[node name="Bulb" type="Marker2D" parent="Pivot"]
+position = Vector2(0, 96)
+
+[node name="Lit" type="Node2D" parent="Pivot/Bulb"]
+
+[node name="GlowingBulb" type="Sprite2D" parent="Pivot/Bulb/Lit"]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_ikiie")
+offset = Vector2(0, 32)
+
+[node name="PointLight2D" type="PointLight2D" parent="Pivot/Bulb/Lit"]
+position = Vector2(0, 22)
+scale = Vector2(6, 6)
+color = Color(0.987867, 0.824377, 0.534623, 1)
+energy = 0.75
+texture = ExtResource("3_hn1vy")
+height = 32.0
+
+[node name="Unlit" type="Node2D" parent="Pivot/Bulb"]
+visible = false
+
+[node name="InertBulb" type="Sprite2D" parent="Pivot/Bulb/Unlit"]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_32u6f")
+offset = Vector2(0, 32)

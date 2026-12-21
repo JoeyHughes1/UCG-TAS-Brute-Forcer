@@ -1,0 +1,55 @@
+[gd_scene load_steps=9 format=3 uid="uid://dle0ue7p82122"]
+
+[ext_resource type="Texture2D" uid="uid://blambbxdvpey8" path="res://assetsNEW/graphics/modifier/bee.png" id="1_ccdpe"]
+[ext_resource type="Script" uid="uid://bg7c5l4x872sv" path="res://assetsNEW/scenes/objects/modifier/bee.gd" id="1_hrapa"]
+[ext_resource type="AudioStream" uid="uid://5t5ujbdsj3d0" path="res://assetsNEW/sounds/modifier/bee_swarm.ogg" id="3_8axpl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrapa"]
+atlas = ExtResource("1_ccdpe")
+region = Rect2(0, 0, 150, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8axpl"]
+atlas = ExtResource("1_ccdpe")
+region = Rect2(150, 0, 150, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_toq8c"]
+atlas = ExtResource("1_ccdpe")
+region = Rect2(300, 0, 150, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ac5d"]
+atlas = ExtResource("1_ccdpe")
+region = Rect2(450, 0, 150, 120)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dmr62"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hrapa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8axpl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_toq8c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ac5d")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="Bee" type="CharacterBody2D"]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_hrapa")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, 1.90735e-06)
+scale = Vector2(0.401, 0.401)
+sprite_frames = SubResource("SpriteFrames_dmr62")
+autoplay = "default"
+
+[node name="buzz" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_8axpl")

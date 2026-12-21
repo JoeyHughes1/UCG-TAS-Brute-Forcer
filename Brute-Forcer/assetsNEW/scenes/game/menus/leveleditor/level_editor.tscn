@@ -1,0 +1,2209 @@
+[gd_scene load_steps=216 format=4 uid="uid://cotob6yv8vq2w"]
+
+[ext_resource type="Script" uid="uid://ctfakr0trhawd" path="res://assetsNEW/scenes/game/menus/leveleditor/level_editor.gd" id="1_6t8no"]
+[ext_resource type="Texture2D" uid="uid://diguvrtqug0k2" path="res://assetsNEW/graphics/editor/metal.png" id="1_cf3lu"]
+[ext_resource type="Script" uid="uid://bchl5pftk28ly" path="res://assetsNEW/scenes/game/menus/leveleditor/editorObject.gd" id="2_byty5"]
+[ext_resource type="Texture2D" uid="uid://bynsalbc1xt4n" path="res://assetsNEW/graphics/HUD/logo_small/logo_small_en_grayscale.png" id="2_cf3lu"]
+[ext_resource type="Script" uid="uid://bt6aj7toim5qv" path="res://assetsNEW/scenes/game/menus/leveleditor/editorVariable.gd" id="3_lb62x"]
+[ext_resource type="Theme" uid="uid://cp1wf13dk1bj5" path="res://assetsNEW/scenes/game/menus/leveleditor/editorTheme.tres" id="3_lciqp"]
+[ext_resource type="FontFile" uid="uid://ctfksye0kw1g6" path="res://assetsNEW/fonts/novem___.ttf" id="4_8u4en"]
+[ext_resource type="Texture2D" uid="uid://bb302c5iodtjq" path="res://assetsNEW/graphics/editor/peak.png" id="4_a61d0"]
+[ext_resource type="Texture2D" uid="uid://cc1fbwuaayi4l" path="res://assetsNEW/graphics/editor/editor.png" id="4_diwdf"]
+[ext_resource type="Resource" uid="uid://cojty4akw6ewr" path="res://assetsNEW/scenes/editor/camera_follower_editor.tres" id="4_jt650"]
+[ext_resource type="Texture2D" uid="uid://drltqpf5en5y6" path="res://assetsNEW/graphics/editor/note.png" id="4_qs2wl"]
+[ext_resource type="Texture2D" uid="uid://nw10j7yd1jnq" path="res://assetsNEW/graphics/editor/swag.png" id="5_imafa"]
+[ext_resource type="Texture2D" uid="uid://bppb2bmyrm3xd" path="res://assetsNEW/graphics/editor/ok.png" id="6_5yqjr"]
+[ext_resource type="Texture2D" uid="uid://bdadlnttkjhjp" path="res://assetsNEW/graphics/editor/erm.png" id="7_kitlw"]
+[ext_resource type="Texture2D" uid="uid://bthafovf02phk" path="res://assetsNEW/graphics/stage/deco/W0/bgtiles.png" id="9_dortb"]
+[ext_resource type="FontFile" uid="uid://cxpfxvkf2sk4s" path="res://assetsNEW/fonts/windows_command_prompt.ttf" id="9_imafa"]
+[ext_resource type="Shader" uid="uid://dcgchtiy6vm57" path="res://assetsNEW/graphics/shaders/colorswap.gdshader" id="10_kitlw"]
+[ext_resource type="Texture2D" uid="uid://krvp2vvyclnt" path="res://assetsNEW/graphics/menu/menu_bg.png" id="10_wg1yw"]
+[ext_resource type="Texture2D" uid="uid://gmtkuun4bg4e" path="res://assetsNEW/graphics/stage/deco/W1/dirt.png" id="11_iks6l"]
+[ext_resource type="FontFile" uid="uid://b81yjagt2wxnx" path="res://assetsNEW/fonts/Omnes Pro Bold.otf" id="12_5brt3"]
+[ext_resource type="Texture2D" uid="uid://d2kv4415jt5n5" path="res://assetsNEW/graphics/stage/deco/W2/bg_ground.png" id="12_cbccm"]
+[ext_resource type="Texture2D" uid="uid://cky5e42nrf4jj" path="res://assetsNEW/graphics/stage/deco/W0/light.png" id="13_6jhsi"]
+[ext_resource type="Theme" uid="uid://crjv5fv10tx15" path="res://assetsNEW/graphics/themes/button_1.tres" id="13_8f2fy"]
+[ext_resource type="Texture2D" uid="uid://dyv61cdsom01a" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_tiles.png" id="13_l1m51"]
+[ext_resource type="Texture2D" uid="uid://bfy3d5h3kyslx" path="res://assetsNEW/graphics/stage/deco/W3/mart_floor.png" id="14_6pk8p"]
+[ext_resource type="Texture2D" uid="uid://d4l7y1io83741" path="res://assetsNEW/graphics/stage/deco/W1/bubble.png" id="14_f51os"]
+[ext_resource type="FontFile" uid="uid://cq4etdoskb1pk" path="res://assetsNEW/fonts/COMIC.TTF" id="14_oc2mw"]
+[ext_resource type="FontFile" uid="uid://byi3u2fpwlxph" path="res://assetsNEW/fonts/Square 721 Extended Bold.otf" id="14_qe3ns"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="15_6q8bm"]
+[ext_resource type="Texture2D" uid="uid://bfk0ovtvvksni" path="res://assetsNEW/graphics/stage/deco/W1/cautionsign.png" id="15_jeb1a"]
+[ext_resource type="Texture2D" uid="uid://b4nmedbwwn4vx" path="res://assetsNEW/graphics/stage/deco/W3/arcadefloor.png" id="15_rr0ln"]
+[ext_resource type="Texture2D" uid="uid://dv74muuqfeiy0" path="res://assetsNEW/graphics/HUD/r_uncanny.png" id="16_0tko1"]
+[ext_resource type="Texture2D" uid="uid://2jtucjsw7cag" path="res://assetsNEW/graphics/stage/deco/W1/foliage1.png" id="16_f5ufo"]
+[ext_resource type="Texture2D" uid="uid://dc2ee5jvdi1g7" path="res://assetsNEW/graphics/stage/deco/W4/snow_floor.png" id="16_hi8r1"]
+[ext_resource type="Texture2D" uid="uid://ctvvcjvqppov2" path="res://assetsNEW/graphics/stage/deco/W4/metal_floor.png" id="17_byty5"]
+[ext_resource type="Texture2D" uid="uid://t2074ig0bixq" path="res://assetsNEW/graphics/stage/goal/goalhole.png" id="17_nopet"]
+[ext_resource type="Texture2D" uid="uid://sre2ptbl2juq" path="res://assetsNEW/graphics/stage/deco/W1/golfball.png" id="17_rpvg6"]
+[ext_resource type="Texture2D" uid="uid://fynctk0jqm3l" path="res://assetsNEW/graphics/stage/deco/W5/real_grass_floor.png" id="18_lb62x"]
+[ext_resource type="Texture2D" uid="uid://c2dmpyg4uwe36" path="res://assetsNEW/graphics/editor/spawner.png" id="18_nopet"]
+[ext_resource type="Texture2D" uid="uid://bbi678teovjoc" path="res://assetsNEW/graphics/stage/deco/W1/poolcanny.png" id="18_viom5"]
+[ext_resource type="Texture2D" uid="uid://dgwuhbj42w4ec" path="res://assetsNEW/graphics/stage/deco/W1/cool_A.png" id="19_0oipb"]
+[ext_resource type="Texture2D" uid="uid://bbi3g78usopgl" path="res://assetsNEW/graphics/collectibles/coin.png" id="19_q784j"]
+[ext_resource type="Texture2D" uid="uid://b1ci0d2nq88e3" path="res://assetsNEW/graphics/collectibles/speed_token.png" id="20_dci3p"]
+[ext_resource type="Texture2D" uid="uid://c7nehxuc1g7yj" path="res://assetsNEW/graphics/stage/deco/W1/textfun.png" id="20_g0tj6"]
+[ext_resource type="Texture2D" uid="uid://c5xcajrqr3se4" path="res://assetsNEW/graphics/stage/deco/W1/restarea.png" id="21_5brt3"]
+[ext_resource type="Texture2D" uid="uid://dmenhq4hggo4c" path="res://assetsNEW/graphics/stage/deco/W1/floor_editor.png" id="21_70bh5"]
+[ext_resource type="Texture2D" uid="uid://ddfrmv1v83r3t" path="res://assetsNEW/graphics/collectibles/stop_token.png" id="21_sax54"]
+[ext_resource type="Texture2D" uid="uid://ybnq0hkyvvnq" path="res://assetsNEW/graphics/editor/nuke.png" id="22_8mqrp"]
+[ext_resource type="Texture2D" uid="uid://mkduhvdufgc1" path="res://assetsNEW/graphics/stage/deco/W1/skullemoji.png" id="22_hotif"]
+[ext_resource type="Texture2D" uid="uid://dg0iqwfxmoud5" path="res://assetsNEW/graphics/stage/deco/W1/roundaboutsign.png" id="23_6t8no"]
+[ext_resource type="Texture2D" uid="uid://bbnvlth76r3lg" path="res://assetsNEW/graphics/editor/smiley_ring.png" id="23_cwv4x"]
+[ext_resource type="Texture2D" uid="uid://c40ktijry47g8" path="res://assetsNEW/graphics/stage/deco/W1/textcraig.png" id="24_diwdf"]
+[ext_resource type="Texture2D" uid="uid://b0dllysrtktof" path="res://assetsNEW/graphics/editor/smiley_coin.png" id="24_ygfst"]
+[ext_resource type="Texture2D" uid="uid://pnoq5k7yvhtw" path="res://assetsNEW/graphics/stage/deco/W1/golfcentral.png" id="25_oc2mw"]
+[ext_resource type="Texture2D" uid="uid://d16liweiroi54" path="res://assetsNEW/graphics/editor/key.png" id="25_qe3ns"]
+[ext_resource type="FontFile" uid="uid://fxgd5jq4oece" path="res://assetsNEW/fonts/HWYGEXPD.TTF" id="25_wg1yw"]
+[ext_resource type="Texture2D" uid="uid://dp2qipunkai04" path="res://assetsNEW/graphics/stage/deco/W2/bank_text.png" id="26_6q8bm"]
+[ext_resource type="Texture2D" uid="uid://belfwpse22egy" path="res://assetsNEW/graphics/stage/deco/W2/trashbag.png" id="27_0tko1"]
+[ext_resource type="Texture2D" uid="uid://dobfsj1wkra3r" path="res://assetsNEW/graphics/gimmicks/portal_new.png" id="27_sax54"]
+[ext_resource type="Texture2D" uid="uid://1gxwbdtdprpe" path="res://assetsNEW/graphics/gimmicks/lock.png" id="28_8mqrp"]
+[ext_resource type="Texture2D" uid="uid://d06kxepetowpj" path="res://assetsNEW/graphics/stage/deco/W2/parking_sign.png" id="28_nopet"]
+[ext_resource type="Texture2D" uid="uid://bmsh1x20hhvvl" path="res://assetsNEW/graphics/stage/deco/W2/blue_dumpster.png" id="29_cop55"]
+[ext_resource type="Texture2D" uid="uid://dl3l7ynnc822u" path="res://assetsNEW/graphics/editor/switchblock1.png" id="29_cwv4x"]
+[ext_resource type="Texture2D" uid="uid://d2gn5atuiwos4" path="res://assetsNEW/graphics/stage/deco/W2/green_dumpster.png" id="30_3f2p0"]
+[ext_resource type="Texture2D" uid="uid://mot2juxpr0qc" path="res://assetsNEW/graphics/player/costume_dog.png" id="30_nmy28"]
+[ext_resource type="Texture2D" uid="uid://bn02fmsu4cqoo" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_mart.png" id="31_7d8dg"]
+[ext_resource type="Texture2D" uid="uid://d0iekaqgtr738" path="res://assetsNEW/graphics/editor/doghouse.png" id="31_c1ltp"]
+[ext_resource type="Texture2D" uid="uid://x4os2wdak8f3" path="res://assetsNEW/graphics/editor/skull.png" id="32_3s0rj"]
+[ext_resource type="Texture2D" uid="uid://ct7l8l0j3o4l8" path="res://assetsNEW/graphics/stage/deco/W2/stoplight.png" id="32_jeb1a"]
+[ext_resource type="Texture2D" uid="uid://84kr5j1xw2md" path="res://assetsNEW/graphics/stage/deco/W2/glowstick_welcome.png" id="33_f5ufo"]
+[ext_resource type="Texture2D" uid="uid://drgv4ru77yjj8" path="res://assetsNEW/graphics/editor/chuckle.png" id="33_iaroh"]
+[ext_resource type="Texture2D" uid="uid://2kylyfusldxy" path="res://assetsNEW/graphics/gimmicks/sand.png" id="34_nmy28"]
+[ext_resource type="Texture2D" uid="uid://bqu02md071y30" path="res://assetsNEW/graphics/stage/deco/W3/trespassing_sign.png" id="34_rpvg6"]
+[ext_resource type="Texture2D" uid="uid://dft8g2fggq2x5" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_ufo.png" id="35_5brt3"]
+[ext_resource type="Texture2D" uid="uid://1o5luqedqrul" path="res://assetsNEW/graphics/stage/deco/W3/chuckle_aisle.png" id="36_hotif"]
+[ext_resource type="Texture2D" uid="uid://1jwg2gcrkssm" path="res://assetsNEW/graphics/stage/deco/W5/real_rock_1.png" id="37_6t8no"]
+[ext_resource type="Texture2D" uid="uid://bjxhc24cuc7js" path="res://assetsNEW/graphics/stage/deco/W5/real_rock_2.png" id="38_diwdf"]
+[ext_resource type="Texture2D" uid="uid://cv6402u0bk2fl" path="res://assetsNEW/graphics/stage/deco/W5/real_tree_1.png" id="39_oc2mw"]
+[ext_resource type="Texture2D" uid="uid://imp0hsmhk7pp" path="res://assetsNEW/graphics/stage/deco/W0/terry.png" id="40_6q8bm"]
+[ext_resource type="Texture2D" uid="uid://crllo4mmae8mc" path="res://assetsNEW/graphics/gimmicks/dblockMonochrome.png" id="42_8u4en"]
+[ext_resource type="Texture2D" uid="uid://xrqfnceihoy" path="res://assetsNEW/graphics/editor/lamp.png" id="47_cbccm"]
+[ext_resource type="Texture2D" uid="uid://c2y4mqeot1rve" path="res://assetsNEW/graphics/editor/jump_pad.png" id="51_xlrwe"]
+[ext_resource type="Texture2D" uid="uid://b3g25wcpt2piv" path="res://assetsNEW/graphics/stage/deco/EDITOR/water.png" id="52_p85a6"]
+[ext_resource type="Texture2D" uid="uid://cojcxjmtcxid3" path="res://assetsNEW/scenes/editor/follower_sprite.png" id="55_est87"]
+[ext_resource type="Texture2D" uid="uid://5ukakje8egd" path="res://assetsNEW/graphics/HUD/modifiers/hard_mode.png" id="56_1ad3e"]
+[ext_resource type="Material" uid="uid://bv5onmlwa53yk" path="res://assetsNEW/graphics/editor/switchblock_green.tres" id="79_hi8r1"]
+[ext_resource type="Material" uid="uid://dr41qyilak12b" path="res://assetsNEW/graphics/editor/switchblock_red.tres" id="80_byty5"]
+[ext_resource type="Texture2D" uid="uid://mcxjg5px5hio" path="res://assetsNEW/graphics/stage/deco/W3/mr_bones.png" id="81_hqsqt"]
+[ext_resource type="Material" uid="uid://tslp0sycc4t7" path="res://assetsNEW/graphics/editor/switchblock_blue.tres" id="81_lb62x"]
+[ext_resource type="Texture2D" uid="uid://bdca5d1eeuna7" path="res://assetsNEW/graphics/stage/deco/W4/bonepiledeco.png" id="82_0odlg"]
+[ext_resource type="Material" uid="uid://chfpndinxd8gt" path="res://assetsNEW/graphics/editor/switchblock_yellow.tres" id="82_70bh5"]
+[ext_resource type="TileSet" uid="uid://du6n8krj25w27" path="res://assetsNEW/graphics/editor/nocollision_tiles.tres" id="82_xlrwe"]
+[ext_resource type="Texture2D" uid="uid://cj64c1xcu78aw" path="res://assetsNEW/graphics/stage/deco/W6/mooncow.png" id="83_3dskq"]
+[ext_resource type="Texture2D" uid="uid://bssom3p04nyfl" path="res://assetsNEW/graphics/stage/deco/W3/smileydisc.png" id="84_0odlg"]
+[ext_resource type="Texture2D" uid="uid://63g36lniwnsa" path="res://assetsNEW/graphics/stage/deco/EDITOR/B.png" id="87_rhs3r"]
+[ext_resource type="Texture2D" uid="uid://dni3d805vtuki" path="res://assetsNEW/graphics/stage/deco/EDITOR/C.png" id="88_ncmib"]
+[ext_resource type="Texture2D" uid="uid://dfeaq0bhsbuau" path="res://assetsNEW/graphics/stage/deco/EDITOR/D.png" id="89_morc6"]
+[ext_resource type="Texture2D" uid="uid://cqdogseawo30n" path="res://assetsNEW/graphics/stage/deco/EDITOR/E.png" id="90_8wf1s"]
+[ext_resource type="Texture2D" uid="uid://nbrbg60qfnfq" path="res://assetsNEW/graphics/stage/deco/EDITOR/F.png" id="91_aiuhp"]
+[ext_resource type="Texture2D" uid="uid://7cjly7fh8gyq" path="res://assetsNEW/graphics/stage/deco/EDITOR/G.png" id="92_1bk2p"]
+[ext_resource type="Texture2D" uid="uid://c4cpv8mfqtt8k" path="res://assetsNEW/graphics/stage/deco/EDITOR/H.png" id="93_4b8hp"]
+[ext_resource type="Texture2D" uid="uid://dkj2wmw61t5l8" path="res://assetsNEW/graphics/stage/deco/EDITOR/I.png" id="94_kjtwn"]
+[ext_resource type="Texture2D" uid="uid://clyxxi44n4vqu" path="res://assetsNEW/graphics/stage/deco/EDITOR/J.png" id="95_bvbbj"]
+[ext_resource type="Texture2D" uid="uid://ch463ipfppq7r" path="res://assetsNEW/graphics/stage/deco/EDITOR/K.png" id="96_d2b16"]
+[ext_resource type="Texture2D" uid="uid://2r0tiqqlgfv1" path="res://assetsNEW/graphics/stage/deco/EDITOR/L.png" id="97_qg381"]
+[ext_resource type="Texture2D" uid="uid://cn1pspoe7x8cb" path="res://assetsNEW/graphics/stage/deco/EDITOR/M.png" id="98_av6v4"]
+[ext_resource type="Texture2D" uid="uid://b3xaf52exfsxw" path="res://assetsNEW/graphics/stage/deco/EDITOR/N.png" id="99_q4a27"]
+[ext_resource type="Texture2D" uid="uid://cfkqki70qucol" path="res://assetsNEW/graphics/stage/deco/EDITOR/O.png" id="100_ymqnt"]
+[ext_resource type="Texture2D" uid="uid://bqsnoxet30h1x" path="res://assetsNEW/graphics/stage/deco/EDITOR/P.png" id="101_ihhpe"]
+[ext_resource type="Texture2D" uid="uid://8pfvkwy3eq1v" path="res://assetsNEW/graphics/stage/deco/EDITOR/Q.png" id="102_p85a6"]
+[ext_resource type="Texture2D" uid="uid://yp6tyoimbra4" path="res://assetsNEW/graphics/stage/deco/EDITOR/R.png" id="103_8u4en"]
+[ext_resource type="Texture2D" uid="uid://cf807epd5t11f" path="res://assetsNEW/graphics/stage/deco/EDITOR/S.png" id="104_psdgs"]
+[ext_resource type="Texture2D" uid="uid://cb6d4n6bvescd" path="res://assetsNEW/graphics/stage/deco/EDITOR/T.png" id="105_r1h83"]
+[ext_resource type="Texture2D" uid="uid://c8uy3fcukf8iu" path="res://assetsNEW/graphics/stage/deco/EDITOR/U.png" id="106_gwsfd"]
+[ext_resource type="Texture2D" uid="uid://d0cyojw3qnenp" path="res://assetsNEW/graphics/stage/deco/EDITOR/V.png" id="107_jt650"]
+[ext_resource type="Texture2D" uid="uid://cldnk83iyrudh" path="res://assetsNEW/graphics/stage/deco/EDITOR/W.png" id="108_est87"]
+[ext_resource type="Texture2D" uid="uid://bch7iw1ku65ho" path="res://assetsNEW/graphics/stage/deco/EDITOR/X.png" id="109_1ad3e"]
+[ext_resource type="Texture2D" uid="uid://gjqx8ofsk80i" path="res://assetsNEW/graphics/stage/deco/EDITOR/Y.png" id="110_ffows"]
+[ext_resource type="Texture2D" uid="uid://qul4eca83y4d" path="res://assetsNEW/graphics/stage/deco/EDITOR/Z.png" id="111_duhcp"]
+[ext_resource type="Texture2D" uid="uid://dq6f83ajxkdfx" path="res://assetsNEW/graphics/stage/deco/EDITOR/exclamation.png" id="112_j2wyl"]
+[ext_resource type="Texture2D" uid="uid://doc8emr1illp" path="res://assetsNEW/graphics/stage/deco/W3/color_tube.png" id="113_av6v4"]
+[ext_resource type="Texture2D" uid="uid://fpgw7mgndyox" path="res://assetsNEW/graphics/stage/deco/EDITOR/question.png" id="113_k0sb1"]
+[ext_resource type="Texture2D" uid="uid://dyipvq5gpn4gt" path="res://assetsNEW/graphics/stage/deco/W3/dog_logo.png" id="114_q4a27"]
+[ext_resource type="Texture2D" uid="uid://rrdq1cbt6kmd" path="res://assetsNEW/graphics/editor/editTool.png" id="115_8wf1s"]
+[ext_resource type="Texture2D" uid="uid://xp4tke14wmf4" path="res://assetsNEW/graphics/stage/deco/W3/coaster_poster_5.png" id="115_ihhpe"]
+[ext_resource type="Texture2D" uid="uid://ms2uokdhx4h0" path="res://assetsNEW/graphics/stage/deco/W4/bed.png" id="115_ymqnt"]
+[ext_resource type="Texture2D" uid="uid://b7j8bdj5a7y8f" path="res://assetsNEW/graphics/editor/selectTool.png" id="116_aiuhp"]
+[ext_resource type="Texture2D" uid="uid://bbpb7nsinhca5" path="res://assetsNEW/graphics/stage/deco/W3/factory_gears.png" id="116_p85a6"]
+[ext_resource type="Texture2D" uid="uid://bg4uv62ir65ta" path="res://assetsNEW/graphics/editor/Music.png" id="117_1bk2p"]
+[ext_resource type="Texture2D" uid="uid://dilcagurnkdxl" path="res://assetsNEW/graphics/stage/deco/W3/hit_switch_sign.png" id="117_8u4en"]
+[ext_resource type="Texture2D" uid="uid://cbvc3dxj2ial0" path="res://assetsNEW/graphics/stage/deco/W3/factory_worker.png" id="118_ihhpe"]
+[ext_resource type="FontFile" uid="uid://bel3uqkt55264" path="res://assetsNEW/fonts/yoshisst.ttf" id="119_ncmib"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="120_morc6"]
+[ext_resource type="Shader" uid="uid://cmqjkqc6xftr" path="res://assetsNEW/scenes/game/menus/leveleditor/negateBehind.gdshader" id="122_kjtwn"]
+[ext_resource type="Texture2D" uid="uid://bgviqn6nngkyd" path="res://assetsNEW/graphics/editor/selectorSizer.png" id="123_bvbbj"]
+[ext_resource type="Script" uid="uid://b46efaoisthe5" path="res://assetsNEW/scenes/game/menus/leveleditor/selection.gd" id="123_d2b16"]
+[ext_resource type="AudioStream" uid="uid://b4cd50ifchdv0" path="res://assetsNEW/music/musEditor.ogg" id="124_4b8hp"]
+[ext_resource type="Texture2D" uid="uid://dbf7blondtec1" path="res://assetsNEW/graphics/editor/switchblocks.png" id="125_psdgs"]
+[ext_resource type="Texture2D" uid="uid://cjchthnd0j00l" path="res://assetsNEW/graphics/editor/shiftLevel.png" id="126_r1h83"]
+[ext_resource type="Texture2D" uid="uid://b7a4aidagwbi0" path="res://assetsNEW/graphics/editor/gridToggle.png" id="128_est87"]
+
+[sub_resource type="Resource" id="Resource_lb62x"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://b68tiqag02djh"
+credit = ""
+objectPreviewOverwrite = ExtResource("15_6q8bm")
+objectPreviewOverwriteScale = Vector2(0.064, 0.064)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_r1h83"]
+script = ExtResource("3_lb62x")
+name = "Speed Limit"
+varname = "speed_limit"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_gwsfd"]
+script = ExtResource("3_lb62x")
+name = "Acceleration"
+varname = "acceleration"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_70bh5"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_r1h83"), SubResource("Resource_gwsfd")])
+object = "uid://wgr23py8fg1b"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_xlrwe"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://bbp84ahibwsn3"
+credit = ""
+objectPreviewOverwrite = ExtResource("17_nopet")
+objectPreviewOverwriteScale = Vector2(0.25, 0.25)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_hqsqt"]
+script = ExtResource("3_lb62x")
+name = "Enemy to spawn"
+varname = "eEnemy"
+isEnum = true
+isBool = false
+enumRange = Vector2i(0, 3)
+enumNames = Array[String](["Car", "Skull", "Chuckle"])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_0odlg"]
+script = ExtResource("3_lb62x")
+name = "Speed"
+varname = "b_speed"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_3dskq"]
+script = ExtResource("3_lb62x")
+name = "Rotation"
+varname = "b_rotate"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_0ge54"]
+script = ExtResource("3_lb62x")
+name = "Enemy Score"
+varname = "b_score_value"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_8hfif"]
+script = ExtResource("3_lb62x")
+name = "Spawn rate"
+varname = "spawn_rate"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_nyaat"]
+script = ExtResource("3_lb62x")
+name = "Initial Spawn Countdown"
+varname = "spawn_countdown"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_me7cd"]
+script = ExtResource("3_lb62x")
+name = "Max enemies"
+varname = "max_baddies"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_av6v4"]
+script = ExtResource("3_lb62x")
+name = "Dir X"
+varname = "dirx"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_q4a27"]
+script = ExtResource("3_lb62x")
+name = "Dir Y"
+varname = "diry"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_a2red"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_hqsqt"), SubResource("Resource_0odlg"), SubResource("Resource_3dskq"), SubResource("Resource_0ge54"), SubResource("Resource_8hfif"), SubResource("Resource_nyaat"), SubResource("Resource_me7cd"), SubResource("Resource_av6v4"), SubResource("Resource_q4a27")])
+object = "uid://pckk4rg2hklu"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_efy1b"]
+script = ExtResource("3_lb62x")
+name = "Score"
+varname = "score_value"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_jbnbm"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_efy1b")])
+object = "uid://piiexm01bud6"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_n50uk"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://olhdu3o67heb"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_qikd1"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://djb664usmchpa"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_r78ng"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://cuoktmd6vc16v"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_f76ks"]
+script = ExtResource("3_lb62x")
+name = "Redoable"
+varname = "redoable"
+isEnum = false
+isBool = true
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_wu3ur"]
+script = ExtResource("3_lb62x")
+name = "Time"
+varname = "time_given"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_est87"]
+script = ExtResource("3_lb62x")
+name = "Score"
+varname = "score_value"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_w1jdc"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_f76ks"), SubResource("Resource_wu3ur"), SubResource("Resource_est87")])
+object = "uid://cyt4gpulwqebl"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_emlbq"]
+script = ExtResource("3_lb62x")
+name = "Score"
+varname = "score_value"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_2xs48"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_emlbq")])
+object = "uid://cpj64lw6y6p03"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_fh8gr"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://c1e10ljuoyiei"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_nxcng"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://bqsrs6wh6gc17"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_psdgs"]
+script = ExtResource("3_lb62x")
+name = "inactive"
+varname = "inactive"
+isEnum = false
+isBool = true
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_lja2g"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_psdgs")])
+object = "uid://cae2pkqfmb8go"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_ayjdt"]
+script = ExtResource("3_lb62x")
+name = "X size"
+varname = "sizex"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_wdwh4"]
+script = ExtResource("3_lb62x")
+name = "Y size"
+varname = "sizey"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_e41h4"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_ayjdt"), SubResource("Resource_wdwh4")])
+object = "uid://bdnhpxy3ifxk"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_vimfm"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://d278t8ghf4m3y"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_2yojn"]
+script = ExtResource("3_lb62x")
+name = "Speed"
+varname = "speed"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_mkede"]
+script = ExtResource("3_lb62x")
+name = "Dir X"
+varname = "dirx"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_mriqe"]
+script = ExtResource("3_lb62x")
+name = "Dir Y"
+varname = "diry"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_mlvve"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_2yojn"), SubResource("Resource_mkede"), SubResource("Resource_mriqe")])
+object = "uid://gam8ay0mjyoy"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_3udp0"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://c0vgg11xdulcd"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_t6k8f"]
+script = ExtResource("3_lb62x")
+name = "Speed"
+varname = "speed"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_rhs3r"]
+script = ExtResource("3_lb62x")
+name = "Score"
+varname = "score_value"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_ymqnt"]
+script = ExtResource("3_lb62x")
+name = "Dir X"
+varname = "dirx"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_ihhpe"]
+script = ExtResource("3_lb62x")
+name = "Dir Y"
+varname = "diry"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_ncmib"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_t6k8f"), SubResource("Resource_rhs3r"), SubResource("Resource_ymqnt"), SubResource("Resource_ihhpe")])
+object = "uid://ea5qc4x5roc5"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_morc6"]
+script = ExtResource("3_lb62x")
+name = "Speed"
+varname = "speed"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_aiuhp"]
+script = ExtResource("3_lb62x")
+name = "Score"
+varname = "score_value"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_p85a6"]
+script = ExtResource("3_lb62x")
+name = "Dir X"
+varname = "dirx"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_8u4en"]
+script = ExtResource("3_lb62x")
+name = "Dir Y"
+varname = "diry"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_8wf1s"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_morc6"), SubResource("Resource_aiuhp"), SubResource("Resource_p85a6"), SubResource("Resource_8u4en")])
+object = "uid://dwmxq32y2nysn"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_1bk2p"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://cihdfsewiymh"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_bvbbj"]
+script = ExtResource("3_lb62x")
+name = "Floor Type"
+varname = "deco"
+isEnum = true
+isBool = false
+enumRange = Vector2i(0, 10)
+enumNames = Array[String](["Tiles", "Golf", "Dirt", "Asphalt", "Chuckle", "Mart", "Arcade", "Snow", "Metal", "Grass", "Golf Central"])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_4b8hp"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_bvbbj")])
+object = "uid://b1je84ep5orrq"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_kjtwn"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://d0yoqxxx42kuv"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_d2b16"]
+script = ExtResource("3_lb62x")
+name = "Direction"
+varname = "direction"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_1ad3e"]
+script = ExtResource("3_lb62x")
+name = "Lock Speed"
+varname = "speed_granted"
+isEnum = false
+isBool = false
+enumRange = Vector2i(0, 0)
+enumNames = Array[String]([])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_qg381"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_d2b16"), SubResource("Resource_1ad3e")])
+object = "uid://x3mtyoq3osrw"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_jt650"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([])
+object = "uid://c0kajas8arpxj"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="Resource" id="Resource_ffows"]
+script = ExtResource("3_lb62x")
+name = "Modifier"
+varname = "mod"
+isEnum = true
+isBool = false
+enumRange = Vector2i(0, 9)
+enumNames = Array[String](["Hard Mode", "Burst", "Telekinesis", "Buddy", "Parry", "Jumpy", "Dizzy", "Missiles", "Sticky", "God", "Borts", "Bees"])
+metadata/_custom_type_script = "uid://bt6aj7toim5qv"
+
+[sub_resource type="Resource" id="Resource_duhcp"]
+script = ExtResource("2_byty5")
+variables = Array[ExtResource("3_lb62x")]([SubResource("Resource_ffows")])
+object = "uid://b33adjfusx0u"
+credit = ""
+objectPreviewOverwriteScale = Vector2(1, 1)
+metadata/_custom_type_script = "uid://bchl5pftk28ly"
+
+[sub_resource type="LabelSettings" id="LabelSettings_psdgs"]
+font = ExtResource("4_8u4en")
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_5yqjr"]
+font = ExtResource("9_imafa")
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 0.662745)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kitlw"]
+shader = ExtResource("10_kitlw")
+shader_parameter/HighShade = Color(1, 1, 1, 1)
+shader_parameter/MidShade = Color(0.721569, 0.721569, 0.721569, 1)
+shader_parameter/LowShade = Color(0.419608, 0.419608, 0.419608, 1)
+shader_parameter/ExtraShade = Color(0, 0, 0, 1)
+shader_parameter/alpha = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_jt650"]
+font = ExtResource("9_imafa")
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_70bh5"]
+font = ExtResource("9_imafa")
+font_color = Color(0.87451, 0.87451, 0.87451, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Gradient" id="Gradient_morc6"]
+colors = PackedColorArray(0.0295066, 0.0295066, 0.0295066, 1, 0.162066, 0.162066, 0.162066, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_8wf1s"]
+gradient = SubResource("Gradient_morc6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aiuhp"]
+texture = SubResource("GradientTexture1D_8wf1s")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dortb"]
+size = Vector2(1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cbccm"]
+shader = ExtResource("10_kitlw")
+shader_parameter/HighShade = Color(0, 0, 0, 1)
+shader_parameter/MidShade = Color(0, 0, 0, 1)
+shader_parameter/LowShade = Color(0, 0, 0, 1)
+shader_parameter/ExtraShade = Color(0, 0, 0, 1)
+shader_parameter/alpha = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_xlrwe"]
+font = ExtResource("12_5brt3")
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bvbbj"]
+shader = ExtResource("122_kjtwn")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qg381"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_d2b16"]
+font = ExtResource("9_imafa")
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_d2b16"]
+shader = ExtResource("122_kjtwn")
+
+[sub_resource type="LabelSettings" id="LabelSettings_morc6"]
+font = ExtResource("119_ncmib")
+font_size = 24
+outline_size = 15
+outline_color = Color(0, 0, 0, 1)
+
+[node name="levelEditor" type="Node2D"]
+script = ExtResource("1_6t8no")
+objectScenes = Array[ExtResource("2_byty5")]([SubResource("Resource_lb62x"), SubResource("Resource_70bh5"), SubResource("Resource_xlrwe"), SubResource("Resource_a2red"), SubResource("Resource_jbnbm"), SubResource("Resource_n50uk"), SubResource("Resource_qikd1"), SubResource("Resource_r78ng"), SubResource("Resource_w1jdc"), SubResource("Resource_2xs48"), SubResource("Resource_fh8gr"), SubResource("Resource_nxcng"), SubResource("Resource_lja2g"), SubResource("Resource_e41h4"), SubResource("Resource_vimfm"), SubResource("Resource_mlvve"), SubResource("Resource_3udp0"), SubResource("Resource_ncmib"), SubResource("Resource_8wf1s"), SubResource("Resource_1bk2p"), SubResource("Resource_4b8hp"), SubResource("Resource_kjtwn"), SubResource("Resource_qg381"), SubResource("Resource_jt650"), ExtResource("4_jt650"), SubResource("Resource_duhcp")])
+
+[node name="eastereggstring" type="Label" parent="."]
+offset_left = -43256.0
+offset_top = -43280.0
+offset_right = -43216.0
+offset_bottom = -43257.0
+text = "i should change this string every update it would be funny and cool
+"
+label_settings = SubResource("LabelSettings_psdgs")
+
+[node name="editorFloor" type="TextureRect" parent="."]
+z_index = -999
+offset_left = -43256.0
+offset_top = -43256.0
+offset_right = 103677.0
+offset_bottom = 103677.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("9_dortb")
+stretch_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="TextureRect" type="TextureRect" parent="HUD"]
+offset_top = 32.0
+offset_right = 512.0
+offset_bottom = 992.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_cf3lu")
+
+[node name="LogoSmallEn" type="Sprite2D" parent="HUD"]
+position = Vector2(79.875, 28.875)
+scale = Vector2(0.33316, 0.310241)
+texture = ExtResource("2_cf3lu")
+
+[node name="Editor" type="Sprite2D" parent="HUD"]
+position = Vector2(206.5, 29)
+scale = Vector2(0.254, 0.277)
+texture = ExtResource("4_diwdf")
+
+[node name="tabselector" type="OptionButton" parent="HUD"]
+offset_left = 16.0
+offset_top = 56.0
+offset_right = 240.0
+offset_bottom = 88.0
+theme = ExtResource("3_lciqp")
+selected = 0
+item_count = 6
+popup/item_0/text = "Level Info"
+popup/item_0/id = 0
+popup/item_1/text = "Tiles"
+popup/item_1/id = 2
+popup/item_2/text = "Objects"
+popup/item_2/id = 1
+popup/item_3/text = "Decoration"
+popup/item_3/id = 3
+popup/item_4/text = "Hotkeys"
+popup/item_4/id = 5
+popup/item_5/text = "Custom"
+popup/item_5/id = 4
+
+[node name="tabs" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="levelinfoTab" type="Control" parent="HUD/tabs"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="levelName" type="LineEdit" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 96.0
+offset_right = 240.0
+offset_bottom = 118.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Level Name"
+
+[node name="levelAuthor" type="LineEdit" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 120.0
+offset_right = 240.0
+offset_bottom = 142.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Level Author"
+
+[node name="world" type="LineEdit" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 144.0
+offset_right = 112.0
+offset_bottom = 166.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Level World"
+alignment = 1
+
+[node name="id" type="LineEdit" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 144.0
+offset_right = 240.0
+offset_bottom = 166.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Level ID"
+alignment = 1
+
+[node name="rankPeak" type="SpinBox" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 219.0
+offset_right = 120.0
+offset_bottom = 243.0
+theme = ExtResource("3_lciqp")
+min_value = 2.0
+max_value = 999999.0
+value = 7500.0
+rounded = true
+alignment = 2
+prefix = "     "
+
+[node name="rankSwag" type="SpinBox" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 218.0
+offset_right = 232.0
+offset_bottom = 242.0
+theme = ExtResource("3_lciqp")
+min_value = 2.0
+max_value = 999999.0
+value = 6500.0
+rounded = true
+alignment = 2
+prefix = "     "
+
+[node name="rankOk" type="SpinBox" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 244.0
+offset_right = 120.0
+offset_bottom = 268.0
+theme = ExtResource("3_lciqp")
+min_value = 2.0
+max_value = 999999.0
+value = 5500.0
+rounded = true
+alignment = 2
+prefix = "     "
+
+[node name="rankErm" type="SpinBox" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 243.0
+offset_right = 232.0
+offset_bottom = 267.0
+theme = ExtResource("3_lciqp")
+min_value = 2.0
+max_value = 999999.0
+value = 5000.0
+rounded = true
+alignment = 2
+prefix = "     "
+
+[node name="levelBounds" type="SpinBox" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 290.0
+offset_right = 120.0
+offset_bottom = 314.0
+theme = ExtResource("3_lciqp")
+min_value = 128.0
+max_value = 5120.0
+value = 256.0
+rounded = true
+
+[node name="par" type="SpinBox" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 276.0
+offset_right = 232.0
+offset_bottom = 298.0
+theme = ExtResource("3_lciqp")
+max_value = 5120.0
+rounded = true
+prefix = "Par:"
+
+[node name="time" type="SpinBox" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 300.0
+offset_right = 232.0
+offset_bottom = 322.0
+theme = ExtResource("3_lciqp")
+max_value = 5120.0
+rounded = true
+prefix = "Time:"
+
+[node name="song" type="OptionButton" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 186.0
+offset_right = 240.0
+offset_bottom = 203.0
+theme = ExtResource("3_lciqp")
+selected = 0
+item_count = 6
+popup/item_0/text = "Tutorial"
+popup/item_0/icon = ExtResource("4_qs2wl")
+popup/item_0/id = 0
+popup/item_1/text = "Golf Central"
+popup/item_1/icon = ExtResource("4_qs2wl")
+popup/item_1/id = 1
+popup/item_2/text = "Glowstick City"
+popup/item_2/icon = ExtResource("4_qs2wl")
+popup/item_2/id = 2
+popup/item_3/text = "Chuckle Park"
+popup/item_3/icon = ExtResource("4_qs2wl")
+popup/item_3/id = 3
+popup/item_4/text = "Final Frontier"
+popup/item_4/icon = ExtResource("4_qs2wl")
+popup/item_4/id = 4
+popup/item_5/text = "Custom"
+popup/item_5/icon = ExtResource("4_qs2wl")
+popup/item_5/id = 5
+
+[node name="Label" type="Label" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 168.0
+offset_right = 56.0
+offset_bottom = 191.0
+text = "Song:"
+label_settings = SubResource("LabelSettings_5yqjr")
+
+[node name="Label2" type="Label" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 203.0
+offset_right = 97.0
+offset_bottom = 226.0
+text = "Rank values:"
+label_settings = SubResource("LabelSettings_5yqjr")
+
+[node name="Label5" type="Label" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 144.0
+offset_right = 169.0
+offset_bottom = 167.0
+text = "-"
+label_settings = SubResource("LabelSettings_5yqjr")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 274.0
+offset_right = 103.0
+offset_bottom = 297.0
+text = "Level Bounds:"
+label_settings = SubResource("LabelSettings_5yqjr")
+
+[node name="Label4" type="Label" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 322.0
+offset_right = 103.0
+offset_bottom = 345.0
+text = "Floor:"
+label_settings = SubResource("LabelSettings_5yqjr")
+
+[node name="Label6" type="Label" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 456.0
+offset_right = 103.0
+offset_bottom = 479.0
+text = "Lighting:"
+label_settings = SubResource("LabelSettings_5yqjr")
+clip_text = true
+
+[node name="bgSelect" type="ItemList" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 338.0
+offset_right = 240.0
+offset_bottom = 448.0
+theme = ExtResource("3_lciqp")
+theme_override_fonts/font = ExtResource("14_oc2mw")
+theme_override_font_sizes/font_size = 16
+item_count = 11
+fixed_icon_size = Vector2i(32, 32)
+item_0/text = "Tiles"
+item_0/icon = ExtResource("9_dortb")
+item_1/text = "Golf"
+item_1/icon = ExtResource("10_wg1yw")
+item_2/text = "Dirt"
+item_2/icon = ExtResource("11_iks6l")
+item_3/text = "Asphalt"
+item_3/icon = ExtResource("12_cbccm")
+item_4/text = "Chuckle Park"
+item_4/icon = ExtResource("13_l1m51")
+item_5/text = "Mart"
+item_5/icon = ExtResource("14_6pk8p")
+item_6/text = "Arcade"
+item_6/icon = ExtResource("15_rr0ln")
+item_7/text = "Snow"
+item_7/icon = ExtResource("16_hi8r1")
+item_8/text = "Metal"
+item_8/icon = ExtResource("17_byty5")
+item_9/text = "Grass"
+item_9/icon = ExtResource("18_lb62x")
+item_10/text = "Golf Central"
+item_10/icon = ExtResource("21_70bh5")
+
+[node name="Peak" type="Sprite2D" parent="HUD/tabs/levelinfoTab"]
+position = Vector2(27, 231)
+texture = ExtResource("4_a61d0")
+
+[node name="Swag" type="Sprite2D" parent="HUD/tabs/levelinfoTab"]
+position = Vector2(139, 230)
+texture = ExtResource("5_imafa")
+
+[node name="Ok" type="Sprite2D" parent="HUD/tabs/levelinfoTab"]
+position = Vector2(26, 256)
+texture = ExtResource("6_5yqjr")
+
+[node name="Erm" type="Sprite2D" parent="HUD/tabs/levelinfoTab"]
+position = Vector2(139, 255)
+texture = ExtResource("7_kitlw")
+
+[node name="modulate" type="ColorPickerButton" parent="HUD/tabs/levelinfoTab"]
+layout_mode = 0
+offset_left = 85.0
+offset_top = 456.0
+offset_right = 102.0
+offset_bottom = 473.0
+theme = ExtResource("3_lciqp")
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("25_wg1yw")
+clip_text = true
+color = Color(1, 1, 1, 1)
+
+[node name="tilesTab" type="Control" parent="HUD/tabs"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label3" type="Label" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 96.0
+offset_right = 57.0
+offset_bottom = 119.0
+text = "Layer:"
+label_settings = SubResource("LabelSettings_5yqjr")
+
+[node name="layer" type="OptionButton" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 112.0
+offset_right = 240.0
+offset_bottom = 129.0
+theme = ExtResource("3_lciqp")
+selected = 0
+item_count = 6
+popup/item_0/text = "Normal"
+popup/item_0/id = 0
+popup/item_1/text = "SwitchBlocks1"
+popup/item_1/id = 1
+popup/item_2/text = "SwitchBlocks2"
+popup/item_2/id = 2
+popup/item_3/text = "SwitchBlocks3"
+popup/item_3/id = 3
+popup/item_4/text = "SwitchBlocks4"
+popup/item_4/id = 4
+popup/item_5/text = "Dog Tiles"
+popup/item_5/id = 5
+
+[node name="ColorRect" type="ColorRect" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 144.0
+offset_right = 238.0
+offset_bottom = 364.0
+color = Color(0, 0, 0, 1)
+
+[node name="tilesPicker" type="TileMapLayer" parent="HUD/tabs/tilesTab"]
+material = SubResource("ShaderMaterial_kitlw")
+position = Vector2(19, 40)
+tile_map_data = PackedByteArray("AAABAAcAAQAAAAAAAAABAAgAAQAAAAEAAAABAAkAAQAAAAIAAAABAAoAAQAAAAMAAAACAAcAAQABAAAAAAACAAgAAQABAAEAAAACAAkAAQABAAIAAAACAAoAAQABAAMAAAADAAcAAQACAAAAAAADAAgAAQACAAEAAAADAAkAAQACAAIAAAADAAoAAQACAAMAAAAEAAcAAQADAAAAAAAEAAgAAQADAAEAAAAEAAkAAQADAAIAAAAEAAoAAQADAAMAAAAFAAcAAQAEAAAAAAAFAAgAAQAEAAEAAAAFAAkAAQAEAAIAAAAFAAoAAQAEAAMAAAAGAAcAAQAFAAAAAAAGAAgAAQAFAAEAAAAGAAkAAQAFAAIAAAAGAAoAAQAFAAMAAAAHAAcAAQAGAAAAAAAHAAgAAQAGAAEAAAAHAAkAAQAGAAIAAAAHAAoAAQAGAAMAAAAIAAcAAQAHAAAAAAAIAAgAAQAHAAEAAAAIAAkAAQAHAAIAAAAIAAoAAQAHAAMAAAAJAAcAAQAIAAAAAAAJAAgAAQAIAAEAAAAJAAkAAQAIAAIAAAAJAAoAAQAIAAMAAAAKAAcAAQAJAAAAAAAKAAgAAQAJAAEAAAAKAAkAAQAJAAIAAAAKAAoAAQAJAAMAAAALAAcAAQAKAAAAAAALAAgAAQAKAAEAAAALAAkAAQAKAAIAAAALAAoAAQAKAAMAAAAMAAcAAQALAAAAAAAMAAgAAQALAAEAAAAMAAkAAQALAAIAAAAMAAoAAQALAAMAAAABAAsAAQAMAAAAAAABAAwAAQAMAAEAAAABAA0AAQAMAAIAAAABAA4AAQAMAAMAAAACAAsAAQANAAAAAAACAAwAAQANAAEAAAACAA0AAQANAAIAAAACAA4AAQANAAMAAAADAAsAAQAOAAAAAAADAAwAAQAOAAEAAAADAA0AAQAOAAIAAAADAA4AAQAOAAMAAAAEAAsAAQAPAAAAAAAEAAwAAQAPAAEAAAAEAA0AAQAPAAIAAAAEAA4AAQAPAAMAAAAFAAsAAQAQAAAAAAAFAAwAAQAQAAEAAAAFAA0AAQAQAAIAAAAFAA4AAQAQAAMAAAAGAAsAAQARAAAAAAAGAAwAAQARAAEAAAAGAA0AAQARAAIAAAAGAA4AAQARAAMAAAAHAAsAAQASAAAAAAAHAAwAAQASAAEAAAAHAA0AAQASAAIAAAAHAA4AAQASAAMAAAAIAAsAAQATAAAAAAAIAAwAAQATAAEAAAAIAA0AAQATAAIAAAAIAA4AAQATAAMAAAAJAAsAAQAUAAAAAAAJAAwAAQAUAAEAAAAJAA0AAQAUAAIAAAAJAA4AAQAUAAMAAAAKAAsAAQAVAAAAAAAKAAwAAQAVAAEAAAAKAA0AAQAVAAIAAAAKAA4AAQAVAAMAAAALAAsAAQAWAAAAAAALAAwAAQAWAAEAAAALAA0AAQAWAAIAAAALAA4AAQAWAAMAAAAMAAsAAQAXAAAAAAAMAAwAAQAXAAEAAAAMAA0AAQAXAAIAAAAMAA4AAQAXAAMAAAABAA8AAQAYAAAAAAABABAAAQAYAAEAAAABABEAAQAYAAIAAAABABIAAQAYAAMAAAACAA8AAQAZAAAAAAACABAAAQAZAAEAAAACABEAAQAZAAIAAAACABIAAQAZAAMAAAADAA8AAQAaAAAAAAADABAAAQAaAAEAAAADABEAAQAaAAIAAAADABIAAQAaAAMAAAAEAA8AAQAbAAAAAAAEABAAAQAbAAEAAAAEABEAAQAbAAIAAAAEABIAAQAbAAMAAAAFAA8AAQAcAAAAAAAFABAAAQAcAAEAAAAFABEAAQAcAAIAAAAFABIAAQAcAAMAAAAGAA8AAQAdAAAAAAAGABAAAQAdAAEAAAAGABEAAQAdAAIAAAAGABIAAQAdAAMAAAAHAA8AAQAeAAAAAAAHABAAAQAeAAEAAAAHABEAAQAeAAIAAAAHABIAAQAeAAMAAAAIAA8AAQAfAAAAAAAIABAAAQAfAAEAAAAIABEAAQAfAAIAAAAIABIAAQAfAAMAAAAJAA8AAQAgAAAAAAAJABAAAQAgAAEAAAAJABEAAQAgAAIAAAAJABIAAQAgAAMAAAAKAA8AAQAhAAAAAAAKABAAAQAhAAEAAAAKABEAAQAhAAIAAAAKABIAAQAhAAMAAAA=")
+tile_set = ExtResource("82_xlrwe")
+
+[node name="Label2" type="Label" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 368.0
+offset_right = 248.0
+offset_bottom = 720.0
+text = "Color palette:"
+label_settings = SubResource("LabelSettings_5yqjr")
+autowrap_mode = 2
+
+[node name="bright" type="ColorPickerButton" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 368.0
+offset_right = 169.0
+offset_bottom = 385.0
+theme = ExtResource("3_lciqp")
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("25_wg1yw")
+color = Color(1, 1, 1, 1)
+
+[node name="normal" type="ColorPickerButton" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 368.0
+offset_right = 185.0
+offset_bottom = 385.0
+theme = ExtResource("3_lciqp")
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("25_wg1yw")
+color = Color(0.721569, 0.721569, 0.721569, 1)
+
+[node name="dark" type="ColorPickerButton" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 368.0
+offset_right = 201.0
+offset_bottom = 385.0
+theme = ExtResource("3_lciqp")
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("25_wg1yw")
+color = Color(0.419608, 0.419608, 0.419608, 1)
+
+[node name="extra" type="ColorPickerButton" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 368.0
+offset_right = 217.0
+offset_bottom = 385.0
+theme = ExtResource("3_lciqp")
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("25_wg1yw")
+
+[node name="tileSelect" type="ReferenceRect" parent="HUD/tabs/tilesTab"]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 168.0
+offset_right = 51.0
+offset_bottom = 184.0
+border_color = Color(1, 0.518123, 0.45217, 1)
+border_width = 2.0
+editor_only = false
+
+[node name="objectsTab" type="Control" parent="HUD/tabs"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ItemList" type="ItemList" parent="HUD/tabs/objectsTab"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 96.0
+offset_right = 232.0
+offset_bottom = 216.0
+theme = ExtResource("3_lciqp")
+theme_override_fonts/font = ExtResource("14_qe3ns")
+theme_override_font_sizes/font_size = 12
+item_count = 26
+fixed_icon_size = Vector2i(16, 16)
+item_0/text = "Player"
+item_0/icon = ExtResource("15_6q8bm")
+item_1/text = "Uncanny Cat"
+item_1/icon = ExtResource("16_0tko1")
+item_2/text = "Goal"
+item_2/icon = ExtResource("17_nopet")
+item_3/text = "Enemy Spawner"
+item_3/icon = ExtResource("18_nopet")
+item_4/text = "Coin"
+item_4/icon = ExtResource("19_q784j")
+item_5/text = "Speed Token"
+item_5/icon = ExtResource("20_dci3p")
+item_6/text = "Stop Token"
+item_6/icon = ExtResource("21_sax54")
+item_7/text = "Nuke"
+item_7/icon = ExtResource("22_8mqrp")
+item_8/text = "Smiley Ring"
+item_8/icon = ExtResource("23_cwv4x")
+item_9/text = "Smiley Coin"
+item_9/icon = ExtResource("24_ygfst")
+item_10/text = "Key"
+item_10/icon = ExtResource("25_qe3ns")
+item_11/text = "Block"
+item_11/icon = ExtResource("42_8u4en")
+item_12/text = "Portal"
+item_12/icon = ExtResource("27_sax54")
+item_13/text = "Key Door"
+item_13/icon = ExtResource("28_8mqrp")
+item_14/text = "SwitchBlock"
+item_14/icon = ExtResource("29_cwv4x")
+item_15/text = "Dog"
+item_15/icon = ExtResource("30_nmy28")
+item_16/text = "Dog house"
+item_16/icon = ExtResource("31_c1ltp")
+item_17/text = "Skull"
+item_17/icon = ExtResource("32_3s0rj")
+item_18/text = "Chuckle"
+item_18/icon = ExtResource("33_iaroh")
+item_19/text = "Sand"
+item_19/icon = ExtResource("34_nmy28")
+item_20/text = "Floor"
+item_20/icon = ExtResource("9_dortb")
+item_21/text = "Light"
+item_21/icon = ExtResource("47_cbccm")
+item_22/text = "Jump pad"
+item_22/icon = ExtResource("51_xlrwe")
+item_23/text = "Water"
+item_23/icon = ExtResource("52_p85a6")
+item_24/text = "Camera Follower"
+item_24/icon = ExtResource("55_est87")
+item_25/text = "Modifier Pickup"
+item_25/icon = ExtResource("56_1ad3e")
+
+[node name="exampleVariable" type="LineEdit" parent="HUD/tabs/objectsTab"]
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 232.0
+offset_right = 232.0
+offset_bottom = 254.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Variable"
+
+[node name="Label3" type="Label" parent="HUD/tabs/objectsTab/exampleVariable"]
+layout_mode = 0
+offset_top = -8.0
+offset_right = 41.0
+offset_bottom = 15.0
+text = "Value:"
+label_settings = SubResource("LabelSettings_5yqjr")
+
+[node name="exampleBool" type="CheckBox" parent="HUD/tabs/objectsTab"]
+visible = false
+layout_mode = 0
+offset_left = 212.0
+offset_top = 226.0
+offset_right = 232.0
+offset_bottom = 248.0
+theme = ExtResource("3_lciqp")
+
+[node name="Label3" type="Label" parent="HUD/tabs/objectsTab/exampleBool"]
+layout_mode = 0
+offset_left = -188.0
+offset_top = 18.0
+offset_right = -147.0
+offset_bottom = 41.0
+text = "Value:"
+label_settings = SubResource("LabelSettings_5yqjr")
+
+[node name="exampleColor" type="ColorPickerButton" parent="HUD/tabs/objectsTab"]
+visible = false
+layout_mode = 0
+offset_left = 96.0
+offset_top = 232.0
+offset_right = 113.0
+offset_bottom = 249.0
+scale = Vector2(0.5, 0.5)
+theme = ExtResource("3_lciqp")
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("25_wg1yw")
+color = Color(1, 1, 1, 1)
+
+[node name="Label4" type="Label" parent="HUD/tabs/objectsTab/exampleColor"]
+layout_mode = 0
+offset_left = -144.0
+offset_right = -81.0
+offset_bottom = 23.0
+scale = Vector2(2, 2)
+text = "Modulate:"
+label_settings = SubResource("LabelSettings_5yqjr")
+
+[node name="exampleEnum" type="OptionButton" parent="HUD/tabs/objectsTab"]
+visible = false
+layout_mode = 0
+offset_left = 24.0
+offset_top = 256.0
+offset_right = 232.0
+offset_bottom = 273.0
+theme = ExtResource("3_lciqp")
+
+[node name="variables" type="Control" parent="HUD/tabs/objectsTab"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="credit" type="Label" parent="HUD/tabs/objectsTab"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 480.0
+offset_right = 66.0
+offset_bottom = 503.0
+label_settings = SubResource("LabelSettings_jt650")
+
+[node name="decoTab" type="Control" parent="HUD/tabs"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ItemList" type="ItemList" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 104.0
+offset_right = 232.0
+offset_bottom = 296.0
+theme = ExtResource("3_lciqp")
+theme_override_fonts/font = ExtResource("12_5brt3")
+theme_override_font_sizes/font_size = 8
+item_count = 66
+max_columns = 7
+same_column_width = true
+fixed_column_width = 24
+icon_mode = 0
+fixed_icon_size = Vector2i(24, 24)
+item_0/text = "Light"
+item_0/icon = ExtResource("13_6jhsi")
+item_1/text = "Bubble"
+item_1/icon = ExtResource("14_f51os")
+item_2/text = "Fragile"
+item_2/icon = ExtResource("15_jeb1a")
+item_3/text = "Foliage"
+item_3/icon = ExtResource("16_f5ufo")
+item_4/text = "Golfball"
+item_4/icon = ExtResource("17_rpvg6")
+item_5/text = "Pool Cat"
+item_5/icon = ExtResource("18_viom5")
+item_6/text = "Fun"
+item_6/icon = ExtResource("20_g0tj6")
+item_7/text = "Rest"
+item_7/icon = ExtResource("21_5brt3")
+item_8/text = "Skull"
+item_8/icon = ExtResource("22_hotif")
+item_9/text = "Sign"
+item_9/icon = ExtResource("23_6t8no")
+item_10/text = "Craig"
+item_10/icon = ExtResource("24_diwdf")
+item_11/text = "GolfCen"
+item_11/icon = ExtResource("25_oc2mw")
+item_12/text = "Bank"
+item_12/icon = ExtResource("26_6q8bm")
+item_13/text = "Trash"
+item_13/icon = ExtResource("27_0tko1")
+item_14/text = "Parking"
+item_14/icon = ExtResource("28_nopet")
+item_15/text = "Trash2"
+item_15/icon = ExtResource("29_cop55")
+item_16/text = "Trash3"
+item_16/icon = ExtResource("30_3f2p0")
+item_17/text = "Mart"
+item_17/icon = ExtResource("31_7d8dg")
+item_18/text = "Stop"
+item_18/icon = ExtResource("32_jeb1a")
+item_19/text = "Welcom"
+item_19/icon = ExtResource("33_f5ufo")
+item_20/text = "Sign"
+item_20/icon = ExtResource("34_rpvg6")
+item_21/text = "UFO"
+item_21/icon = ExtResource("35_5brt3")
+item_22/text = "Aisle"
+item_22/icon = ExtResource("36_hotif")
+item_23/text = "Rock"
+item_23/icon = ExtResource("37_6t8no")
+item_24/text = "Rock2"
+item_24/icon = ExtResource("38_diwdf")
+item_25/text = "Tree"
+item_25/icon = ExtResource("39_oc2mw")
+item_26/text = "Terry"
+item_26/icon = ExtResource("40_6q8bm")
+item_27/text = "Skeleton"
+item_27/icon = ExtResource("81_hqsqt")
+item_28/text = "Bone pile"
+item_28/icon = ExtResource("82_0odlg")
+item_29/text = "Cow"
+item_29/icon = ExtResource("83_3dskq")
+item_30/text = "Smiley Disc"
+item_30/icon = ExtResource("84_0odlg")
+item_31/text = "A"
+item_31/icon = ExtResource("19_0oipb")
+item_32/text = "B"
+item_32/icon = ExtResource("87_rhs3r")
+item_33/text = "C"
+item_33/icon = ExtResource("88_ncmib")
+item_34/text = "D"
+item_34/icon = ExtResource("89_morc6")
+item_35/text = "E"
+item_35/icon = ExtResource("90_8wf1s")
+item_36/text = "F"
+item_36/icon = ExtResource("91_aiuhp")
+item_37/text = "G"
+item_37/icon = ExtResource("92_1bk2p")
+item_38/text = "H"
+item_38/icon = ExtResource("93_4b8hp")
+item_39/text = "I"
+item_39/icon = ExtResource("94_kjtwn")
+item_40/text = "J"
+item_40/icon = ExtResource("95_bvbbj")
+item_41/text = "K"
+item_41/icon = ExtResource("96_d2b16")
+item_42/text = "L"
+item_42/icon = ExtResource("97_qg381")
+item_43/text = "M"
+item_43/icon = ExtResource("98_av6v4")
+item_44/text = "N"
+item_44/icon = ExtResource("99_q4a27")
+item_45/text = "O"
+item_45/icon = ExtResource("100_ymqnt")
+item_46/text = "P"
+item_46/icon = ExtResource("101_ihhpe")
+item_47/text = "Q"
+item_47/icon = ExtResource("102_p85a6")
+item_48/text = "R"
+item_48/icon = ExtResource("103_8u4en")
+item_49/text = "S"
+item_49/icon = ExtResource("104_psdgs")
+item_50/text = "T"
+item_50/icon = ExtResource("105_r1h83")
+item_51/text = "U"
+item_51/icon = ExtResource("106_gwsfd")
+item_52/text = "V"
+item_52/icon = ExtResource("107_jt650")
+item_53/text = "W"
+item_53/icon = ExtResource("108_est87")
+item_54/text = "X"
+item_54/icon = ExtResource("109_1ad3e")
+item_55/text = "Y"
+item_55/icon = ExtResource("110_ffows")
+item_56/text = "Z"
+item_56/icon = ExtResource("111_duhcp")
+item_57/text = "!"
+item_57/icon = ExtResource("112_j2wyl")
+item_58/text = "?"
+item_58/icon = ExtResource("113_k0sb1")
+item_59/text = "Color Tube"
+item_59/icon = ExtResource("113_av6v4")
+item_60/text = "Dog Golf"
+item_60/icon = ExtResource("114_q4a27")
+item_61/text = "Bed"
+item_61/icon = ExtResource("115_ymqnt")
+item_62/text = "Tom"
+item_62/icon = ExtResource("115_ihhpe")
+item_63/text = "Gears"
+item_63/icon = ExtResource("116_p85a6")
+item_64/text = "Little Running Guy"
+item_64/icon = ExtResource("118_ihhpe")
+item_65/text = "Factory Sign"
+item_65/icon = ExtResource("117_8u4en")
+metadata/_edit_group_ = true
+
+[node name="Label4" type="Label" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 384.0
+offset_right = 232.0
+offset_bottom = 432.0
+text = "If you have graphics in your world folder, you can use them here!"
+label_settings = SubResource("LabelSettings_5yqjr")
+autowrap_mode = 2
+
+[node name="reload" type="Button" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 440.0
+offset_right = 240.0
+offset_bottom = 486.0
+theme = ExtResource("13_8f2fy")
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("9_imafa")
+text = "Reload Custom"
+
+[node name="vFrames" type="SpinBox" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 328.0
+offset_right = 120.0
+offset_bottom = 350.0
+theme = ExtResource("3_lciqp")
+min_value = 1.0
+value = 1.0
+suffix = "Vframes"
+
+[node name="hFrames" type="SpinBox" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 304.0
+offset_right = 120.0
+offset_bottom = 326.0
+theme = ExtResource("3_lciqp")
+min_value = 1.0
+value = 1.0
+suffix = "Hframes"
+
+[node name="Z Index" type="SpinBox" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 352.0
+offset_right = 120.0
+offset_bottom = 374.0
+theme = ExtResource("3_lciqp")
+min_value = -100.0
+suffix = "Z Index"
+
+[node name="speed" type="SpinBox" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 328.0
+offset_right = 232.0
+offset_bottom = 350.0
+theme = ExtResource("3_lciqp")
+suffix = "Speed"
+
+[node name="frame" type="SpinBox" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 304.0
+offset_right = 232.0
+offset_bottom = 326.0
+theme = ExtResource("3_lciqp")
+suffix = "Frame"
+
+[node name="collision" type="CheckBox" parent="HUD/tabs/decoTab"]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 352.0
+offset_right = 235.0
+offset_bottom = 376.0
+theme = ExtResource("3_lciqp")
+text = "Collisions"
+
+[node name="hotkeysTab" type="Control" parent="HUD/tabs"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="HUD/tabs/hotkeysTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 112.0
+offset_right = 232.0
+offset_bottom = 464.0
+text = "Shift + Middle Mouse to move the camera
+Scrollwheel selected object to scale it
+- Hold shift for finer tuning
+- Hold Z for X scale only,  X for Y scale only
+Right click removes object
+Alt click copies object
+Hold shift to un-snap
+Middle mouse button switches between select and place mode. In select mode, you can select and drag around objects.
+Escape to deselect.
+CTRL + Scrollwheel changes camera zoom.
+Deselect any selected objects before selecting new ones.
+CTRL+Z to undo, CTRL+Y to redo
+Playtesting saves your level!"
+label_settings = SubResource("LabelSettings_5yqjr")
+autowrap_mode = 2
+
+[node name="customTab" type="Control" parent="HUD/tabs"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="HUD/tabs/customTab"]
+modulate = Color(1, 1, 1, 0.309)
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+offset_left = 16.0
+offset_top = 360.0
+offset_right = 240.0
+offset_bottom = 400.0
+theme = ExtResource("3_lciqp")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 360.0
+offset_right = 240.0
+offset_bottom = 400.0
+
+[node name="Label2" type="Label" parent="HUD/tabs/customTab/ScrollContainer"]
+layout_mode = 2
+text = "(seperate with commas)
+Modifier list:
+- hard_mode
+- burst
+- telekinesis
+- buddy
+- parry
+- jumpy
+- dizzy
+- missiles
+- sticky
+- god
+- bort
+- bees
+"
+label_settings = SubResource("LabelSettings_70bh5")
+
+[node name="songName" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 96.0
+offset_right = 240.0
+offset_bottom = 118.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Custom song filename"
+
+[node name="tiles" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 160.0
+offset_right = 240.0
+offset_bottom = 182.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Tiles sprite filename"
+
+[node name="tiles2" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 184.0
+offset_right = 240.0
+offset_bottom = 206.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "SwitchTiles1 sprite filename"
+
+[node name="tiles3" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 208.0
+offset_right = 240.0
+offset_bottom = 230.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "SwitchTiles2 sprite filename"
+
+[node name="tiles4" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 232.0
+offset_right = 240.0
+offset_bottom = 254.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "SwitchTiles3 sprite filename"
+
+[node name="tiles5" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 256.0
+offset_right = 240.0
+offset_bottom = 278.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "SwitchTiles4 sprite filename"
+
+[node name="tiles6" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 280.0
+offset_right = 240.0
+offset_bottom = 302.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "DogTiles sprite filename"
+
+[node name="modifiers" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 330.0
+offset_right = 240.0
+offset_bottom = 352.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Force modifiers"
+
+[node name="customFloor" type="LineEdit" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 304.0
+offset_right = 240.0
+offset_bottom = 326.0
+theme = ExtResource("3_lciqp")
+placeholder_text = "Custom floor filename"
+
+[node name="bpm" type="SpinBox" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 128.0
+offset_right = 112.0
+offset_bottom = 150.0
+theme = ExtResource("3_lciqp")
+max_value = 1000.0
+suffix = "BPM"
+
+[node name="loopoffset" type="SpinBox" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 128.0
+offset_right = 240.0
+offset_bottom = 150.0
+tooltip_text = "Loop Point for the song (in seconds)"
+theme = ExtResource("3_lciqp")
+max_value = 1000.0
+step = 0.1
+suffix = "Loop"
+
+[node name="reload" type="Button" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 440.0
+offset_right = 240.0
+offset_bottom = 486.0
+theme = ExtResource("13_8f2fy")
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("9_imafa")
+text = "Reload Custom"
+
+[node name="Label3" type="Label" parent="HUD/tabs/customTab"]
+layout_mode = 2
+offset_left = 16.0
+offset_top = 412.0
+offset_right = 112.0
+offset_bottom = 426.0
+text = "Grid Size:"
+label_settings = SubResource("LabelSettings_70bh5")
+
+[node name="gridx" type="SpinBox" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 408.0
+offset_right = 178.0
+offset_bottom = 430.0
+theme = ExtResource("3_lciqp")
+min_value = 1.0
+max_value = 9999.0
+value = 8.0
+prefix = "X"
+
+[node name="gridy" type="SpinBox" parent="HUD/tabs/customTab"]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 408.0
+offset_right = 242.0
+offset_bottom = 430.0
+theme = ExtResource("3_lciqp")
+min_value = 1.0
+max_value = 9999.0
+value = 8.0
+prefix = "Y"
+
+[node name="TopTab" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="HUD/TopTab"]
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 16.0
+color = Color(0.111197, 0.111197, 0.111197, 1)
+
+[node name="save" type="Button" parent="HUD/TopTab"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 39.0
+offset_bottom = 15.0
+theme = ExtResource("3_lciqp")
+text = "SAVE"
+
+[node name="load" type="Button" parent="HUD/TopTab"]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 1.0
+offset_right = 78.0
+offset_bottom = 15.0
+theme = ExtResource("3_lciqp")
+text = "LOAD
+"
+
+[node name="playtest" type="Button" parent="HUD/TopTab"]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 1.0
+offset_right = 112.0
+offset_bottom = 15.0
+theme = ExtResource("3_lciqp")
+text = "PLAY
+"
+
+[node name="clear" type="Button" parent="HUD/TopTab"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 1.0
+offset_right = 159.0
+offset_bottom = 15.0
+theme = ExtResource("3_lciqp")
+text = "CLEAR
+"
+
+[node name="tools" type="Button" parent="HUD/TopTab"]
+layout_mode = 0
+offset_left = 216.0
+offset_top = 1.0
+offset_right = 255.0
+offset_bottom = 15.0
+theme = ExtResource("3_lciqp")
+text = "TOOLS"
+
+[node name="Label" type="Label" parent="HUD/TopTab"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 496.0
+offset_right = 152.0
+offset_bottom = 519.0
+text = "Mode: PLACEMENT"
+label_settings = SubResource("LabelSettings_70bh5")
+
+[node name="Tools" type="Control" parent="HUD"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_top = 16.0
+offset_right = 256.0
+offset_bottom = 41.0
+
+[node name="Panel" type="Panel" parent="HUD/Tools"]
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 25.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_aiuhp")
+
+[node name="PlacementMode" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 32.0
+offset_bottom = 24.0
+tooltip_text = "PLACEMENT mode"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("115_8wf1s")
+
+[node name="SelectMode" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 32.0
+offset_right = 56.0
+offset_bottom = 24.0
+tooltip_text = "SELECTION mode"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("116_aiuhp")
+
+[node name="MusicToggle" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 224.0
+offset_right = 248.0
+offset_bottom = 24.0
+tooltip_text = "Play music!"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("117_1bk2p")
+
+[node name="switchToggle" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 57.0
+offset_right = 81.0
+offset_bottom = 24.0
+tooltip_text = "Cycle Trough switch tiles"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("125_psdgs")
+
+[node name="grid" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 82.0
+offset_right = 106.0
+offset_bottom = 24.0
+tooltip_text = "Grid Toggle
+"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("128_est87")
+
+[node name="shiftRight" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 212.0
+offset_top = 1.0
+offset_right = 224.0
+offset_bottom = 13.0
+tooltip_text = "Shift Level"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("126_r1h83")
+
+[node name="shiftLeft" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 209.0
+offset_top = 13.0
+offset_right = 221.0
+offset_bottom = 25.0
+rotation = 3.14159
+tooltip_text = "Shift Level"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("126_r1h83")
+
+[node name="shiftUp" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 182.0
+offset_top = 13.0
+offset_right = 194.0
+offset_bottom = 25.0
+rotation = -1.57079
+tooltip_text = "Shift Level"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("126_r1h83")
+
+[node name="ShiftDown" type="Button" parent="HUD/Tools"]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 1.0
+offset_right = 191.0
+offset_bottom = 13.0
+rotation = 1.57079
+tooltip_text = "Shift Level"
+theme = ExtResource("3_lciqp")
+icon = ExtResource("126_r1h83")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="cursorArea" type="Area2D" parent="."]
+z_index = 4096
+collision_layer = 0
+collision_mask = 65535
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="cursorArea"]
+shape = SubResource("RectangleShape2D_dortb")
+
+[node name="Sprite2D" type="Sprite2D" parent="cursorArea"]
+modulate = Color(1, 1, 1, 0.592157)
+scale = Vector2(0.1, 0.1)
+
+[node name="tiles" type="TileMapLayer" parent="."]
+material = SubResource("ShaderMaterial_cbccm")
+tile_set = ExtResource("82_xlrwe")
+
+[node name="scale" type="Label" parent="."]
+modulate = Color(1, 1, 1, 0)
+z_index = 500
+offset_left = -72.0
+offset_top = -80.0
+offset_bottom = -8.0
+text = "X: 1.0
+Y: 1.0"
+label_settings = SubResource("LabelSettings_xlrwe")
+
+[node name="switchtiles1" type="TileMapLayer" parent="."]
+material = ExtResource("79_hi8r1")
+tile_set = ExtResource("82_xlrwe")
+
+[node name="switchtiles2" type="TileMapLayer" parent="."]
+material = ExtResource("80_byty5")
+tile_set = ExtResource("82_xlrwe")
+
+[node name="switchtiles3" type="TileMapLayer" parent="."]
+material = ExtResource("81_lb62x")
+tile_set = ExtResource("82_xlrwe")
+
+[node name="switchtiles4" type="TileMapLayer" parent="."]
+material = ExtResource("82_70bh5")
+tile_set = ExtResource("82_xlrwe")
+
+[node name="dogtiles" type="TileMapLayer" parent="."]
+material = SubResource("ShaderMaterial_cbccm")
+tile_set = ExtResource("82_xlrwe")
+
+[node name="selection" type="ReferenceRect" parent="."]
+visible = false
+z_index = 999
+material = SubResource("ShaderMaterial_bvbbj")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+border_width = 2.0
+editor_only = false
+script = ExtResource("123_d2b16")
+
+[node name="name" type="Label" parent="selection"]
+material = SubResource("ShaderMaterial_qg381")
+layout_mode = 0
+offset_left = -139.0
+offset_top = -28.0
+offset_right = 180.0
+offset_bottom = -5.0
+text = "Object Name"
+label_settings = SubResource("LabelSettings_d2b16")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="topLeftCorner" type="Sprite2D" parent="selection"]
+visible = false
+material = SubResource("ShaderMaterial_d2b16")
+texture = ExtResource("123_bvbbj")
+
+[node name="topRightCorner" type="Sprite2D" parent="selection"]
+visible = false
+material = SubResource("ShaderMaterial_d2b16")
+position = Vector2(40, 0)
+texture = ExtResource("123_bvbbj")
+flip_h = true
+
+[node name="bottomLeftCorner" type="Sprite2D" parent="selection"]
+visible = false
+material = SubResource("ShaderMaterial_d2b16")
+position = Vector2(0, 40)
+texture = ExtResource("123_bvbbj")
+flip_v = true
+
+[node name="bottomRightCorner" type="Sprite2D" parent="selection"]
+visible = false
+material = SubResource("ShaderMaterial_d2b16")
+position = Vector2(40, 40)
+texture = ExtResource("123_bvbbj")
+flip_h = true
+flip_v = true
+
+[node name="cameraBounds" type="ReferenceRect" parent="."]
+z_index = 999
+offset_left = -256.0
+offset_top = -256.0
+offset_right = 256.0
+offset_bottom = 256.0
+border_color = Color(0.316817, 0.490513, 1, 1)
+border_width = 8.0
+editor_only = false
+metadata/_edit_lock_ = true
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+
+[node name="FileDialog" type="FileDialog" parent="."]
+title = "Save your level buddy!"
+theme = ExtResource("3_lciqp")
+access = 2
+filters = PackedStringArray("*.json")
+use_native_dialog = true
+
+[node name="pickOption" type="CanvasLayer" parent="."]
+layer = 5
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="pickOption"]
+offset_right = 768.0
+offset_bottom = 512.0
+color = Color(0, 0, 0, 0.615686)
+
+[node name="Label" type="Label" parent="pickOption"]
+offset_left = 259.0
+offset_top = 72.0
+offset_right = 768.0
+offset_bottom = 145.0
+text = "Welcome to the LEVEL EDITOR!
+Select an option..."
+label_settings = SubResource("LabelSettings_morc6")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="create" type="Button" parent="pickOption"]
+offset_left = 451.0
+offset_top = 184.0
+offset_right = 579.0
+offset_bottom = 231.0
+theme = ExtResource("13_8f2fy")
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("120_morc6")
+theme_override_font_sizes/font_size = 12
+text = "Create new level"
+
+[node name="edit" type="Button" parent="pickOption"]
+offset_left = 443.0
+offset_top = 256.0
+offset_right = 586.0
+offset_bottom = 303.0
+theme = ExtResource("13_8f2fy")
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("120_morc6")
+theme_override_font_sizes/font_size = 12
+text = "Edit existing level"
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("124_4b8hp")
+autoplay = true
+bus = &"Music"
+
+[connection signal="item_selected" from="HUD/tabselector" to="." method="_on_tabselector_item_selected"]
+[connection signal="item_clicked" from="HUD/tabs/levelinfoTab/bgSelect" to="." method="_on_bg_select_item_clicked"]
+[connection signal="item_clicked" from="HUD/tabs/objectsTab/ItemList" to="." method="_on_item_list_item_clicked"]
+[connection signal="item_clicked" from="HUD/tabs/decoTab/ItemList" to="." method="_on_item_list_item_clicked_deco"]
+[connection signal="pressed" from="HUD/tabs/decoTab/reload" to="." method="_on_reload_pressed"]
+[connection signal="pressed" from="HUD/tabs/customTab/reload" to="." method="_on_reload_custom_pressed"]
+[connection signal="pressed" from="HUD/TopTab/save" to="." method="_on_save_pressed"]
+[connection signal="pressed" from="HUD/TopTab/load" to="." method="_on_load_pressed"]
+[connection signal="pressed" from="HUD/TopTab/playtest" to="." method="_on_playtest_pressed"]
+[connection signal="pressed" from="HUD/TopTab/clear" to="." method="_on_clear_pressed"]
+[connection signal="pressed" from="HUD/TopTab/tools" to="." method="_on_tools_pressed"]
+[connection signal="pressed" from="HUD/Tools/PlacementMode" to="." method="_on_placement_mode_pressed"]
+[connection signal="pressed" from="HUD/Tools/SelectMode" to="." method="_on_select_mode_pressed"]
+[connection signal="pressed" from="HUD/Tools/MusicToggle" to="." method="_on_music_toggle_pressed"]
+[connection signal="pressed" from="HUD/Tools/switchToggle" to="." method="_on_switch_toggle_pressed"]
+[connection signal="pressed" from="HUD/Tools/grid" to="." method="_on_grid_pressed"]
+[connection signal="pressed" from="HUD/Tools/shiftRight" to="." method="_on_shift_right_pressed"]
+[connection signal="pressed" from="HUD/Tools/shiftLeft" to="." method="_on_shift_left_pressed"]
+[connection signal="pressed" from="HUD/Tools/shiftUp" to="." method="_on_shift_up_pressed"]
+[connection signal="pressed" from="HUD/Tools/ShiftDown" to="." method="_on_shift_down_pressed"]
+[connection signal="file_selected" from="FileDialog" to="." method="save"]
+[connection signal="pressed" from="pickOption/create" to="." method="_on_create_pressed"]
+[connection signal="pressed" from="pickOption/edit" to="." method="_on_edit_pressed"]

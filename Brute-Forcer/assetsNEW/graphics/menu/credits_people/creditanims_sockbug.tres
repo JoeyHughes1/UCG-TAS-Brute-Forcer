@@ -1,0 +1,49 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3 uid="uid://d2k5an2tww4lw"]
+
+[ext_resource type="Texture2D" uid="uid://bo355s1v36d25" path="res://assetsNEW/graphics/menu/credits_people/credits_sockbug.png" id="1_itvfk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xibro"]
+atlas = ExtResource("1_itvfk")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bxo70"]
+atlas = ExtResource("1_itvfk")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nm4p1"]
+atlas = ExtResource("1_itvfk")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5yr6d"]
+atlas = ExtResource("1_itvfk")
+region = Rect2(64, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xibro")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bxo70")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nm4p1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5yr6d")
+}],
+"loop": true,
+"name": &"Talk",
+"speed": 10.0
+}]

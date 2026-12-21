@@ -1,0 +1,8 @@
+[gd_resource type="CanvasTexture" load_steps=3 format=3 uid="uid://dkf41hxq2jqvs"]
+
+[ext_resource type="Texture2D" uid="uid://b6hlta2kxuo5i" path="res://assetsNEW/graphics/costume_house/telephone_diffuse.png" id="1_enuor"]
+[ext_resource type="Texture2D" uid="uid://cmours13qg83x" path="res://assetsNEW/graphics/costume_house/telephone_normal.png" id="2_svska"]
+
+[resource]
+diffuse_texture = ExtResource("1_enuor")
+normal_texture = ExtResource("2_svska")

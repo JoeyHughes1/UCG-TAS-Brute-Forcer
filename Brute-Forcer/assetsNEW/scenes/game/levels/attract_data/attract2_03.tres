@@ -1,0 +1,216 @@
+[gd_resource type="Resource" script_class="AttractData" load_steps=32 format=3 uid="uid://ba56hufwucoxx"]
+
+[ext_resource type="Script" uid="uid://d4g15foydi3ji" path="res://assetsNEW/scenes/game/levels/attract_data/attract_inputs.gd" id="1_sufy2"]
+[ext_resource type="Script" uid="uid://b7vyaqdu815hj" path="res://assetsNEW/scenes/game/levels/attract_data/attract_data.gd" id="2_u1hhd"]
+
+[sub_resource type="Resource" id="Resource_sufy2"]
+script = ExtResource("1_sufy2")
+wait_time = 60
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_u1hhd"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_oxmyn"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(-1, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_5oy24"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_ujicd"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_cdaty"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_hklon"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_1q0qv"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_7dsar"]
+script = ExtResource("1_sufy2")
+wait_time = 60
+power = 800.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_1d2by"]
+script = ExtResource("1_sufy2")
+wait_time = 60
+power = 800.0
+direction = Vector2(1, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_alorg"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_epyc5"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(-1, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_dg5ao"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_jwpo0"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(1, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_gyu27"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(-1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_48hdu"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_msuoe"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_og5rb"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_3h2kc"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_rfpkw"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_86vbr"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_dn5ka"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_re8n6"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_bxx04"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_fwklq"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_wcnq6"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_7bfx1"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, -1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_flf5l"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(1, 0)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[sub_resource type="Resource" id="Resource_vd3wx"]
+script = ExtResource("1_sufy2")
+wait_time = 15
+power = 800.0
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[resource]
+script = ExtResource("2_u1hhd")
+world_ID = 2
+level_ID = 2
+inputs = Array[ExtResource("1_sufy2")]([SubResource("Resource_sufy2"), SubResource("Resource_u1hhd"), SubResource("Resource_oxmyn"), SubResource("Resource_5oy24"), SubResource("Resource_ujicd"), SubResource("Resource_cdaty"), SubResource("Resource_hklon"), SubResource("Resource_1q0qv"), SubResource("Resource_7dsar"), SubResource("Resource_1d2by"), SubResource("Resource_alorg"), SubResource("Resource_epyc5"), SubResource("Resource_dg5ao"), SubResource("Resource_jwpo0"), SubResource("Resource_gyu27"), SubResource("Resource_48hdu"), SubResource("Resource_msuoe"), SubResource("Resource_og5rb"), SubResource("Resource_3h2kc"), SubResource("Resource_rfpkw"), SubResource("Resource_86vbr"), SubResource("Resource_dn5ka"), SubResource("Resource_re8n6"), SubResource("Resource_bxx04"), SubResource("Resource_fwklq"), SubResource("Resource_wcnq6"), SubResource("Resource_7bfx1"), SubResource("Resource_flf5l"), SubResource("Resource_vd3wx")])
+demo_time = 1000
+credit = "fogwaves"
+metadata/_custom_type_script = "uid://b7vyaqdu815hj"

@@ -1,0 +1,1506 @@
+[gd_scene load_steps=172 format=3 uid="uid://cgf8okg7b4lfi"]
+
+[ext_resource type="Script" uid="uid://mfak8bkx20b0" path="res://assetsNEW/scenes/game/menus/extras/sound_test.gd" id="1_d5rji"]
+[ext_resource type="Script" uid="uid://ctng3xmlf0hhp" path="res://assetsNEW/scenes/utils/sound_test_song.gd" id="2_d0pf4"]
+[ext_resource type="AudioStream" uid="uid://cucxd1864rrjh" path="res://assetsNEW/music/musStartup.ogg" id="3_2hw8l"]
+[ext_resource type="AudioStream" uid="uid://bj846ieasfrq1" path="res://assetsNEW/music/musTitle.ogg" id="3_ve5e5"]
+[ext_resource type="AudioStream" uid="uid://llxccbeml7y4" path="res://assetsNEW/music/musW0.ogg" id="4_0myix"]
+[ext_resource type="AudioStream" uid="uid://djtrtjxibt126" path="res://assetsNEW/music/musDemo.ogg" id="4_ugoda"]
+[ext_resource type="AudioStream" uid="uid://cs26io13o8pe3" path="res://assetsNEW/music/musClear0.ogg" id="5_ve5e5"]
+[ext_resource type="AudioStream" uid="uid://dfj0sokwy4g6" path="res://assetsNEW/music/musOnto1.ogg" id="6_jjvq6"]
+[ext_resource type="AudioStream" uid="uid://qdys1unle2ea" path="res://assetsNEW/music/musW1.ogg" id="7_ufnxq"]
+[ext_resource type="AudioStream" uid="uid://nahajfn22r08" path="res://assetsNEW/music/musClear1.ogg" id="8_nu5kn"]
+[ext_resource type="AudioStream" uid="uid://cvbod01gu7yjr" path="res://assetsNEW/music/musOnto2.ogg" id="9_soj2s"]
+[ext_resource type="AudioStream" uid="uid://baqe62p1k8ywb" path="res://assetsNEW/music/musW2.ogg" id="10_3coba"]
+[ext_resource type="AudioStream" uid="uid://dw24wnh07bha" path="res://assetsNEW/music/musClear2.ogg" id="12_1orak"]
+[ext_resource type="AudioStream" uid="uid://jyy6uf8l4sw8" path="res://assetsNEW/music/musOnto3.ogg" id="13_80y52"]
+[ext_resource type="AudioStream" uid="uid://dmp2fbgtt1q62" path="res://assetsNEW/music/musW3.ogg" id="14_67v4p"]
+[ext_resource type="FontFile" uid="uid://fxgd5jq4oece" path="res://assetsNEW/fonts/HWYGEXPD.TTF" id="14_q1qc2"]
+[ext_resource type="Texture2D" uid="uid://cdly3g3kjhwnt" path="res://assetsNEW/graphics/player/costume_canny.png" id="15_gwuk5"]
+[ext_resource type="AudioStream" uid="uid://b5v0p8wq3xrqf" path="res://assetsNEW/music/musClear3.ogg" id="15_sj6iy"]
+[ext_resource type="Script" uid="uid://blnlio70ywtsk" path="res://assetsNEW/scenes/HUD/dancer.gd" id="16_1orak"]
+[ext_resource type="AudioStream" uid="uid://bfcqap4j4rxd7" path="res://assetsNEW/music/musOnto4.ogg" id="16_uncxq"]
+[ext_resource type="AudioStream" uid="uid://haqn40jl1dxr" path="res://assetsNEW/music/musW4.ogg" id="17_uncxq"]
+[ext_resource type="AudioStream" uid="uid://eetpw6i8ng88" path="res://assetsNEW/music/musWall.ogg" id="18_302uv"]
+[ext_resource type="AudioStream" uid="uid://r7mydeyjjs5f" path="res://assetsNEW/music/musClear4.ogg" id="19_6u8np"]
+[ext_resource type="AudioStream" uid="uid://cygomthbnvgi0" path="res://assetsNEW/music/musPeace.ogg" id="20_kx7wv"]
+[ext_resource type="AudioStream" uid="uid://qeq0ll67gpgv" path="res://assetsNEW/music/musBoss.ogg" id="21_xt56b"]
+[ext_resource type="AudioStream" uid="uid://bouyu2sb7d7tl" path="res://assetsNEW/music/musVictory.ogg" id="23_4t5av"]
+[ext_resource type="AudioStream" uid="uid://waijxwqw6fqj" path="res://assetsNEW/music/musGoodEnd.ogg" id="24_d7prq"]
+[ext_resource type="AudioStream" uid="uid://cyv4fdxfy2i2p" path="res://assetsNEW/music/musCredits.ogg" id="25_k0o1l"]
+[ext_resource type="AudioStream" uid="uid://b2g1afwnpdcfx" path="res://assetsNEW/music/musEndlessTitle.ogg" id="26_6kfy7"]
+[ext_resource type="AudioStream" uid="uid://ytfu6qk7s0gb" path="res://assetsNEW/music/musLullaby.ogg" id="26_x8h6o"]
+[ext_resource type="AudioStream" uid="uid://dqcd5vua4vsii" path="res://assetsNEW/music/musPhone.ogg" id="27_ycmgf"]
+[ext_resource type="AudioStream" uid="uid://sjwddaauyvso" path="res://assetsNEW/music/costume/musCostumeDrums1.ogg" id="29_x10l2"]
+[ext_resource type="AudioStream" uid="uid://drb3uomw4pnte" path="res://assetsNEW/music/musEndless.ogg" id="29_xnrq8"]
+[ext_resource type="AudioStream" uid="uid://cyt3q2n01cqwp" path="res://assetsNEW/music/musEndlessDemon.ogg" id="30_1585x"]
+[ext_resource type="AudioStream" uid="uid://b6pqf0qntk5nu" path="res://assetsNEW/music/costume/musCostumeKeys.ogg" id="30_qapqa"]
+[ext_resource type="AudioStream" uid="uid://i4u6rftvnkuo" path="res://assetsNEW/music/costume/musCostumeBigDrums.ogg" id="31_4m4no"]
+[ext_resource type="AudioStream" uid="uid://b2b0lynlebdni" path="res://assetsNEW/music/musEndlessLose.ogg" id="31_tjmwi"]
+[ext_resource type="AudioStream" uid="uid://u5snaip8tj8s" path="res://assetsNEW/music/costume/musCostumeBass1.ogg" id="32_o53li"]
+[ext_resource type="AudioStream" uid="uid://cb24055vuqgvw" path="res://assetsNEW/music/musEndlessResults.ogg" id="32_w5fl3"]
+[ext_resource type="AudioStream" uid="uid://bogjmdtm3ohlx" path="res://assetsNEW/music/soundTestExclusive/musCustom2.ogg" id="33_jxk37"]
+[ext_resource type="AudioStream" uid="uid://edswwiiry61i" path="res://assetsNEW/music/musGallery.ogg" id="33_k1wxf"]
+[ext_resource type="AudioStream" uid="uid://b7rshb5l7j8wj" path="res://assetsNEW/music/costume/musCostumeArps.ogg" id="33_xtiwm"]
+[ext_resource type="AudioStream" uid="uid://clkyutvl5e4x4" path="res://assetsNEW/music/musWP.ogg" id="34_4xx1o"]
+[ext_resource type="AudioStream" uid="uid://cd7n7kri7o22j" path="res://assetsNEW/music/costume/musCostumeKicks.ogg" id="34_8ro38"]
+[ext_resource type="AudioStream" uid="uid://bju772nhej4yu" path="res://assetsNEW/music/musCongrats.ogg" id="35_1yi18"]
+[ext_resource type="AudioStream" uid="uid://dbq02kvbctts2" path="res://assetsNEW/music/soundTestExclusive/musPhoneCallOG.ogg" id="35_6kfy7"]
+[ext_resource type="AudioStream" uid="uid://dke5wbgc7twv1" path="res://assetsNEW/music/costume/musCostumeDrums2.ogg" id="35_480i4"]
+[ext_resource type="AudioStream" uid="uid://chgdexv0we5w8" path="res://assetsNEW/music/costume/musCostumeChords.ogg" id="36_wv5ih"]
+[ext_resource type="AudioStream" uid="uid://g1gfvynw6jwm" path="res://assetsNEW/music/costume/musCostumeBass2.ogg" id="37_ns6ub"]
+[ext_resource type="AudioStream" uid="uid://dijtrtt6meg5q" path="res://assetsNEW/music/costume/musCostumeFlute.ogg" id="38_xxbx4"]
+[ext_resource type="AudioStream" uid="uid://ch03ihxukxqnj" path="res://assetsNEW/music/costume/musCostumeGuitar.ogg" id="39_77fd2"]
+[ext_resource type="AudioStream" uid="uid://b4cd50ifchdv0" path="res://assetsNEW/music/musEditor.ogg" id="47_qapqa"]
+[ext_resource type="AudioStream" uid="uid://caxlg0g5fmdpa" path="res://assetsNEW/music/minigames/musBort.ogg" id="48_4m4no"]
+[ext_resource type="AudioStream" uid="uid://cvlh0q7stb53s" path="res://assetsNEW/music/minigames/musMeowl.ogg" id="49_o53li"]
+[ext_resource type="AudioStream" uid="uid://nniiq8lm5pew" path="res://assetsNEW/music/minigames/musBingballMenu.ogg" id="50_xtiwm"]
+[ext_resource type="AudioStream" uid="uid://cdu30sh7sa0up" path="res://assetsNEW/music/minigames/musBingball.ogg" id="51_8ro38"]
+[ext_resource type="AudioStream" uid="uid://cjse2ren7tnos" path="res://assetsNEW/music/musKeygen.ogg" id="52_480i4"]
+[ext_resource type="AudioStream" uid="uid://byxpwbinx5oiu" path="res://assetsNEW/music/minigames/musBadGuys.ogg" id="53_dc0dn"]
+[ext_resource type="AudioStream" uid="uid://b8cmjxphg1ah0" path="res://assetsNEW/music/soundTestExclusive/musCustom.ogg" id="53_wv5ih"]
+[ext_resource type="AudioStream" uid="uid://d0pdpvf1ajgaj" path="res://assetsNEW/music/musCustomResults.ogg" id="54_ns6ub"]
+[ext_resource type="AudioStream" uid="uid://bjlqvww8ibh84" path="res://assetsNEW/music/minigames/musArtist.ogg" id="55_5bqr7"]
+[ext_resource type="AudioStream" uid="uid://5c37wudarr2a" path="res://assetsNEW/music/musOops.ogg" id="55_xxbx4"]
+[ext_resource type="Texture2D" uid="uid://bik5a35d8gxa7" path="res://assetsNEW/graphics/misc/sound_test_speakers.png" id="58_sdavh"]
+[ext_resource type="Texture2D" uid="uid://d1lnyovffqiun" path="res://assetsNEW/graphics/HUD/peak_sparkle.png" id="58_wpm4n"]
+[ext_resource type="AudioStream" uid="uid://bqkru2hg2gtn4" path="res://assetsNEW/music/musBasement.ogg" id="59_a16fk"]
+[ext_resource type="Texture2D" uid="uid://bp2p0ivpj3mg5" path="res://assetsNEW/graphics/misc/sound_test_cd.png" id="60_385ut"]
+[ext_resource type="AudioStream" uid="uid://bvxyv1er2qlov" path="res://assetsNEW/music/soundTestExclusive/musOnto4Old.ogg" id="60_gly5s"]
+[ext_resource type="Texture2D" uid="uid://dnu4byfl186mp" path="res://assetsNEW/graphics/misc/sound_test_hand.png" id="61_cg7uk"]
+[ext_resource type="AudioStream" uid="uid://jcd8mf4kv87g" path="res://assetsNEW/music/soundTestExclusive/musBonus.ogg" id="61_mvltm"]
+[ext_resource type="AudioStream" uid="uid://dncuss6ca4ka4" path="res://assetsNEW/music/soundTestExclusive/musCafe.ogg" id="62_mvltm"]
+[ext_resource type="PackedScene" uid="uid://fdyhubyvnc85" path="res://assetsNEW/scenes/menu_objects/frequency_visualizer.tscn" id="63_8mwus"]
+[ext_resource type="AudioStream" uid="uid://bin1781a508u6" path="res://assetsNEW/music/soundTestExclusive/musDowntown.ogg" id="63_ied5q"]
+[ext_resource type="AudioStream" uid="uid://i48nex08ku78" path="res://assetsNEW/music/soundTestExclusive/musSnowFun.ogg" id="64_cpt3o"]
+[ext_resource type="AudioStream" uid="uid://djbiogvvixxf5" path="res://assetsNEW/music/soundTestExclusive/musW1Jul2022.ogg" id="65_q7155"]
+[ext_resource type="AudioStream" uid="uid://cxom4oebjji0n" path="res://assetsNEW/music/soundTestExclusive/musW2PauseVar.ogg" id="66_5y7gj"]
+[ext_resource type="AudioStream" uid="uid://bwdhce0ebjbak" path="res://assetsNEW/music/soundTestExclusive/musTrailer.ogg" id="66_x4bsr"]
+[ext_resource type="AudioStream" uid="uid://c3kglwu6o6tah" path="res://assetsNEW/music/soundTestExclusive/musW4Jan2019.ogg" id="67_s0pab"]
+[ext_resource type="AudioStream" uid="uid://b2kjqodlbdnch" path="res://assetsNEW/music/soundTestExclusive/musJollyPark.ogg" id="68_xumvs"]
+[ext_resource type="Texture2D" uid="uid://dv74muuqfeiy0" path="res://assetsNEW/graphics/HUD/r_uncanny.png" id="70_5bqr7"]
+[ext_resource type="Texture2D" uid="uid://xqkbgqr0chte" path="res://assetsNEW/graphics/HUD/pause_sprite.png" id="70_w5tsh"]
+[ext_resource type="Texture2D" uid="uid://dnv8uh04owqul" path="res://assetsNEW/graphics/HUD/play_sprite.png" id="71_igk85"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="76_a16fk"]
+
+[sub_resource type="Resource" id="Resource_k0o1l"]
+resource_name = "Good Day to You!"
+script = ExtResource("2_d0pf4")
+name = "Good Day to You!"
+desc_key = "Startup"
+song = ExtResource("3_2hw8l")
+required_unlock = &""
+cd_color = Color(1, 0.7, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_jjvq6"]
+resource_name = "slop.mp3"
+script = ExtResource("2_d0pf4")
+name = "slop.mp3"
+desc_key = "Title"
+song = ExtResource("3_ve5e5")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_vvsm6"]
+resource_name = "Let's Take a Gander"
+script = ExtResource("2_d0pf4")
+name = "Let's Take a Gander"
+desc_key = "Demo"
+song = ExtResource("4_ugoda")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_ve5e5"]
+resource_name = "Golf Balls for Breakfast (Tutorial)"
+script = ExtResource("2_d0pf4")
+name = "Golf Balls for Breakfast (Tutorial)"
+desc_key = "W0"
+song = ExtResource("4_0myix")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_ufnxq"]
+resource_name = "Victory Zero"
+script = ExtResource("2_d0pf4")
+name = "Victory Zero"
+desc_key = "Clear0"
+song = ExtResource("5_ve5e5")
+required_unlock = &""
+cd_color = Color(1, 0.7, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_nu5kn"]
+resource_name = "WORLD INBOUND: Central Mix"
+script = ExtResource("2_d0pf4")
+name = "WORLD INBOUND: Central Mix"
+desc_key = "Onto1"
+song = ExtResource("6_jjvq6")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_soj2s"]
+resource_name = "Get Out There and Golf! (Golf Central)"
+script = ExtResource("2_d0pf4")
+name = "Get Out There and Golf! (Golf Central)"
+desc_key = "W1"
+song = ExtResource("7_ufnxq")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_3coba"]
+resource_name = "Victory One"
+script = ExtResource("2_d0pf4")
+name = "Victory One"
+desc_key = "Clear1"
+song = ExtResource("8_nu5kn")
+required_unlock = &""
+cd_color = Color(1, 0.7, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_ugoda"]
+resource_name = "WORLD INBOUND: City Mix"
+script = ExtResource("2_d0pf4")
+name = "WORLD INBOUND: City Mix"
+desc_key = "Onto2"
+song = ExtResource("9_soj2s")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_q1qc2"]
+resource_name = "Neon City Swing (Glowstick City)"
+script = ExtResource("2_d0pf4")
+name = "Neon City Swing (Glowstick City)"
+desc_key = "W2"
+song = ExtResource("10_3coba")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_80y52"]
+resource_name = "Victory Two"
+script = ExtResource("2_d0pf4")
+name = "Victory Two"
+desc_key = "Clear2"
+song = ExtResource("12_1orak")
+required_unlock = &""
+cd_color = Color(1, 0.7, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_67v4p"]
+resource_name = "WORLD INBOUND: Park Mix"
+script = ExtResource("2_d0pf4")
+name = "WORLD INBOUND: Park Mix"
+desc_key = "Onto3"
+song = ExtResource("13_80y52")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_pb04i"]
+resource_name = "Forever Fun Times (Chuckle Park)"
+script = ExtResource("2_d0pf4")
+name = "Forever Fun Times (Chuckle Park)"
+desc_key = "W3"
+song = ExtResource("14_67v4p")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_302uv"]
+resource_name = "Victory Three"
+script = ExtResource("2_d0pf4")
+name = "Victory Three"
+desc_key = "Clear3"
+song = ExtResource("15_sj6iy")
+required_unlock = &""
+cd_color = Color(1, 0.7, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_6u8np"]
+resource_name = "WORLD INBOUND: AHHHH!"
+script = ExtResource("2_d0pf4")
+name = "WORLD INBOUND: AHHHH!"
+desc_key = "Onto4"
+song = ExtResource("16_uncxq")
+required_unlock = &""
+cd_color = Color(0.925, 0.7, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_kx7wv"]
+resource_name = "CAN'T TURN BACK (Final Frontier)"
+script = ExtResource("2_d0pf4")
+name = "CAN'T TURN BACK (Final Frontier)"
+desc_key = "W4"
+song = ExtResource("17_uncxq")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_xt56b"]
+resource_name = "Mysterious Landmark?"
+script = ExtResource("2_d0pf4")
+name = "Mysterious Landmark?"
+desc_key = "Wall"
+song = ExtResource("18_302uv")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_2hw8l"]
+resource_name = "Victory Four"
+script = ExtResource("2_d0pf4")
+name = "Victory Four"
+desc_key = "Clear4"
+song = ExtResource("19_6u8np")
+required_unlock = &""
+cd_color = Color(1, 0.7, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_4t5av"]
+resource_name = "Blissful Nature (Elysian Fields...?)"
+script = ExtResource("2_d0pf4")
+name = "Blissful Nature (Elysian Fields...?)"
+desc_key = "Peace"
+song = ExtResource("20_kx7wv")
+required_unlock = &"songs_fields"
+cd_color = Color(0.925, 0.7, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_d7prq"]
+resource_name = "Trojan Warfare (Elysian Fields)"
+script = ExtResource("2_d0pf4")
+name = "Trojan Warfare (Elysian Fields)"
+desc_key = "W5"
+song = ExtResource("21_xt56b")
+required_unlock = &"songs_fields"
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_x8h6o"]
+resource_name = "Victory Final"
+script = ExtResource("2_d0pf4")
+name = "Victory Final"
+desc_key = "Clear5"
+song = ExtResource("23_4t5av")
+required_unlock = &"songs_fields"
+cd_color = Color(1, 0.7, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_ycmgf"]
+resource_name = "Unrelenting Dreams"
+script = ExtResource("2_d0pf4")
+name = "Unrelenting Dreams"
+desc_key = "Ending"
+song = ExtResource("24_d7prq")
+required_unlock = &"songs_fields"
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_xnrq8"]
+resource_name = "Canny's Lullaby"
+script = ExtResource("2_d0pf4")
+name = "Canny's Lullaby"
+desc_key = "Lullaby"
+song = ExtResource("26_x8h6o")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_sdavh"]
+resource_name = "Eternity Has To Start Somewhere"
+script = ExtResource("2_d0pf4")
+name = "Eternity Has To Start Somewhere"
+desc_key = "EndlessMenu"
+song = ExtResource("26_6kfy7")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_w5fl3"]
+resource_name = "Unending Uncanny (Endless Shuffle)"
+script = ExtResource("2_d0pf4")
+name = "Unending Uncanny (Endless Shuffle)"
+desc_key = "Endless"
+song = ExtResource("29_xnrq8")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_k1wxf"]
+resource_name = "Red Demon."
+script = ExtResource("2_d0pf4")
+name = "Red Demon."
+desc_key = "Demon"
+song = ExtResource("30_1585x")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_4xx1o"]
+resource_name = "! Game Over !"
+script = ExtResource("2_d0pf4")
+name = "! Game Over !"
+desc_key = "Lose"
+song = ExtResource("31_tjmwi")
+required_unlock = &""
+cd_color = Color(1, 0.7, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_1yi18"]
+resource_name = "Moment of Reflection"
+script = ExtResource("2_d0pf4")
+name = "Moment of Reflection"
+desc_key = "Results"
+song = ExtResource("32_w5fl3")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_4m4no"]
+resource_name = "From the Soul"
+script = ExtResource("2_d0pf4")
+name = "From the Soul"
+desc_key = "Editor"
+song = ExtResource("47_qapqa")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_ns6ub"]
+resource_name = "Manmade Machinations (Example World)"
+script = ExtResource("2_d0pf4")
+name = "Manmade Machinations (Example World)"
+desc_key = "Custom"
+song = ExtResource("53_wv5ih")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_w5tsh"]
+resource_name = "PROUD'N'LOUD (Example World)"
+script = ExtResource("2_d0pf4")
+name = "PROUD'N'LOUD (Example World)"
+desc_key = "Custom2"
+song = ExtResource("33_jxk37")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_xxbx4"]
+resource_name = "Performance Assessment"
+script = ExtResource("2_d0pf4")
+name = "Performance Assessment"
+desc_key = "CustomResults"
+song = ExtResource("54_ns6ub")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_37xwg"]
+resource_name = "I'll Follow You for Lightyears (Cosmic Championship)"
+script = ExtResource("2_d0pf4")
+name = "I'll Follow You for Lightyears (Cosmic Championship)"
+desc_key = "WP"
+song = ExtResource("34_4xx1o")
+required_unlock = &"songs_cosmic"
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_eihmo"]
+resource_name = "Ultimate Triumph"
+script = ExtResource("2_d0pf4")
+name = "Ultimate Triumph"
+desc_key = "Congrats"
+song = ExtResource("35_1yi18")
+required_unlock = &"songs_cosmic"
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="AudioStreamSynchronized" id="AudioStreamSynchronized_dc0dn"]
+stream_count = 11
+stream_0/stream = ExtResource("29_x10l2")
+stream_0/volume = 0.0
+stream_1/stream = ExtResource("30_qapqa")
+stream_1/volume = 0.0
+stream_2/stream = ExtResource("32_o53li")
+stream_2/volume = 0.0
+stream_3/stream = ExtResource("33_xtiwm")
+stream_3/volume = 0.0
+stream_4/stream = ExtResource("34_8ro38")
+stream_4/volume = 0.0
+stream_5/stream = ExtResource("35_480i4")
+stream_5/volume = 0.0
+stream_6/stream = ExtResource("36_wv5ih")
+stream_6/volume = 0.0
+stream_7/stream = ExtResource("37_ns6ub")
+stream_7/volume = 0.0
+stream_8/stream = ExtResource("38_xxbx4")
+stream_8/volume = 0.0
+stream_9/stream = ExtResource("39_77fd2")
+stream_9/volume = 0.0
+stream_10/stream = ExtResource("31_4m4no")
+stream_10/volume = 0.0
+
+[sub_resource type="Resource" id="Resource_8mwus"]
+resource_name = "My Luxurious Summer Villa"
+script = ExtResource("2_d0pf4")
+name = "My Luxurious Summer Villa"
+desc_key = "Costume"
+song = SubResource("AudioStreamSynchronized_dc0dn")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_8ro38"]
+resource_name = "Pretty Boy Parlor"
+script = ExtResource("2_d0pf4")
+name = "Pretty Boy Parlor"
+desc_key = "List"
+song = ExtResource("50_xtiwm")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_via3o"]
+resource_name = "A Long Way We've Come"
+script = ExtResource("2_d0pf4")
+name = "A Long Way We've Come"
+desc_key = "Gallery"
+song = ExtResource("33_k1wxf")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_1585x"]
+resource_name = "Waiting Lobby"
+script = ExtResource("2_d0pf4")
+name = "Waiting Lobby"
+desc_key = "Phone"
+song = ExtResource("27_ycmgf")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_tjmwi"]
+resource_name = "Tell Me, Mystery Man"
+script = ExtResource("2_d0pf4")
+name = "Tell Me, Mystery Man"
+desc_key = "Calling"
+song = ExtResource("35_6kfy7")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_xtiwm"]
+resource_name = "Fly! Fly and be Free!"
+script = ExtResource("2_d0pf4")
+name = "Fly! Fly and be Free!"
+desc_key = "Meowl"
+song = ExtResource("49_o53li")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_wpm4n"]
+resource_name = "The Heavens Are Full of Bad Guys"
+script = ExtResource("2_d0pf4")
+name = "The Heavens Are Full of Bad Guys"
+desc_key = "BadGuys"
+song = ExtResource("53_dc0dn")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_o53li"]
+resource_name = "BASHMANIA !!!"
+script = ExtResource("2_d0pf4")
+name = "BASHMANIA !!!"
+desc_key = "Bort"
+song = ExtResource("48_4m4no")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_glkrr"]
+resource_name = "Sickly Sweet Positivity"
+script = ExtResource("2_d0pf4")
+name = "Sickly Sweet Positivity"
+desc_key = "Artist"
+song = ExtResource("55_5bqr7")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_77fd2"]
+resource_name = "the best song"
+script = ExtResource("2_d0pf4")
+name = "the best song"
+desc_key = "Error"
+song = ExtResource("55_xxbx4")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_juw37"]
+resource_name = "I Mod This Video Game, This Funny Video Game"
+script = ExtResource("2_d0pf4")
+name = "I Mod This Video Game, This Funny Video Game"
+desc_key = "Modload"
+song = ExtResource("25_k0o1l")
+required_unlock = &""
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_wv5ih"]
+resource_name = "EERIE CAT GAME 2008 NO VIRUS FREE DOWNLOAD"
+script = ExtResource("2_d0pf4")
+name = "EERIE CAT GAME 2008 NO VIRUS FREE DOWNLOAD"
+desc_key = "Cracktro"
+song = ExtResource("52_480i4")
+required_unlock = &""
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_v1k03"]
+resource_name = "Tea and Ray"
+script = ExtResource("2_d0pf4")
+name = "Tea and Ray"
+desc_key = "Basement"
+song = ExtResource("59_a16fk")
+required_unlock = &"costume_nothing"
+cd_color = Color(1, 0.975, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_480i4"]
+resource_name = "BIG BOY BINGBALL"
+script = ExtResource("2_d0pf4")
+name = "BIG BOY BINGBALL"
+desc_key = "Pinball"
+song = ExtResource("51_8ro38")
+required_unlock = &"songs_fields"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_5bqr7"]
+resource_name = "WORLD INBOUND: Outpost Mix"
+script = ExtResource("2_d0pf4")
+name = "WORLD INBOUND: Outpost Mix"
+desc_key = "Onto4Old"
+song = ExtResource("60_gly5s")
+required_unlock = &"songs_fields"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_gly5s"]
+resource_name = "Go Go Crazy Juice"
+script = ExtResource("2_d0pf4")
+name = "Go Go Crazy Juice"
+desc_key = "Bonus"
+song = ExtResource("61_mvltm")
+required_unlock = &"songs_fields"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_ied5q"]
+resource_name = "mus_cafe"
+script = ExtResource("2_d0pf4")
+name = "mus_cafe"
+desc_key = "Cafe"
+song = ExtResource("62_mvltm")
+required_unlock = &"songs_fields"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_cpt3o"]
+resource_name = "Doobie Dabba Downtown"
+script = ExtResource("2_d0pf4")
+name = "Doobie Dabba Downtown"
+desc_key = "Downtown"
+song = ExtResource("63_ied5q")
+required_unlock = &"songs_fields"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_q7155"]
+resource_name = "Fun in Da Snow"
+script = ExtResource("2_d0pf4")
+name = "Fun in Da Snow"
+desc_key = "Winter"
+song = ExtResource("64_cpt3o")
+required_unlock = &"songs_fields"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_x4bsr"]
+resource_name = "Get Out There and Golf! [JULY 2022 MIX]"
+script = ExtResource("2_d0pf4")
+name = "Get Out There and Golf! [JULY 2022 MIX]"
+desc_key = "W1OG"
+song = ExtResource("65_q7155")
+required_unlock = &"songs_cosmic"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_5y7gj"]
+resource_name = "Neon City Swing [OLD PAUSE MIX]"
+script = ExtResource("2_d0pf4")
+name = "Neon City Swing [OLD PAUSE MIX]"
+desc_key = "W2Pause"
+song = ExtResource("66_5y7gj")
+required_unlock = &"songs_cosmic"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_xumvs"]
+resource_name = "Jolly Park"
+script = ExtResource("2_d0pf4")
+name = "Jolly Park"
+desc_key = "W3Jolly"
+song = ExtResource("68_xumvs")
+required_unlock = &"songs_cosmic"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_s0pab"]
+resource_name = "CAN'T TURN BACK [JANURARY 2019 MIX]"
+script = ExtResource("2_d0pf4")
+name = "CAN'T TURN BACK [JANURARY 2019 MIX]"
+desc_key = "W4OG"
+song = ExtResource("67_s0pab")
+required_unlock = &"songs_cosmic"
+cd_color = Color(0.7, 0.875, 1, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="Resource" id="Resource_a16fk"]
+resource_name = "Amazing Game"
+script = ExtResource("2_d0pf4")
+name = "Amazing Game"
+desc_key = "Trailer"
+song = ExtResource("66_x4bsr")
+required_unlock = &"songs_cosmic"
+cd_color = Color(0.75, 1, 0.7, 1)
+metadata/_custom_type_script = "uid://ctng3xmlf0hhp"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpt3o"]
+atlas = ExtResource("58_sdavh")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7155"]
+atlas = ExtResource("58_sdavh")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4bsr"]
+atlas = ExtResource("58_sdavh")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5y7gj"]
+atlas = ExtResource("58_sdavh")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s0pab"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cpt3o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7155")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4bsr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5y7gj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5y7gj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5y7gj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5y7gj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5y7gj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5y7gj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5y7gj")
+}],
+"loop": true,
+"name": &"bump",
+"speed": 10.0
+}]
+
+[sub_resource type="Animation" id="Animation_wpm4n"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.143348, 0.0134638, 0.00688038, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_8mwus"]
+resource_name = "color_cycle"
+length = 14.0
+loop_mode = 1
+step = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 4, 6, 8, 10, 12),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.143348, 0.0134638, 0.00688038, 1), Color(0.141027, 0.0599234, 0.00309231, 1), Color(0.125491, 0.0932884, 0.00108901, 1), Color(0.0386277, 0.0852165, 0.00544652, 1), Color(3.4594e-08, 0.0625715, 0.0847927, 1), Color(0.0597771, 0.0234842, 0.0946816, 1), Color(0.114036, 4.36185e-08, 0.0511524, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_385ut"]
+_data = {
+&"RESET": SubResource("Animation_wpm4n"),
+&"color_cycle": SubResource("Animation_8mwus")
+}
+
+[sub_resource type="Curve" id="Curve_385ut"]
+_data = [Vector2(0, 0), 0.0, 0.0278641, 0, 0, Vector2(0.5, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -5.97891, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cg7uk"]
+atlas = ExtResource("60_385ut")
+region = Rect2(0, 0, 128, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sdavh"]
+atlas = ExtResource("60_385ut")
+region = Rect2(128, 0, 128, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6kfy7"]
+atlas = ExtResource("60_385ut")
+region = Rect2(256, 0, 128, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jxk37"]
+atlas = ExtResource("60_385ut")
+region = Rect2(384, 0, 128, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w5tsh"]
+atlas = ExtResource("60_385ut")
+region = Rect2(0, 126, 128, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_igk85"]
+atlas = ExtResource("60_385ut")
+region = Rect2(128, 126, 128, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5bqr7"]
+atlas = ExtResource("60_385ut")
+region = Rect2(256, 126, 128, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glkrr"]
+atlas = ExtResource("60_385ut")
+region = Rect2(384, 126, 128, 126)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gly5s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cg7uk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sdavh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6kfy7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jxk37")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w5tsh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_igk85")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5bqr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_glkrr")
+}],
+"loop": true,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gly5s"]
+atlas = ExtResource("61_cg7uk")
+region = Rect2(0, 0, 48, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mvltm"]
+atlas = ExtResource("61_cg7uk")
+region = Rect2(48, 0, 48, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ied5q"]
+atlas = ExtResource("61_cg7uk")
+region = Rect2(48, 24, 48, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cpt3o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gly5s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mvltm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ied5q")
+}],
+"loop": false,
+"name": &"poke",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ied5q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mvltm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gly5s")
+}],
+"loop": false,
+"name": &"unpoke",
+"speed": 20.0
+}]
+
+[sub_resource type="Animation" id="Animation_nbbs5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.140625, 0.140625)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:skew")
+tracks/1/interp = 3
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(646, 438)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("15_gwuk5")]
+}
+
+[sub_resource type="Animation" id="Animation_f1nff"]
+resource_name = "dancing"
+length = 0.8
+loop_mode = 1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(0.109375, 0.160156), Vector2(0.171875, 0.0886361), Vector2(0.109375, 0.160156), Vector2(0.171875, 0.0886361), Vector2(0.109375, 0.160156)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:skew")
+tracks/1/interp = 3
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0.324631, 0.0, -0.324631, 0.0, 0.324631]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(656, 328), Vector2(640, 344), Vector2(632, 328), Vector2(640, 344), Vector2(656, 328)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = false
+tracks/3/path = NodePath(".:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("15_gwuk5")]
+}
+
+[sub_resource type="Animation" id="Animation_gly5s"]
+resource_name = "paused"
+length = 0.8
+loop_mode = 1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(0.16, 0.16)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:skew")
+tracks/1/interp = 3
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [Vector2(640, 328)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = false
+tracks/3/path = NodePath(".:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("70_5bqr7")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wcfpd"]
+_data = {
+&"RESET": SubResource("Animation_nbbs5"),
+&"dancing": SubResource("Animation_f1nff"),
+&"paused": SubResource("Animation_gly5s")
+}
+
+[sub_resource type="Animation" id="Animation_glkrr"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PausePlay:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("70_w5tsh")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PausePlay:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PausePlay:texture_normal")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("71_igk85")]
+}
+
+[sub_resource type="Animation" id="Animation_igk85"]
+resource_name = "pause"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PausePlay:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0666667, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = false
+tracks/1/path = NodePath("PausePlay:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("71_igk85"), ExtResource("70_w5tsh")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PausePlay:texture_normal")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("70_w5tsh"), ExtResource("71_igk85")]
+}
+
+[sub_resource type="Animation" id="Animation_5bqr7"]
+resource_name = "play"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PausePlay:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0666667, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.2, 1.2), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = false
+tracks/1/path = NodePath("PausePlay:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("71_igk85"), ExtResource("70_w5tsh")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PausePlay:texture_normal")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("71_igk85"), ExtResource("70_w5tsh")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gly5s"]
+_data = {
+&"RESET": SubResource("Animation_glkrr"),
+&"pause": SubResource("Animation_igk85"),
+&"play": SubResource("Animation_5bqr7")
+}
+
+[node name="SoundTest" type="Node2D" node_paths=PackedStringArray("dancer", "button_group")]
+script = ExtResource("1_d5rji")
+songs = Array[ExtResource("2_d0pf4")]([SubResource("Resource_k0o1l"), SubResource("Resource_jjvq6"), SubResource("Resource_vvsm6"), SubResource("Resource_ve5e5"), SubResource("Resource_ufnxq"), SubResource("Resource_nu5kn"), SubResource("Resource_soj2s"), SubResource("Resource_3coba"), SubResource("Resource_ugoda"), SubResource("Resource_q1qc2"), SubResource("Resource_80y52"), SubResource("Resource_67v4p"), SubResource("Resource_pb04i"), SubResource("Resource_302uv"), SubResource("Resource_6u8np"), SubResource("Resource_kx7wv"), SubResource("Resource_xt56b"), SubResource("Resource_2hw8l"), SubResource("Resource_4t5av"), SubResource("Resource_d7prq"), SubResource("Resource_x8h6o"), SubResource("Resource_ycmgf"), SubResource("Resource_xnrq8"), SubResource("Resource_sdavh"), SubResource("Resource_w5fl3"), SubResource("Resource_k1wxf"), SubResource("Resource_4xx1o"), SubResource("Resource_1yi18"), SubResource("Resource_4m4no"), SubResource("Resource_ns6ub"), SubResource("Resource_w5tsh"), SubResource("Resource_xxbx4"), SubResource("Resource_37xwg"), SubResource("Resource_eihmo"), SubResource("Resource_8mwus"), SubResource("Resource_8ro38"), SubResource("Resource_via3o"), SubResource("Resource_1585x"), SubResource("Resource_tjmwi"), SubResource("Resource_xtiwm"), SubResource("Resource_wpm4n"), SubResource("Resource_o53li"), SubResource("Resource_glkrr"), SubResource("Resource_77fd2"), SubResource("Resource_juw37"), SubResource("Resource_wv5ih"), SubResource("Resource_v1k03"), SubResource("Resource_480i4"), SubResource("Resource_5bqr7"), SubResource("Resource_gly5s"), SubResource("Resource_ied5q"), SubResource("Resource_cpt3o"), SubResource("Resource_q7155"), SubResource("Resource_x4bsr"), SubResource("Resource_5y7gj"), SubResource("Resource_xumvs"), SubResource("Resource_s0pab"), SubResource("Resource_a16fk")])
+dancer = NodePath("Node2D/dancer")
+music = -2
+button_group = NodePath("ScrollContainer/VBoxContainer")
+
+[node name="Background" type="Node2D" parent="."]
+
+[node name="Speakers" type="Node2D" parent="Background"]
+modulate = Color(0.5, 0.5, 0.5, 1)
+position = Vector2(256, 0)
+
+[node name="Speaker1" type="AnimatedSprite2D" parent="Background/Speakers"]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker2" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(128, 0)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker3" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(256, 0)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker4" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(384, 0)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker5" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(0, 128)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker6" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(128, 128)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker7" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(256, 128)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker8" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(384, 128)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker9" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(0, 256)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker10" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(128, 256)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker11" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(256, 256)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker12" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(384, 256)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker13" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(0, 384)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker14" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(128, 384)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker15" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(256, 384)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Speaker16" type="AnimatedSprite2D" parent="Background/Speakers"]
+position = Vector2(384, 384)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_s0pab")
+animation = &"bump"
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Background"]
+modulate = Color(1, 1, 1, 0.333)
+color = Color(0.143348, 0.0134638, 0.00688038, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Background/Polygon2D"]
+libraries = {
+&"": SubResource("AnimationLibrary_385ut")
+}
+autoplay = "color_cycle"
+
+[node name="Twinkles" type="CPUParticles2D" parent="Background"]
+position = Vector2(512, 256)
+amount = 12
+texture = ExtResource("58_wpm4n")
+emission_shape = 3
+emission_rect_extents = Vector2(256, 256)
+gravity = Vector2(0, 0)
+angular_velocity_min = -360.0
+angular_velocity_max = 360.0
+orbit_velocity_min = -0.25
+orbit_velocity_max = 0.25
+radial_accel_min = -256.0
+radial_accel_max = 256.0
+tangential_accel_min = -256.0
+tangential_accel_max = 256.0
+angle_max = 360.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_385ut")
+
+[node name="Visualizer" type="Node2D" parent="."]
+position = Vector2(464, 504)
+
+[node name="FrequencyVisualizer1" parent="Visualizer" instance=ExtResource("63_8mwus")]
+modulate = Color(1, 0.424883, 0.345046, 1)
+to_hz = 40.0
+
+[node name="FrequencyVisualizer2" parent="Visualizer" instance=ExtResource("63_8mwus")]
+modulate = Color(1, 0.562511, 0.329423, 1)
+position = Vector2(40, 0)
+from_hz = 40.0
+to_hz = 100.0
+
+[node name="FrequencyVisualizer3" parent="Visualizer" instance=ExtResource("63_8mwus")]
+modulate = Color(0.999633, 0.796767, 0.272561, 1)
+position = Vector2(80, 0)
+from_hz = 100.0
+to_hz = 300.0
+
+[node name="FrequencyVisualizer4" parent="Visualizer" instance=ExtResource("63_8mwus")]
+modulate = Color(0.665406, 1, 0.429819, 1)
+position = Vector2(120, 0)
+from_hz = 300.0
+to_hz = 500.0
+
+[node name="FrequencyVisualizer5" parent="Visualizer" instance=ExtResource("63_8mwus")]
+modulate = Color(0.388853, 1, 0.8502, 1)
+position = Vector2(160, 0)
+from_hz = 500.0
+to_hz = 750.0
+
+[node name="FrequencyVisualizer6" parent="Visualizer" instance=ExtResource("63_8mwus")]
+modulate = Color(0.520298, 0.753989, 1, 1)
+position = Vector2(200, 0)
+from_hz = 750.0
+to_hz = 1500.0
+
+[node name="FrequencyVisualizer7" parent="Visualizer" instance=ExtResource("63_8mwus")]
+modulate = Color(0.811579, 0.621628, 1, 1)
+position = Vector2(240, 0)
+from_hz = 1500.0
+to_hz = 3000.0
+
+[node name="FrequencyVisualizer8" parent="Visualizer" instance=ExtResource("63_8mwus")]
+modulate = Color(1, 0.49146, 0.784559, 1)
+position = Vector2(280, 0)
+from_hz = 3000.0
+to_hz = 6000.0
+
+[node name="CD" type="AnimatedSprite2D" parent="."]
+position = Vector2(376, 232)
+sprite_frames = SubResource("SpriteFrames_gly5s")
+
+[node name="PauseMix" type="TextureButton" parent="CD"]
+custom_minimum_size = Vector2(128, 128)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -135.0
+offset_bottom = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Poker" type="AnimatedSprite2D" parent="CD"]
+position = Vector2(-30, -37)
+rotation = -1.57079
+sprite_frames = SubResource("SpriteFrames_cpt3o")
+animation = &"poke"
+flip_v = true
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("76_a16fk")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 13
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+offset_left = 496.0
+offset_top = 16.0
+offset_right = 752.0
+offset_bottom = 368.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+
+[node name="NowPlaying" type="Label" parent="."]
+offset_left = 280.0
+offset_top = 69.0
+offset_right = 472.0
+offset_bottom = 93.0
+theme_override_fonts/font = ExtResource("14_q1qc2")
+text = "MENU_SoundPlaying"
+autowrap_mode = 3
+
+[node name="PauseMix" type="Label" parent="."]
+visible = false
+offset_left = 264.0
+offset_top = 176.0
+offset_right = 344.0
+offset_bottom = 240.0
+rotation = -0.0698132
+theme_override_fonts/font = ExtResource("14_q1qc2")
+theme_override_font_sizes/font_size = 12
+text = "MENU_SoundPauseMix"
+autowrap_mode = 3
+
+[node name="Name" type="Label" parent="."]
+offset_left = 280.0
+offset_top = 93.0
+offset_right = 496.0
+offset_bottom = 192.0
+theme_override_fonts/font = ExtResource("14_q1qc2")
+theme_override_font_sizes/font_size = 18
+text = "-"
+autowrap_mode = 3
+
+[node name="Description" type="Label" parent="."]
+offset_left = 280.0
+offset_top = 384.0
+offset_right = 640.0
+offset_bottom = 496.0
+theme_override_fonts/font = ExtResource("14_q1qc2")
+theme_override_font_sizes/font_size = 14
+text = "-"
+autowrap_mode = 3
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(-264, -6)
+
+[node name="dancer" type="Sprite2D" parent="Node2D" node_paths=PackedStringArray("player_override")]
+position = Vector2(646, 438)
+scale = Vector2(0.140625, 0.140625)
+texture = ExtResource("15_gwuk5")
+script = ExtResource("16_1orak")
+player_override = NodePath("../../Music")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Node2D/dancer"]
+libraries = {
+&"": SubResource("AnimationLibrary_wcfpd")
+}
+autoplay = "paused"
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+bus = &"Analyzer"
+
+[node name="PausePlay" type="TextureButton" parent="."]
+offset_left = 688.0
+offset_top = 384.0
+offset_right = 754.0
+offset_bottom = 450.0
+pivot_offset = Vector2(33, 33)
+texture_normal = ExtResource("71_igk85")
+
+[node name="PausePlayAnim" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_gly5s")
+}
+
+[connection signal="pressed" from="CD/PauseMix" to="." method="_on_pause_mix_pressed"]
+[connection signal="finished" from="Music" to="." method="_on_music_finished"]
+[connection signal="button_down" from="PausePlay" to="." method="_on_pause_play_button_down"]

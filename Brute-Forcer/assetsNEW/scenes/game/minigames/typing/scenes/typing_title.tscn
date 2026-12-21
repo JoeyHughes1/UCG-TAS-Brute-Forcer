@@ -1,0 +1,98 @@
+[gd_scene load_steps=5 format=3 uid="uid://dkorkmkopp5k7"]
+
+[ext_resource type="Script" uid="uid://bicvu4vw6xbtb" path="res://assetsNEW/scenes/game/minigames/typing/scenes/typing_title.gd" id="1_q28tl"]
+[ext_resource type="Texture2D" uid="uid://baw3vvt3gi1yy" path="res://assetsNEW/graphics/minigames/typing/bgas_logo.png" id="2_lddp5"]
+[ext_resource type="AudioStream" uid="uid://cw0y4ybfw7olg" path="res://assetsNEW/music/minigames/musTyping.ogg" id="2_q28tl"]
+[ext_resource type="FontFile" uid="uid://ctfksye0kw1g6" path="res://assetsNEW/fonts/novem___.ttf" id="3_i50yl"]
+
+[node name="TypingTitle" type="Node2D" node_paths=PackedStringArray("button_group")]
+script = ExtResource("1_q28tl")
+button_group = NodePath("Buttons")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(512, 152)
+texture = ExtResource("2_lddp5")
+
+[node name="Text" type="Node2D" parent="."]
+
+[node name="Label" type="Label" parent="Text"]
+offset_left = 320.0
+offset_top = 256.0
+offset_right = 704.0
+offset_bottom = 304.0
+theme_override_fonts/font = ExtResource("3_i50yl")
+text = "Select Difficulty:"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="Text"]
+offset_left = 336.0
+offset_top = 400.0
+offset_right = 432.0
+offset_bottom = 464.0
+theme_override_fonts/font = ExtResource("3_i50yl")
+text = "Score starts at
+0"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label3" type="Label" parent="Text"]
+offset_left = 464.0
+offset_top = 400.0
+offset_right = 560.0
+offset_bottom = 464.0
+theme_override_fonts/font = ExtResource("3_i50yl")
+text = "Score starts at
+50000"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label4" type="Label" parent="Text"]
+offset_left = 592.0
+offset_top = 400.0
+offset_right = 688.0
+offset_bottom = 464.0
+theme_override_fonts/font = ExtResource("3_i50yl")
+text = "Score starts at
+100000"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Buttons" type="Node2D" parent="."]
+
+[node name="0" type="Button" parent="Buttons"]
+offset_left = 336.0
+offset_top = 320.0
+offset_right = 432.0
+offset_bottom = 384.0
+text = "Regular"
+autowrap_mode = 3
+
+[node name="5" type="Button" parent="Buttons"]
+offset_left = 464.0
+offset_top = 320.0
+offset_right = 560.0
+offset_bottom = 384.0
+text = "Bad"
+autowrap_mode = 3
+
+[node name="10" type="Button" parent="Buttons"]
+offset_left = 592.0
+offset_top = 320.0
+offset_right = 688.0
+offset_bottom = 384.0
+text = "Very Very Bad"
+autowrap_mode = 3
+
+[node name="mus" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_q28tl")
+autoplay = true
+bus = &"Music"

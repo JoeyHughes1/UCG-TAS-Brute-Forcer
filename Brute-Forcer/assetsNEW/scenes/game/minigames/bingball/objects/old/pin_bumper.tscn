@@ -1,0 +1,47 @@
+[gd_scene load_steps=7 format=3 uid="uid://ry22lde2h7ld"]
+
+[ext_resource type="Script" uid="uid://dq6v58qrhmsts" path="res://assetsNEW/scenes/game/minigames/bingball/objects/old/pin_bumper.gd" id="1_bswgb"]
+[ext_resource type="Texture2D" uid="uid://cwdruu56y3oic" path="res://assetsNEW/graphics/minigames/bingball/bumper_base.png" id="1_iexky"]
+[ext_resource type="Texture2D" uid="uid://blreauq0nuvpy" path="res://assetsNEW/graphics/minigames/bingball/bumper_unlit.png" id="2_ks7m6"]
+[ext_resource type="Texture2D" uid="uid://c665ofwf4nj4k" path="res://assetsNEW/graphics/minigames/bingball/bumper_lit.png" id="3_gqhr5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_08ium"]
+radius = 24.0832
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qmoq8"]
+radius = 22.0907
+
+[node name="PinBumper" type="Area2D"]
+collision_mask = 2
+monitorable = false
+script = ExtResource("1_bswgb")
+color = Color(1, 0.308265, 0.244321, 1)
+score = 100
+bump_force = 800.0
+bump_speed = 120.0
+recover_time = 0.1
+
+[node name="ActivateShape" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_08ium")
+debug_color = Color(0.978336, 0, 0.397004, 0.42)
+
+[node name="BumperBody" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape" type="CollisionShape2D" parent="BumperBody"]
+shape = SubResource("CircleShape2D_qmoq8")
+
+[node name="BumperBase" type="Sprite2D" parent="BumperBody"]
+unique_name_in_owner = true
+texture = ExtResource("1_iexky")
+
+[node name="BumperUnlit" type="Sprite2D" parent="BumperBody/BumperBase"]
+unique_name_in_owner = true
+modulate = Color(1, 0.308265, 0.244321, 1)
+texture = ExtResource("2_ks7m6")
+
+[node name="BumperLit" type="Sprite2D" parent="BumperBody/BumperBase"]
+unique_name_in_owner = true
+modulate = Color(1, 0.308265, 0.244321, 0)
+texture = ExtResource("3_gqhr5")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,1087 @@
+[gd_scene load_steps=94 format=3 uid="uid://imbguxmhw1qp"]
+
+[ext_resource type="Script" uid="uid://curs5jrthfc7p" path="res://assetsNEW/scenes/game/minigames/catartist/scenes/paint.gd" id="1_aijhf"]
+[ext_resource type="Script" uid="uid://dhy1a4it8i341" path="res://assetsNEW/scenes/game/minigames/catartist/artist_dialogue.gd" id="2_j12p0"]
+[ext_resource type="Script" uid="uid://7olpoelmqytb" path="res://assetsNEW/scenes/game/minigames/catartist/artist_line.gd" id="3_emyum"]
+[ext_resource type="AudioStream" uid="uid://bjlqvww8ibh84" path="res://assetsNEW/music/minigames/musArtist.ogg" id="3_l2bd1"]
+[ext_resource type="Texture2D" uid="uid://mh3qa58y6gsy" path="res://assetsNEW/graphics/minigames/catartist/brush_1px_normal.png" id="4_72p4i"]
+[ext_resource type="Texture2D" uid="uid://x30lgy5mi1kc" path="res://assetsNEW/graphics/minigames/catartist/wood.png" id="4_mxem3"]
+[ext_resource type="Texture2D" uid="uid://chalx7r7q2r5" path="res://assetsNEW/graphics/minigames/catartist/catartist.png" id="5_6gdqa"]
+[ext_resource type="Texture2D" uid="uid://di4jkvt166n5s" path="res://assetsNEW/graphics/HUD/hud_border.png" id="5_iee4o"]
+[ext_resource type="Texture2D" uid="uid://cicemc58twu1s" path="res://assetsNEW/graphics/minigames/catartist/brush_1px_pressed.png" id="5_l2bd1"]
+[ext_resource type="Texture2D" uid="uid://c1vo1fv6oqdn" path="res://assetsNEW/graphics/HUD/logo_small/logo_small_en.png" id="6_f2pbl"]
+[ext_resource type="Texture2D" uid="uid://cd2kscqp4mj3i" path="res://assetsNEW/graphics/minigames/catartist/brush_3px_normal.png" id="6_p3bhj"]
+[ext_resource type="Texture2D" uid="uid://yb3vtxqaxdli" path="res://assetsNEW/graphics/minigames/catartist/brush_3px_pressed.png" id="7_j2e7f"]
+[ext_resource type="Texture2D" uid="uid://btvhmyxh3o60b" path="res://assetsNEW/graphics/minigames/catartist/brush_5px_normal.png" id="8_j2e7f"]
+[ext_resource type="Texture2D" uid="uid://dfvvaps4o4ed2" path="res://assetsNEW/graphics/minigames/catartist/brush_7px_normal.png" id="8_njkt2"]
+[ext_resource type="Texture2D" uid="uid://bhjg047lorrp1" path="res://assetsNEW/graphics/minigames/catartist/brush_7px_pressed.png" id="9_mxem3"]
+[ext_resource type="Texture2D" uid="uid://qpmjkblebanf" path="res://assetsNEW/graphics/minigames/catartist/brush_5px_pressed.png" id="9_njkt2"]
+[ext_resource type="Texture2D" uid="uid://bbuqeaikfe2fh" path="res://assetsNEW/graphics/menu/extras/dialogue_next.png" id="10_l2bd1"]
+[ext_resource type="Texture2D" uid="uid://bg4wwjls2hvo3" path="res://assetsNEW/graphics/minigames/catartist/draw_mode_pencil.png" id="17_bljhb"]
+[ext_resource type="Texture2D" uid="uid://bn8oq4omu3jbl" path="res://assetsNEW/graphics/minigames/catartist/berry.png" id="17_vu8v0"]
+[ext_resource type="Texture2D" uid="uid://i3yu164ofnqg" path="res://assetsNEW/graphics/minigames/catartist/draw_mode_erasor.png" id="18_wp07l"]
+[ext_resource type="FontFile" uid="uid://bb152qtgi78wm" path="res://assetsNEW/fonts/times new roman.ttf" id="18_xfbcb"]
+[ext_resource type="Theme" uid="uid://dfha4igdmc07l" path="res://assetsNEW/graphics/themes/catart.tres" id="19_vu8v0"]
+[ext_resource type="Texture2D" uid="uid://cvq3ro7eijgur" path="res://assetsNEW/graphics/minigames/catartist/draw_mode_bucket.png" id="19_ykt15"]
+[ext_resource type="Texture2D" uid="uid://c31m1tqxdklqy" path="res://assetsNEW/graphics/minigames/catartist/draw_mode_bucket_selected.png" id="20_qax1a"]
+[ext_resource type="AudioStream" uid="uid://xpocvdx7shcn" path="res://assetsNEW/sounds/minigame/berry_talk_1.ogg" id="20_r7puo"]
+[ext_resource type="Shader" uid="uid://caoj0g774nm50" path="res://assetsNEW/graphics/shaders/magenta_rainbow.gdshader" id="20_wp07l"]
+[ext_resource type="AudioStream" uid="uid://c818152kdo2j1" path="res://assetsNEW/sounds/minigame/berry_talk_2.ogg" id="21_d2xkm"]
+[ext_resource type="AudioStream" uid="uid://bdd4o3f0kn4nn" path="res://assetsNEW/sounds/minigame/berry_talk_3.ogg" id="22_bljhb"]
+[ext_resource type="AudioStream" uid="uid://cnjewwixynx2h" path="res://assetsNEW/sounds/minigame/berry_talk_4.ogg" id="23_wp07l"]
+[ext_resource type="AudioStream" uid="uid://dqf52yomtavw5" path="res://assetsNEW/sounds/minigame/berry_goodbye.ogg" id="27_weww2"]
+[ext_resource type="AudioStream" uid="uid://dkio31h78axwc" path="res://assetsNEW/sounds/minigame/catartist_dingdong.ogg" id="28_lobtd"]
+
+[sub_resource type="Resource" id="Resource_d8n31"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionDraw1"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"sad"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_7ga4n"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionDraw2"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"point_up"
+talk_time = 2.0
+talk_sprite_flip = true
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_ogrs2"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionDraw3"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"dance"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_j604m"]
+resource_name = "Art Tips"
+script = ExtResource("2_j12p0")
+lines = Array[ExtResource("3_emyum")]([SubResource("Resource_d8n31"), SubResource("Resource_7ga4n"), SubResource("Resource_ogrs2")])
+metadata/_custom_type_script = "uid://dhy1a4it8i341"
+
+[sub_resource type="Resource" id="Resource_lobtd"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistCostumes1"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"talk"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_re4nj"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistCostumes2"
+fly_animation = &"idle"
+fly_position = Vector2(360, 200)
+fly_time = 1.0
+fly_sprite_flip = true
+talk_animation = &"point_up"
+talk_time = 2.0
+talk_sprite_flip = true
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_ykt15"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistCostumes3"
+fly_animation = &"idle"
+fly_position = Vector2(300, 410)
+fly_time = 1.0
+fly_sprite_flip = false
+talk_animation = &"point_down"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_qax1a"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistCostumes4"
+fly_animation = &"idle"
+fly_position = Vector2(300, 410)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"dance"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_n5eow"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistCostumes5"
+fly_animation = &"idle"
+fly_position = Vector2(410, 300)
+fly_time = 1.0
+fly_sprite_flip = false
+talk_animation = &"talk"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_37lh7"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistCostumes6"
+fly_animation = &"idle"
+fly_position = Vector2(410, 300)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"sad"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_f3fdb"]
+resource_name = "Costumes"
+script = ExtResource("2_j12p0")
+lines = Array[ExtResource("3_emyum")]([SubResource("Resource_lobtd"), SubResource("Resource_re4nj"), SubResource("Resource_ykt15"), SubResource("Resource_qax1a"), SubResource("Resource_n5eow"), SubResource("Resource_37lh7")])
+metadata/_custom_type_script = "uid://dhy1a4it8i341"
+
+[sub_resource type="Resource" id="Resource_2blaj"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionExit1"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"wave"
+talk_time = 1.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_4eoqh"]
+resource_name = "Exit"
+script = ExtResource("2_j12p0")
+lines = Array[ExtResource("3_emyum")]([SubResource("Resource_2blaj")])
+metadata/_custom_type_script = "uid://dhy1a4it8i341"
+
+[sub_resource type="Resource" id="Resource_31oen"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionMean1"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"sad"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_wrliw"]
+resource_name = "Mean"
+script = ExtResource("2_j12p0")
+lines = Array[ExtResource("3_emyum")]([SubResource("Resource_31oen")])
+metadata/_custom_type_script = "uid://dhy1a4it8i341"
+
+[sub_resource type="Resource" id="Resource_1qmij"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionSave1"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"point_up"
+talk_time = 2.0
+talk_sprite_flip = true
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_s5evg"]
+resource_name = "Save"
+script = ExtResource("2_j12p0")
+lines = Array[ExtResource("3_emyum")]([SubResource("Resource_1qmij")])
+metadata/_custom_type_script = "uid://dhy1a4it8i341"
+
+[sub_resource type="Resource" id="Resource_r7puo"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistTutorial1"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 1.0
+fly_sprite_flip = false
+talk_animation = &"talk"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_j12p0"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistTutorial2"
+fly_animation = &"idle"
+fly_position = Vector2(320, 200)
+fly_time = 1.0
+fly_sprite_flip = true
+talk_animation = &"point_up"
+talk_time = 2.0
+talk_sprite_flip = true
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_emyum"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistTutorial3"
+fly_animation = &"idle"
+fly_position = Vector2(300, 180)
+fly_time = 1.0
+fly_sprite_flip = false
+talk_animation = &"point_up"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_bljhb"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistTutorial4"
+fly_animation = &"point_down"
+fly_position = Vector2(300, 180)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"point_down"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_wp07l"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistTutorial5"
+fly_animation = &"idle"
+fly_position = Vector2(300, 410)
+fly_time = 1.0
+fly_sprite_flip = false
+talk_animation = &"point_up"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_weww2"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtAssistTutorial6"
+fly_animation = &"point_down"
+fly_position = Vector2(300, 410)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"point_down"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_d2xkm"]
+resource_name = "Tutorial"
+script = ExtResource("2_j12p0")
+lines = Array[ExtResource("3_emyum")]([SubResource("Resource_r7puo"), SubResource("Resource_j12p0"), SubResource("Resource_emyum"), SubResource("Resource_bljhb"), SubResource("Resource_wp07l"), SubResource("Resource_weww2")])
+metadata/_custom_type_script = "uid://dhy1a4it8i341"
+
+[sub_resource type="Resource" id="Resource_mdkj4"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionWho1"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"sad"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_dbhok"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionWho2"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"talk"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_klgls"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionWho3"
+fly_animation = &"idle"
+fly_position = Vector2(208, 80)
+fly_time = 0.0
+fly_sprite_flip = false
+talk_animation = &"dance"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_okc3o"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionWho4"
+fly_animation = &"idle"
+fly_position = Vector2(350, 150)
+fly_time = 1.0
+fly_sprite_flip = false
+talk_animation = &"sad"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_jgpki"]
+script = ExtResource("3_emyum")
+text = "MINIGAME_ArtOptionWho5"
+fly_animation = &"idle"
+fly_position = Vector2(350, 150)
+fly_time = 2.0
+fly_sprite_flip = false
+talk_animation = &"wave"
+talk_time = 2.0
+talk_sprite_flip = false
+metadata/_custom_type_script = "uid://7olpoelmqytb"
+
+[sub_resource type="Resource" id="Resource_fkh8f"]
+resource_name = "Who"
+script = ExtResource("2_j12p0")
+lines = Array[ExtResource("3_emyum")]([SubResource("Resource_mdkj4"), SubResource("Resource_dbhok"), SubResource("Resource_klgls"), SubResource("Resource_okc3o"), SubResource("Resource_jgpki")])
+metadata/_custom_type_script = "uid://dhy1a4it8i341"
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_6gdqa"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vu8v0"]
+draw_center = false
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_omnot"]
+draw_center = false
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gjgul"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_vu8v0"]
+
+[sub_resource type="Gradient" id="Gradient_wp07l"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 0.125568, 0.319556, 0.499366, 0.680199, 0.872196, 1)
+colors = PackedColorArray(1, 0.356109, 0.28905, 1, 0.989257, 0.65742, 0.366381, 1, 0.992157, 1, 0.298039, 1, 0.564706, 0.921569, 0.329412, 1, 0.368627, 0.886275, 0.776471, 1, 0.87451, 0.556863, 1, 1, 1, 0.356863, 0.290196, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_weww2"]
+gradient = SubResource("Gradient_wp07l")
+width = 32
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_weww2"]
+shader = ExtResource("20_wp07l")
+shader_parameter/key = Color(1, 0, 1, 1)
+shader_parameter/threshold = 0.01
+shader_parameter/gradient = SubResource("GradientTexture1D_weww2")
+shader_parameter/speed = 0.25
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vu8v0"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(0, 768, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_emyum"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(128, 768, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_omnot"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(0, 384, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjgul"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(128, 384, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j12p0"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(256, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7puo"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2xkm"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bljhb"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wp07l"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(0, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_weww2"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(128, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lobtd"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(256, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_re4nj"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(0, 640, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ykt15"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(128, 640, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qax1a"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(256, 640, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n5eow"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(0, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_37lh7"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(128, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3fdb"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(256, 256, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8n31"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(0, 512, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ga4n"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(128, 512, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogrs2"]
+atlas = ExtResource("17_vu8v0")
+region = Rect2(256, 512, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vu8v0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vu8v0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_emyum")
+}],
+"loop": true,
+"name": &"dance",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_omnot")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjgul")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j12p0")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r7puo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2xkm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bljhb")
+}],
+"loop": true,
+"name": &"point_down",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wp07l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_weww2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lobtd")
+}],
+"loop": true,
+"name": &"point_up",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_re4nj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ykt15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qax1a")
+}],
+"loop": true,
+"name": &"sad",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n5eow")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_37lh7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f3fdb")
+}],
+"loop": true,
+"name": &"talk",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8n31")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ga4n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogrs2")
+}],
+"loop": true,
+"name": &"wave",
+"speed": 12.0
+}]
+
+[sub_resource type="Animation" id="Animation_vu8v0"]
+resource_name = "tutorial"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_omnot"]
+_data = {
+&"tutorial": SubResource("Animation_vu8v0")
+}
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_gjgul"]
+random_pitch = 1.2
+streams_count = 4
+stream_0/stream = ExtResource("20_r7puo")
+stream_1/stream = ExtResource("21_d2xkm")
+stream_2/stream = ExtResource("22_bljhb")
+stream_3/stream = ExtResource("23_wp07l")
+
+[node name="Paint" type="Node2D" node_paths=PackedStringArray("_slot_buttons", "_slot_costume_previews", "_slot_art_previews", "_dialogue_bubble", "_dialogue_label", "_dialogue_advance")]
+script = ExtResource("1_aijhf")
+palette = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 0.639216, 0.639216, 0.639216, 1, 0.4, 0.4, 0.4, 1, 1, 0, 0, 1, 1, 0.439216, 0, 1, 1, 0.623529, 0, 1, 1, 0.937255, 0, 1, 0.682353, 1, 0, 1, 0.0627451, 1, 0, 1, 0, 1, 0.623529, 1, 0, 1, 1, 1, 0, 0.623529, 1, 1, 0, 0.0627451, 1, 1, 0.439216, 0, 1, 1, 0.623529, 0, 1, 1, 0.937255, 0, 1, 1, 1, 0, 0.317647, 1, 0.431373, 0.188235, 0, 1, 0.0352941, 0.552941, 0, 1)
+dialogues = Dictionary[StringName, ExtResource("2_j12p0")]({
+&"art_tips": SubResource("Resource_j604m"),
+&"costumes": SubResource("Resource_f3fdb"),
+&"exit": SubResource("Resource_4eoqh"),
+&"mean": SubResource("Resource_wrliw"),
+&"save": SubResource("Resource_s5evg"),
+&"tutorial": SubResource("Resource_d2xkm"),
+&"who": SubResource("Resource_fkh8f")
+})
+_slot_buttons = [NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot1"), NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot2"), NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot3")]
+_slot_costume_previews = [NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot1/Costume1"), NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot2/Costume2"), NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot3/Costume3")]
+_slot_art_previews = [NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot1/Art1"), NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot2/Art2"), NodePath("SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot3/Art3")]
+_dialogue_bubble = NodePath("SidebarLayer/Assistant/DialogueBubble")
+_dialogue_label = NodePath("SidebarLayer/Assistant/DialogueBubble/DialogueLabel")
+_dialogue_advance = NodePath("SidebarLayer/Assistant/DialogueAdvanceLayer/DialogueAdvance")
+music = -2
+
+[node name="Backdrop" type="Polygon2D" parent="."]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="Costume" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(512, 256)
+
+[node name="Canvas" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(512, 256)
+scale = Vector2(4, 4)
+
+[node name="music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_l2bd1")
+autoplay = true
+bus = &"Music"
+
+[node name="SidebarLayer" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="Sprite2D2" type="Sprite2D" parent="SidebarLayer"]
+position = Vector2(128, 256)
+scale = Vector2(0.512, 1.024)
+texture = ExtResource("4_mxem3")
+
+[node name="Bar" type="Sprite2D" parent="SidebarLayer"]
+position = Vector2(252, 256)
+scale = Vector2(0.999999, 64)
+texture = ExtResource("5_iee4o")
+
+[node name="SmallLogo" type="Sprite2D" parent="SidebarLayer"]
+position = Vector2(124, 20)
+scale = Vector2(0.515593, 0.481928)
+texture = ExtResource("6_f2pbl")
+
+[node name="Sprite2D" type="Sprite2D" parent="SidebarLayer"]
+position = Vector2(1.52588e-05, 40)
+scale = Vector2(0.688, 0.688)
+texture = ExtResource("5_6gdqa")
+centered = false
+
+[node name="Sidebar" type="Control" parent="SidebarLayer"]
+custom_minimum_size = Vector2(256, 512)
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SidebarLayer/Sidebar"]
+custom_minimum_size = Vector2(256, 384)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -384.0
+offset_right = 256.0
+grow_vertical = 0
+theme_override_constants/separation = 0
+
+[node name="Padding" type="Control" parent="SidebarLayer/Sidebar/VBoxContainer"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+
+[node name="SizeButtons" type="HBoxContainer" parent="SidebarLayer/Sidebar/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="1px" type="TextureButton" parent="SidebarLayer/Sidebar/VBoxContainer/SizeButtons"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+button_pressed = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_6gdqa")
+texture_normal = ExtResource("4_72p4i")
+texture_pressed = ExtResource("5_l2bd1")
+texture_hover = ExtResource("4_72p4i")
+
+[node name="3px" type="TextureButton" parent="SidebarLayer/Sidebar/VBoxContainer/SizeButtons"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_6gdqa")
+texture_normal = ExtResource("6_p3bhj")
+texture_pressed = ExtResource("7_j2e7f")
+texture_hover = ExtResource("6_p3bhj")
+
+[node name="5px" type="TextureButton" parent="SidebarLayer/Sidebar/VBoxContainer/SizeButtons"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_6gdqa")
+texture_normal = ExtResource("8_j2e7f")
+texture_pressed = ExtResource("9_njkt2")
+texture_hover = ExtResource("8_j2e7f")
+
+[node name="7px" type="TextureButton" parent="SidebarLayer/Sidebar/VBoxContainer/SizeButtons"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_6gdqa")
+texture_normal = ExtResource("8_njkt2")
+texture_pressed = ExtResource("9_mxem3")
+texture_hover = ExtResource("8_njkt2")
+
+[node name="DrawMode" type="TextureButton" parent="SidebarLayer/Sidebar/VBoxContainer/SizeButtons"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("17_bljhb")
+texture_pressed = ExtResource("18_wp07l")
+
+[node name="FillMode" type="TextureButton" parent="SidebarLayer/Sidebar/VBoxContainer/SizeButtons"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("19_ykt15")
+texture_pressed = ExtResource("20_qax1a")
+
+[node name="Padding2" type="Control" parent="SidebarLayer/Sidebar/VBoxContainer"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+
+[node name="PaletteButtons" type="GridContainer" parent="SidebarLayer/Sidebar/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+columns = 5
+
+[node name="Padding3" type="Control" parent="SidebarLayer/Sidebar/VBoxContainer"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+
+[node name="CostumeSelect" type="HBoxContainer" parent="SidebarLayer/Sidebar/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="PrevCostume" type="TextureButton" parent="SidebarLayer/Sidebar/VBoxContainer/CostumeSelect"]
+layout_mode = 2
+texture_normal = ExtResource("10_l2bd1")
+flip_h = true
+
+[node name="Control" type="Control" parent="SidebarLayer/Sidebar/VBoxContainer/CostumeSelect"]
+custom_minimum_size = Vector2(16, 0)
+layout_mode = 2
+
+[node name="NextCostume" type="TextureButton" parent="SidebarLayer/Sidebar/VBoxContainer/CostumeSelect"]
+layout_mode = 2
+texture_normal = ExtResource("10_l2bd1")
+
+[node name="Padding4" type="Control" parent="SidebarLayer/Sidebar/VBoxContainer"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+
+[node name="SlotSelect" type="HBoxContainer" parent="SidebarLayer/Sidebar/VBoxContainer"]
+custom_minimum_size = Vector2(128, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Slot1" type="Button" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 6
+focus_mode = 0
+theme_override_styles/hover = SubResource("StyleBoxFlat_vu8v0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_omnot")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gjgul")
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_vu8v0")
+
+[node name="Costume1" type="TextureRect" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot1"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="Art1" type="TextureRect" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot1"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="Slot2" type="Button" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 6
+focus_mode = 0
+theme_override_styles/hover = SubResource("StyleBoxFlat_vu8v0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_omnot")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gjgul")
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_vu8v0")
+
+[node name="Costume2" type="TextureRect" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="Art2" type="TextureRect" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="Slot3" type="Button" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 6
+focus_mode = 0
+theme_override_styles/hover = SubResource("StyleBoxFlat_vu8v0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_omnot")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gjgul")
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_vu8v0")
+
+[node name="Costume3" type="TextureRect" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="Art3" type="TextureRect" parent="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot3"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="Assistant" type="AnimatedSprite2D" parent="SidebarLayer"]
+material = SubResource("ShaderMaterial_weww2")
+position = Vector2(208, -128)
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_vu8v0")
+animation = &"wave"
+autoplay = "idle"
+
+[node name="AssistantButton" type="TextureButton" parent="SidebarLayer/Assistant"]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -29.0
+offset_top = -47.0
+offset_right = -94.0
+offset_bottom = -74.0
+grow_horizontal = 2
+grow_vertical = 2
+action_mode = 0
+
+[node name="DialogueBubble" type="Polygon2D" parent="SidebarLayer/Assistant"]
+visible = false
+position = Vector2(64, -100)
+scale = Vector2(1.3333, 1.3333)
+polygon = PackedVector2Array(176, 40, 176, 176, 8, 176, 8, 88, 0, 80, 8, 72, 8, 40)
+
+[node name="DialogueLabel" type="Label" parent="SidebarLayer/Assistant/DialogueBubble"]
+offset_left = 11.0
+offset_top = 43.0
+offset_right = 173.0
+offset_bottom = 173.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("18_xfbcb")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+visible_characters_behavior = 1
+
+[node name="Outline" type="Line2D" parent="SidebarLayer/Assistant/DialogueBubble"]
+show_behind_parent = true
+points = PackedVector2Array(8.00021, 40.001, 176.004, 40.001, 176.004, 176.004, 8.00021, 176.004, 8.00021, 88.0022, 0, 80.002, 8.00021, 72.0018)
+closed = true
+width = 6.0
+default_color = Color(0, 0, 0, 1)
+
+[node name="AssistantAnimations" type="AnimationPlayer" parent="SidebarLayer/Assistant"]
+libraries = {
+&"": SubResource("AnimationLibrary_omnot")
+}
+
+[node name="DialogueAdvanceLayer" type="CanvasLayer" parent="SidebarLayer/Assistant"]
+layer = 50
+
+[node name="DialogueAdvance" type="TextureButton" parent="SidebarLayer/Assistant/DialogueAdvanceLayer"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+action_mode = 0
+
+[node name="sfxTalking" type="AudioStreamPlayer" parent="SidebarLayer/Assistant"]
+unique_name_in_owner = true
+stream = SubResource("AudioStreamRandomizer_gjgul")
+
+[node name="sfxByeBye" type="AudioStreamPlayer" parent="SidebarLayer/Assistant"]
+unique_name_in_owner = true
+stream = ExtResource("27_weww2")
+
+[node name="sfxDingDong" type="AudioStreamPlayer" parent="SidebarLayer/Assistant"]
+unique_name_in_owner = true
+stream = ExtResource("28_lobtd")
+volume_db = 5.0
+
+[node name="IntroBubble" type="Polygon2D" parent="SidebarLayer"]
+visible = false
+color = Color(1, 1, 1, 0.803922)
+polygon = PackedVector2Array(168, 40, 168, 72, 176, 80, 168, 88, 168, 128, 8, 128, 8, 40)
+
+[node name="Label" type="Label" parent="SidebarLayer/IntroBubble"]
+offset_left = 8.0
+offset_top = 40.0
+offset_right = 168.0
+offset_bottom = 128.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("18_xfbcb")
+text = "MINIGAME_ArtAssistGreet"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="AssistantAsk" type="Control" parent="SidebarLayer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(1024, 512)
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -256.0
+offset_top = -512.0
+offset_right = 512.0
+grow_vertical = 0
+mouse_force_pass_scroll_events = false
+
+[node name="Polygon2D" type="Polygon2D" parent="SidebarLayer/AssistantAsk"]
+color = Color(0.46, 0.46, 0.46, 0.768627)
+polygon = PackedVector2Array(248, 128, 248, 512, 0, 512, 0, 128)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SidebarLayer/AssistantAsk"]
+custom_minimum_size = Vector2(232, 384)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -384.0
+offset_right = 232.0
+grow_vertical = 0
+theme = ExtResource("19_vu8v0")
+theme_override_constants/separation = 8
+
+[node name="Padding" type="Control" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+
+[node name="Tutorial" type="Button" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MINIGAME_ArtOptionTutorial"
+clip_text = true
+
+[node name="Costumes" type="Button" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MINIGAME_ArtOptionCostumes"
+clip_text = true
+
+[node name="ArtTips" type="Button" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MINIGAME_ArtOptionDraw"
+clip_text = true
+
+[node name="Introductions" type="Button" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MINIGAME_ArtOptionWho"
+clip_text = true
+
+[node name="YouSmell" type="Button" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MINIGAME_ArtOptionMean"
+clip_text = true
+
+[node name="Save" type="Button" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MINIGAME_ArtOptionSave"
+clip_text = true
+
+[node name="Nevermind" type="Button" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MINIGAME_ArtOptionNvm"
+clip_text = true
+
+[node name="Exit" type="Button" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MINIGAME_ArtOptionExit"
+clip_text = true
+
+[node name="Padding2" type="Control" parent="SidebarLayer/AssistantAsk/VBoxContainer"]
+layout_mode = 2
+
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/SizeButtons/1px" to="." method="set" binds= [&"_brush_extents", 0]]
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/SizeButtons/3px" to="." method="set" binds= [&"_brush_extents", 1]]
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/SizeButtons/5px" to="." method="set" binds= [&"_brush_extents", 2]]
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/SizeButtons/7px" to="." method="set" binds= [&"_brush_extents", 3]]
+[connection signal="toggled" from="SidebarLayer/Sidebar/VBoxContainer/SizeButtons/DrawMode" to="." method="_on_draw_mode_toggled"]
+[connection signal="toggled" from="SidebarLayer/Sidebar/VBoxContainer/SizeButtons/FillMode" to="." method="_on_fill_mode_toggled"]
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/CostumeSelect/PrevCostume" to="." method="_on_prev_costume_pressed"]
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/CostumeSelect/NextCostume" to="." method="_on_next_costume_pressed"]
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot1" to="." method="_select_slot" binds= [0]]
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot2" to="." method="_select_slot" binds= [1]]
+[connection signal="pressed" from="SidebarLayer/Sidebar/VBoxContainer/SlotSelect/Slot3" to="." method="_select_slot" binds= [2]]
+[connection signal="pressed" from="SidebarLayer/Assistant/AssistantButton" to="." method="_on_assistant_pressed"]
+[connection signal="finished" from="SidebarLayer/Assistant/sfxTalking" to="." method="_on_sfx_talking_finished"]
+[connection signal="pressed" from="SidebarLayer/AssistantAsk/VBoxContainer/Tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="SidebarLayer/AssistantAsk/VBoxContainer/Costumes" to="." method="_on_costumes_pressed"]
+[connection signal="pressed" from="SidebarLayer/AssistantAsk/VBoxContainer/ArtTips" to="." method="_on_art_tips_pressed"]
+[connection signal="pressed" from="SidebarLayer/AssistantAsk/VBoxContainer/Introductions" to="." method="_on_introductions_pressed"]
+[connection signal="pressed" from="SidebarLayer/AssistantAsk/VBoxContainer/YouSmell" to="." method="_on_you_smell_pressed"]
+[connection signal="pressed" from="SidebarLayer/AssistantAsk/VBoxContainer/Save" to="." method="_on_save_pressed"]
+[connection signal="pressed" from="SidebarLayer/AssistantAsk/VBoxContainer/Nevermind" to="." method="_on_nevermind_pressed"]
+[connection signal="pressed" from="SidebarLayer/AssistantAsk/VBoxContainer/Exit" to="." method="_on_exit_pressed"]

@@ -1,0 +1,128 @@
+[gd_scene load_steps=13 format=3 uid="uid://c05t8wxdo2wst"]
+
+[ext_resource type="Script" uid="uid://cpep1j5uc4dwr" path="res://assetsNEW/scenes/game/menus/menu.gd" id="1_epx4l"]
+[ext_resource type="Texture2D" uid="uid://cbxp3nnmtw62a" path="res://assetsNEW/graphics/menu/metal_sheet.png" id="2_40wbj"]
+[ext_resource type="Texture2D" uid="uid://b4qt7wocralc5" path="res://assetsNEW/graphics/menu/menu_panel.png" id="3_okfh8"]
+[ext_resource type="FontFile" uid="uid://bel3uqkt55264" path="res://assetsNEW/fonts/yoshisst.ttf" id="4_ff7y7"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="4_o7l00"]
+[ext_resource type="PackedScene" uid="uid://ba3f1x135kcyv" path="res://assetsNEW/scenes/menu_objects/buttons/main_menu_button.tscn" id="5_6auu3"]
+[ext_resource type="Texture2D" uid="uid://raji7hm7qy4" path="res://assetsNEW/graphics/menu/minigame_menu/icon_bingball.png" id="7_fs0o6"]
+[ext_resource type="Texture2D" uid="uid://du5vbpxmf0ycu" path="res://assetsNEW/graphics/menu/minigame_menu/icon_catartist.png" id="7_nsd8s"]
+[ext_resource type="Texture2D" uid="uid://bt0painp2uwto" path="res://assetsNEW/graphics/menu/minigame_menu/icon_bartbash.png" id="8_g2lv8"]
+[ext_resource type="Texture2D" uid="uid://dj1uh6xxrfp6" path="res://assetsNEW/graphics/menu/minigame_menu/icon_meowl.png" id="9_g2lv8"]
+
+[sub_resource type="Gradient" id="Gradient_o7l00"]
+offsets = PackedFloat32Array(0, 0.690141)
+colors = PackedColorArray(0, 0.8, 0.36, 1, 0, 0.583333, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_w4sdg"]
+gradient = SubResource("Gradient_o7l00")
+width = 512
+height = 512
+fill_from = Vector2(1, 1)
+
+[node name="MinigameMenu" type="Node2D" node_paths=PackedStringArray("button_group")]
+script = ExtResource("1_epx4l")
+music = 1
+button_group = NodePath("Control/ScrollContainer/VBoxContainer")
+open_unlock_presents = true
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+modulate = Color(1, 1, 1, 0.509804)
+texture = SubResource("GradientTexture2D_w4sdg")
+polygon = PackedVector2Array(256, 0, 256, 512, 768, 512, 768, 0)
+
+[node name="panel_bg" type="Sprite2D" parent="."]
+position = Vector2(512, 60)
+scale = Vector2(0.64, 0.2)
+texture = ExtResource("2_40wbj")
+
+[node name="panel" type="Sprite2D" parent="."]
+position = Vector2(512, 64)
+texture = ExtResource("3_okfh8")
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("4_o7l00")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 2
+
+[node name="Label" type="Label" parent="."]
+offset_left = 256.0
+offset_top = 32.0
+offset_right = 768.0
+offset_bottom = 96.0
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("4_ff7y7")
+theme_override_font_sizes/font_size = 25
+text = "MENU_Minigames"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 320.0
+offset_top = 128.0
+offset_right = 704.0
+offset_bottom = 512.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Control"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+follow_focus = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/ScrollContainer"]
+custom_minimum_size = Vector2(384, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="CatArtist" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("5_6auu3")]
+self_modulate = Color(1, 0.784314, 0.752941, 1)
+layout_mode = 2
+required_unlock = &"minigame_catartist"
+GO_TO = 19
+icon_texture = ExtResource("7_nsd8s")
+main_text = "MINIGAME_Artist"
+sub_text = "MINIGAME_Artist_D"
+
+[node name="BingBall" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("5_6auu3")]
+self_modulate = Color(0.768627, 1, 0.768627, 1)
+layout_mode = 2
+required_unlock = &"minigame_bingball"
+locked_sub_text = "MINIGAME_Bingball_L"
+GO_TO = 21
+icon_texture = ExtResource("7_fs0o6")
+main_text = "MINIGAME_Bingball"
+sub_text = "MINIGAME_Bingball_D"
+
+[node name="BartBash" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("5_6auu3")]
+self_modulate = Color(0.956863, 0.960784, 0.572549, 1)
+layout_mode = 2
+required_unlock = &"minigame_bartbash"
+locked_sub_text = "MINIGAME_Bart_L"
+GO_TO = 22
+icon_texture = ExtResource("8_g2lv8")
+main_text = "MINIGAME_Bart"
+sub_text = "MINIGAME_Bart_D"
+
+[node name="Meowl" parent="Control/ScrollContainer/VBoxContainer" instance=ExtResource("5_6auu3")]
+self_modulate = Color(0.768627, 0.964706, 1, 1)
+layout_mode = 2
+required_unlock = &"minigame_meowl"
+locked_sub_text = "MINIGAME_Meowl_L"
+GO_TO = 23
+icon_texture = ExtResource("9_g2lv8")
+main_text = "MINIGAME_Meowl"
+sub_text = "MINIGAME_Meowl_D"

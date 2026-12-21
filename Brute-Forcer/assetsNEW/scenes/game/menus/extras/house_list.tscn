@@ -1,0 +1,439 @@
+[gd_scene load_steps=7 format=3 uid="uid://dfwu4i1407mye"]
+
+[ext_resource type="Texture2D" uid="uid://dmuce5lyk3af5" path="res://assetsNEW/graphics/menu/extras/phone_table.png" id="1_bxr60"]
+[ext_resource type="Script" uid="uid://cwhb236h8vlgk" path="res://assetsNEW/scenes/game/menus/extras/house_list.gd" id="1_k8hai"]
+[ext_resource type="PackedScene" uid="uid://b2lru767xadec" path="res://assetsNEW/scenes/menu_objects/house_list_item.tscn" id="2_vnlru"]
+[ext_resource type="AudioStream" uid="uid://nniiq8lm5pew" path="res://assetsNEW/music/minigames/musBingballMenu.ogg" id="2_wrd8q"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="3_6615o"]
+[ext_resource type="FontFile" uid="uid://c27pecmqdqiop" path="res://assetsNEW/fonts/Thunderman.ttf" id="4_xvxk2"]
+
+[node name="HouseList" type="Node2D"]
+script = ExtResource("1_k8hai")
+music = -2
+
+[node name="bg" type="Sprite2D" parent="."]
+modulate = Color(0.398567, 0.396, 0.55, 1)
+position = Vector2(512, 256)
+texture = ExtResource("1_bxr60")
+flip_h = true
+flip_v = true
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0.88, 1, 0.898, 1)
+polygon = PackedVector2Array(280, 24, 600, 32, 744, 24, 744, 240, 736, 384, 744, 488, 696, 480, 480, 488, 384, 480, 280, 488, 288, 208)
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("3_6615o")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 13
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+offset_left = 288.0
+offset_top = 32.0
+offset_right = 736.0
+offset_bottom = 480.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+custom_minimum_size = Vector2(448, 0)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Padding6" type="Control" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xvxk2")
+text = "UNLOCK_LIST_Label_Header"
+autowrap_mode = 3
+
+[node name="HSeparator6" type="HSeparator" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xvxk2")
+text = "UNLOCK_LIST_Label_Extras"
+autowrap_mode = 3
+
+[node name="CostumeHouse" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"extra_costumes"
+description_template = "UNLOCK_LIST_H_ClearWorld"
+template_parameter = "0"
+
+[node name="CatArtist" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"extra_catartist"
+prerequisite = &"extra_costumes"
+description_template = "UNLOCK_LIST_H_PeakWorld"
+template_parameter = "0"
+
+[node name="MysteryPhone" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"extra_mystery_phone"
+description_template = "UNLOCK_LIST_H_ClearWorld"
+template_parameter = "1"
+
+[node name="Meowls" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"minigame_meowl"
+obscured = true
+description_template = "UNLOCK_LIST_H_ClearWorld"
+template_parameter = "1"
+
+[node name="UncannyDash" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"minigame_uncannydash"
+prerequisite = &"extra_mystery_phone"
+obscured = true
+description_template = "UNLOCK_LIST_H_ClearWorld"
+template_parameter = "2"
+
+[node name="BartBash" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"minigame_bartbash"
+prerequisite = &"minigame_uncannydash"
+obscured = true
+description_template = "UNLOCK_LIST_H_ClearWorld"
+template_parameter = "3"
+
+[node name="SoundTest" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"extra_sound_test"
+prerequisite = &"minigame_bartbash"
+description_template = "UNLOCK_LIST_H_ClearWorld"
+template_parameter = "4"
+
+[node name="HSeparator5" type="HSeparator" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xvxk2")
+text = "UNLOCK_LIST_Label_Costumes"
+autowrap_mode = 3
+
+[node name="Copycat" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_copycat"
+prerequisite = &"extra_catartist"
+obscured = true
+description_template = "UNLOCK_LIST_H_PeakWorld"
+template_parameter = "0"
+
+[node name="MsCanny" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_ms_canny"
+prerequisite = &"extra_mystery_phone"
+description_template = "UNLOCK_LIST_H_PeakWorld"
+template_parameter = "1"
+
+[node name="Retro" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_retro"
+prerequisite = &"minigame_uncannydash"
+description_template = "UNLOCK_LIST_H_PeakWorld"
+template_parameter = "2"
+
+[node name="Dog" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_dog"
+prerequisite = &"minigame_bartbash"
+description_template = "UNLOCK_LIST_H_PeakWorld"
+template_parameter = "3"
+
+[node name="Veteran" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_veteran"
+prerequisite = &"extra_sound_test"
+description_template = "UNLOCK_LIST_H_PeakWorld"
+template_parameter = "4"
+
+[node name="Cannydigo" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_cannydigo"
+prerequisite = &"mod_hard_mode"
+obscured = true
+description_template = "UNLOCK_LIST_H_PeakWorld"
+template_parameter = "5"
+
+[node name="Rainbow" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_rainbow"
+prerequisite = &"mod_buddy"
+obscured = true
+description_template = "UNLOCK_LIST_H_PeakWorld"
+template_parameter = "P"
+
+[node name="Padding4" type="Control" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="Wires" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_wires"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "100"
+
+[node name="Bingus" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_bingus"
+prerequisite = &"costume_wires"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "150"
+
+[node name="Minnie" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_minnie"
+prerequisite = &"costume_bingus"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "200"
+
+[node name="Robert" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_robert"
+prerequisite = &"costume_minnie"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "250"
+
+[node name="Rudy" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_rudy"
+prerequisite = &"costume_robert"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "300"
+
+[node name="Ploobie" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_ploobie"
+prerequisite = &"costume_rudy"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "325"
+
+[node name="Pig" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_pig"
+prerequisite = &"costume_ploobie"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "375"
+
+[node name="Chen" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_chen"
+prerequisite = &"costume_pig"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "400"
+
+[node name="Swag" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_swag"
+prerequisite = &"costume_chen"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "450"
+
+[node name="Arleling" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_arleling"
+prerequisite = &"costume_swag"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "500"
+
+[node name="True" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_true"
+prerequisite = &"costume_arleling"
+obscured = true
+description_template = "UNLOCK_LIST_H_Prisms"
+template_parameter = "525"
+
+[node name="King" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_king"
+prerequisite = &"costume_true"
+obscured = true
+description_template = "UNLOCK_LIST_H_AllPrisms"
+
+[node name="Padding5" type="Control" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="Catfish" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_catfish"
+prerequisite = &"mode_endless"
+obscured = true
+description_template = "UNLOCK_LIST_H_EndlessDevScore"
+
+[node name="Builder" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_builder"
+prerequisite = &"mode_editor"
+obscured = true
+description_template = "UNLOCK_LIST_H_ExampleWorld"
+
+[node name="Nothing" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"costume_nothing"
+prerequisite = &"costume_nothing"
+obscured = true
+description_template = "UNLOCK_LIST_H_Basement"
+
+[node name="HSeparator3" type="HSeparator" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xvxk2")
+text = "UNLOCK_LIST_Label_Main"
+autowrap_mode = 3
+
+[node name="PeakHunter" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"game_peak_hunter"
+obscured = true
+description_template = "UNLOCK_LIST_H_ClearWorld"
+hint_template = "UNLOCK_LIST_H_ClearWorldHidden"
+template_parameter = "4"
+
+[node name="Endless" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mode_endless"
+obscured = true
+description_template = "UNLOCK_LIST_H_ClearWorld"
+hint_template = "UNLOCK_LIST_H_ClearWorldHidden"
+template_parameter = "4"
+
+[node name="Editor" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mode_editor"
+obscured = true
+description_template = "UNLOCK_LIST_H_ClearWorld"
+hint_template = "UNLOCK_LIST_H_ClearWorldHidden"
+template_parameter = "4"
+
+[node name="Padding" type="Control" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="HSeparator4" type="HSeparator" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="EasyMode" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_easy_mode"
+description_template = "UNLOCK_LIST_H_ClearWorld"
+template_parameter = "0"
+
+[node name="HardMode" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_hard_mode"
+prerequisite = &"costume_robert"
+obscured = true
+description_template = "UNLOCK_LIST_H_ClearWorld"
+template_parameter = "5"
+
+[node name="Buddy" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_buddy"
+prerequisite = &"mod_hard_mode"
+obscured = true
+description_template = "UNLOCK_LIST_H_ClearWorld"
+hint_template = "UNLOCK_LIST_H_ClearWorldHidden"
+template_parameter = "P"
+
+[node name="Parry" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_parry"
+prerequisite = &"minigame_uncannydash"
+description_template = "UNLOCK_LIST_H_PeakLevel"
+template_parameter = "2-16"
+hint_parameter = "2"
+
+[node name="Jumpy" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_jumpy"
+prerequisite = &"minigame_uncannydash"
+description_template = "UNLOCK_LIST_H_PeakLevel"
+hint_template = "UNLOCK_LIST_H_PeakLevelHidden"
+template_parameter = "2-10"
+hint_parameter = "2"
+
+[node name="Burst" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_burst"
+prerequisite = &"minigame_bartbash"
+description_template = "UNLOCK_LIST_H_PeakLevel"
+template_parameter = "3-8"
+
+[node name="Dizzy" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_dizzy"
+prerequisite = &"mod_hard_mode"
+description_template = "UNLOCK_LIST_H_PeakLevel"
+hint_template = "UNLOCK_LIST_H_PeakLevelHidden"
+template_parameter = "4-6"
+hint_parameter = "4"
+
+[node name="Padding2" type="Control" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="Sticky" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_sticky"
+prerequisite = &"mode_endless"
+description_template = "UNLOCK_LIST_H_EndlessLevels"
+template_parameter = "50"
+
+[node name="Missiles" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_missiles"
+prerequisite = &"mod_sticky"
+obscured = true
+description_template = "UNLOCK_LIST_H_EndlessLevels"
+template_parameter = "100"
+
+[node name="Telekinesis" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_telekinesis"
+prerequisite = &"mod_missiles"
+obscured = true
+description_template = "UNLOCK_LIST_H_EndlessLevels"
+template_parameter = "150"
+
+[node name="Padding3" type="Control" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="Godmode" parent="ScrollContainer/VBoxContainer" instance=ExtResource("2_vnlru")]
+layout_mode = 2
+unlock = &"mod_god"
+obscured = true
+description_template = "UNLOCK_LIST_H_Everything"
+
+[node name="Padding7" type="Control" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_wrd8q")
+autoplay = true

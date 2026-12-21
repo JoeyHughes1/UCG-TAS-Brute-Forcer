@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AttractData" load_steps=4 format=3 uid="uid://b6uxxernsmjqd"]
+
+[ext_resource type="Script" uid="uid://d4g15foydi3ji" path="res://assetsNEW/scenes/game/levels/attract_data/attract_inputs.gd" id="1_ye5e1"]
+[ext_resource type="Script" uid="uid://b7vyaqdu815hj" path="res://assetsNEW/scenes/game/levels/attract_data/attract_data.gd" id="2_v7m7f"]
+
+[sub_resource type="Resource" id="Resource_y0jdj"]
+script = ExtResource("1_ye5e1")
+wait_time = 80
+power = 800.0
+direction = Vector2(1, 0.5)
+metadata/_custom_type_script = "uid://d4g15foydi3ji"
+
+[resource]
+script = ExtResource("2_v7m7f")
+world_ID = 0
+level_ID = 4
+inputs = Array[ExtResource("1_ye5e1")]([SubResource("Resource_y0jdj")])
+demo_time = 400
+credit = "mbx8_rt"
+metadata/_custom_type_script = "uid://b7vyaqdu815hj"

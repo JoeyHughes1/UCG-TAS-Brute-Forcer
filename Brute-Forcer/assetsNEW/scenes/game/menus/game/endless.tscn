@@ -1,0 +1,248 @@
+[gd_scene load_steps=27 format=3 uid="uid://606nwowne2qs"]
+
+[ext_resource type="Script" uid="uid://bmowp36urbeut" path="res://assetsNEW/scenes/game/menus/game/endless.gd" id="1_hgph8"]
+[ext_resource type="PackedScene" uid="uid://bbp33u3idhb8s" path="res://assetsNEW/scenes/HUD/endless_hud.tscn" id="2_suwqh"]
+[ext_resource type="AudioStream" uid="uid://dyitabbdpeabg" path="res://assetsNEW/sounds/game/skip.ogg" id="3_2ad1j"]
+[ext_resource type="Texture2D" uid="uid://bb2gwfxhpy1lp" path="res://assetsNEW/graphics/player/redDemon.png" id="3_4nb04"]
+[ext_resource type="Shader" uid="uid://yoj7yijyk2ea" path="res://assetsNEW/graphics/shaders/redjumpscare.gdshader" id="3_k2jhk"]
+[ext_resource type="Texture2D" uid="uid://ch2chau460osx" path="res://assetsNEW/graphics/player/radDemon.png" id="4_fufh6"]
+[ext_resource type="AudioStream" uid="uid://cfrcuef8bvl44" path="res://assetsNEW/sounds/game/endlessPass.ogg" id="4_qapkc"]
+[ext_resource type="AudioStream" uid="uid://x7qmxxp1imn2" path="res://assetsNEW/sounds/game/endlessTime.ogg" id="5_3rfxv"]
+[ext_resource type="Shader" uid="uid://bn0lroqvhhwp" path="res://assetsNEW/graphics/shaders/radjumpscare_thisfuckerwontstopspawningcanhefuckoff.gdshader" id="5_7iprb"]
+[ext_resource type="AudioStream" uid="uid://d0nrmxjjkvmvd" path="res://assetsNEW/sounds/ghost/redDemonJumpscare.ogg" id="6_d60go"]
+[ext_resource type="Shader" uid="uid://d01tjdjn8e58t" path="res://assetsNEW/graphics/shaders/overheat.gdshader" id="7_6hytm"]
+[ext_resource type="AudioStream" uid="uid://c185c30m2f7r0" path="res://assetsNEW/sounds/game/extra_skip.ogg" id="8_6hytm"]
+[ext_resource type="AudioStream" uid="uid://dqasvnkymtb2f" path="res://assetsNEW/sounds/ghost/radDemonJumpscare.ogg" id="9_677k1"]
+[ext_resource type="AudioStream" uid="uid://ch1lm2snexl0f" path="res://assetsNEW/sounds/gimmicks/trick.ogg" id="14_lbktl"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7iprb"]
+shader = ExtResource("3_k2jhk")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k2jhk"]
+shader = ExtResource("5_7iprb")
+
+[sub_resource type="Animation" id="Animation_fufh6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Red:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Radical:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4nb04"]
+resource_name = "jumpscare"
+length = 0.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Red:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_677k1"]
+resource_name = "radscare"
+length = 0.7
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Radical:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fufh6"]
+_data = {
+&"RESET": SubResource("Animation_fufh6"),
+&"jumpscare": SubResource("Animation_4nb04"),
+&"radscare": SubResource("Animation_677k1")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0puhj"]
+shader = ExtResource("7_6hytm")
+shader_parameter/wave_speed = 1.5
+shader_parameter/wave_amplitude = 0.001
+shader_parameter/wave_period = 128.0
+
+[sub_resource type="Animation" id="Animation_lbktl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OverheatEffect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0.62611, 0.56927, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_0puhj"]
+resource_name = "color_cycle"
+length = 2.0
+loop_mode = 1
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OverheatEffect:modulate")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 0.514213, 0.354818, 1), Color(0.999985, 0.353629, 0.286691, 1), Color(1, 0.514213, 0.354818, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_aigca"]
+_data = {
+&"RESET": SubResource("Animation_lbktl"),
+&"color_cycle": SubResource("Animation_0puhj")
+}
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_4nb04"]
+random_pitch = 1.1
+random_volume_offset_db = 0.5
+streams_count = 1
+stream_0/stream = ExtResource("6_d60go")
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_k2jhk"]
+random_pitch = 1.1
+random_volume_offset_db = 0.5
+streams_count = 1
+stream_0/stream = ExtResource("9_677k1")
+
+[node name="Endless" type="Node2D" node_paths=PackedStringArray("demon_jumpscare")]
+script = ExtResource("1_hgph8")
+demon_jumpscare = NodePath("DemonJumpscare/AnimationPlayer")
+modifier_frequencies = Dictionary[int, int]({
+0: 8,
+24: 4,
+48: 2,
+72: 1
+})
+possible_mods = Array[String](["hard_mode", "jumpy", "dizzy", "missiles", "sticky", "E-bort", "E-bees", "E-overheat", "E-pharaoh"])
+skip_score_threshold = 200000
+score_per_extra_skip = 500000
+level_beaten_unlocks = Dictionary[StringName, int]({
+&"mod_missiles": 100,
+&"mod_sticky": 50,
+&"mod_telekinesis": 150
+})
+
+[node name="EndlessHUD" parent="." instance=ExtResource("2_suwqh")]
+
+[node name="DemonJumpscare" type="CanvasLayer" parent="."]
+
+[node name="Red" type="Sprite2D" parent="DemonJumpscare"]
+modulate = Color(1, 1, 1, 0)
+material = SubResource("ShaderMaterial_7iprb")
+position = Vector2(512, 256)
+texture = ExtResource("3_4nb04")
+
+[node name="Radical" type="Sprite2D" parent="DemonJumpscare"]
+modulate = Color(1, 1, 1, 0)
+material = SubResource("ShaderMaterial_k2jhk")
+position = Vector2(512, 256)
+texture = ExtResource("4_fufh6")
+offset = Vector2(0, -64)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="DemonJumpscare"]
+process_mode = 3
+libraries = {
+&"": SubResource("AnimationLibrary_fufh6")
+}
+
+[node name="OverheatLayer" type="CanvasLayer" parent="."]
+layer = 100
+visible = false
+
+[node name="OverheatEffect" type="ColorRect" parent="OverheatLayer"]
+modulate = Color(1, 0.62611, 0.56927, 1)
+material = SubResource("ShaderMaterial_0puhj")
+custom_minimum_size = Vector2(512, 512)
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = -256.0
+offset_bottom = 256.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="OverheatColor" type="AnimationPlayer" parent="OverheatLayer"]
+libraries = {
+&"": SubResource("AnimationLibrary_aigca")
+}
+autoplay = "color_cycle"
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="skip" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("3_2ad1j")
+bus = &"Sound"
+
+[node name="extraSkip" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("8_6hytm")
+volume_db = 4.0
+bus = &"Sound"
+
+[node name="pass" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("4_qapkc")
+bus = &"Sound"
+
+[node name="hurry" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("5_3rfxv")
+bus = &"Sound"
+
+[node name="caught" type="AudioStreamPlayer" parent="Sounds"]
+stream = SubResource("AudioStreamRandomizer_4nb04")
+max_polyphony = 8
+bus = &"Sound"
+
+[node name="caughtRadHanded" type="AudioStreamPlayer" parent="Sounds"]
+stream = SubResource("AudioStreamRandomizer_k2jhk")
+max_polyphony = 8
+bus = &"Sound"
+
+[node name="modActive" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("14_lbktl")
+volume_db = 2.0
+max_polyphony = 4
+bus = &"Sound"

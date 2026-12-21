@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://beinh6vnx5n3y"
+path="res://.godot/imported/easel_mask.png-df4991d3e774384f3c87e06b41f0553c.res"
+
+[deps]
+
+source_file="res://assetsNEW/graphics/costume_house/easel_mask.png"
+dest_files=["res://.godot/imported/easel_mask.png-df4991d3e774384f3c87e06b41f0553c.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

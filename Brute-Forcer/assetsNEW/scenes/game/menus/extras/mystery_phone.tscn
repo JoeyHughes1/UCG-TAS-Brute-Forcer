@@ -1,0 +1,415 @@
+[gd_scene load_steps=41 format=3 uid="uid://2bqwuiot3dyr"]
+
+[ext_resource type="Script" uid="uid://bfs7l8poak5ny" path="res://assetsNEW/scenes/game/menus/extras/mystery_phone.gd" id="1_vr55g"]
+[ext_resource type="FontFile" uid="uid://ctfksye0kw1g6" path="res://assetsNEW/fonts/novem___.ttf" id="2_761qq"]
+[ext_resource type="PackedScene" uid="uid://4gsl7s37ki34" path="res://assetsNEW/scenes/menu_objects/buttons/real_back_button.tscn" id="2_cgp5q"]
+[ext_resource type="Texture2D" uid="uid://bc5gc4bbuid3w" path="res://assetsNEW/graphics/menu/button.png" id="2_gypj6"]
+[ext_resource type="Texture2D" uid="uid://eh7mpib0rel0" path="res://assetsNEW/graphics/menu/extras/0button.png" id="2_onyvg"]
+[ext_resource type="Texture2D" uid="uid://dmuce5lyk3af5" path="res://assetsNEW/graphics/menu/extras/phone_table.png" id="2_wl04a"]
+[ext_resource type="Texture2D" uid="uid://cwrqjcvvbmou6" path="res://assetsNEW/graphics/menu/extras/mystery_phone.png" id="3_1k31u"]
+[ext_resource type="Texture2D" uid="uid://b3lobghaq76is" path="res://assetsNEW/graphics/menu/extras/0buttonpress.png" id="3_1mm65"]
+[ext_resource type="FontFile" uid="uid://bo3wtasr7gjdr" path="res://assetsNEW/fonts/CherryCreamSoda.ttf" id="3_mc8cs"]
+[ext_resource type="PackedScene" uid="uid://bl36wfyj200ad" path="res://assetsNEW/scenes/objects/deco/screen_overlay.tscn" id="3_nrsrv"]
+[ext_resource type="Texture2D" uid="uid://dyfdetah3c5sb" path="res://assetsNEW/graphics/menu/extras/1button.png" id="4_n622r"]
+[ext_resource type="Texture2D" uid="uid://cs2do8gygrev4" path="res://assetsNEW/graphics/menu/extras/1buttonpress.png" id="5_2scfq"]
+[ext_resource type="PackedScene" uid="uid://bcb020g467d0u" path="res://assetsNEW/scenes/menu_objects/secret_key_display.tscn" id="6_1nmgk"]
+[ext_resource type="Texture2D" uid="uid://bb7ptgnxuarmx" path="res://assetsNEW/graphics/menu/extras/2button.png" id="6_rbwbr"]
+[ext_resource type="Texture2D" uid="uid://dfq6kjhf7fblq" path="res://assetsNEW/graphics/menu/extras/2buttonpress.png" id="7_ualkc"]
+[ext_resource type="Texture2D" uid="uid://c2gnjok6n80y3" path="res://assetsNEW/graphics/menu/extras/3button.png" id="8_c2mm7"]
+[ext_resource type="Texture2D" uid="uid://bbhgb41bl3hsj" path="res://assetsNEW/graphics/menu/extras/3buttonpress.png" id="9_uyip1"]
+[ext_resource type="Texture2D" uid="uid://dxqcdaf2npouk" path="res://assetsNEW/graphics/menu/extras/4button.png" id="10_nymhw"]
+[ext_resource type="Texture2D" uid="uid://ftsl4gpl561b" path="res://assetsNEW/graphics/menu/extras/4buttonpress.png" id="11_xox0r"]
+[ext_resource type="Texture2D" uid="uid://gl7sny0mt2ik" path="res://assetsNEW/graphics/menu/extras/5button.png" id="12_jfwxf"]
+[ext_resource type="Texture2D" uid="uid://dmbv0xut76k5j" path="res://assetsNEW/graphics/menu/extras/5buttonpress.png" id="13_8i4ot"]
+[ext_resource type="Texture2D" uid="uid://cd4ilfrg67y8r" path="res://assetsNEW/graphics/menu/extras/6button.png" id="14_4xyp6"]
+[ext_resource type="Texture2D" uid="uid://cibt7flf1vddp" path="res://assetsNEW/graphics/menu/extras/6buttonpress.png" id="15_wmmtu"]
+[ext_resource type="Texture2D" uid="uid://bgdhwl68jykqg" path="res://assetsNEW/graphics/menu/extras/7button.png" id="16_4du7m"]
+[ext_resource type="Texture2D" uid="uid://c4x1d84v107jy" path="res://assetsNEW/graphics/menu/extras/7buttonpress.png" id="17_mqkcq"]
+[ext_resource type="Texture2D" uid="uid://cs7idy8e3iynk" path="res://assetsNEW/graphics/menu/extras/8button.png" id="18_o117n"]
+[ext_resource type="Texture2D" uid="uid://l7ruxqqceyw5" path="res://assetsNEW/graphics/menu/extras/8buttonpress.png" id="19_isahn"]
+[ext_resource type="Texture2D" uid="uid://hs3b2gr7ukgu" path="res://assetsNEW/graphics/menu/extras/9button.png" id="20_nc70b"]
+[ext_resource type="Texture2D" uid="uid://b2r6gy5ba1idw" path="res://assetsNEW/graphics/menu/extras/9buttonpress.png" id="21_qqrxs"]
+[ext_resource type="Texture2D" uid="uid://bmmr5f5bcctx0" path="res://assetsNEW/graphics/menu/extras/deletebutton.png" id="22_8qmck"]
+[ext_resource type="Texture2D" uid="uid://bed7ax6vi13uw" path="res://assetsNEW/graphics/menu/extras/deletebuttonpress.png" id="23_yg8d8"]
+[ext_resource type="Texture2D" uid="uid://ldja6vww0gqh" path="res://assetsNEW/graphics/menu/extras/callbutton.png" id="24_gxdu6"]
+[ext_resource type="Texture2D" uid="uid://baghwjhuvsiy4" path="res://assetsNEW/graphics/menu/extras/callbuttonpress.png" id="25_algfg"]
+[ext_resource type="AudioStream" uid="uid://dqcd5vua4vsii" path="res://assetsNEW/music/musPhone.ogg" id="26_algfg"]
+[ext_resource type="AudioStream" uid="uid://dw0qws05us14v" path="res://assetsNEW/music/musPhoneCall.ogg" id="27_i2o43"]
+[ext_resource type="AudioStream" uid="uid://bt5avjrmbcjao" path="res://assetsNEW/sounds/menu/phone_button.ogg" id="28_ubuyn"]
+[ext_resource type="AudioStream" uid="uid://k4f3in3cd3af" path="res://assetsNEW/sounds/menu/phone_accept.ogg" id="29_qh75m"]
+[ext_resource type="FontFile" uid="uid://dx0v2df80imuv" path="res://assetsNEW/fonts/Arial Rounded MT Bold Regular.ttf" id="33_rr7ps"]
+[ext_resource type="AudioStream" uid="uid://dfpnv03aa736x" path="res://assetsNEW/sounds/menu/phone_static.ogg" id="35_smfkk"]
+[ext_resource type="Texture2D" uid="uid://bbuqeaikfe2fh" path="res://assetsNEW/graphics/menu/extras/dialogue_next.png" id="38_mc8cs"]
+
+[node name="MysteryPhone" type="Node2D" node_paths=PackedStringArray("button_group")]
+script = ExtResource("1_vr55g")
+music = -2
+button_group = NodePath("Control")
+
+[node name="Deco" type="Node2D" parent="."]
+
+[node name="bg" type="Sprite2D" parent="Deco"]
+position = Vector2(512, 256)
+texture = ExtResource("2_wl04a")
+
+[node name="note" type="Polygon2D" parent="Deco"]
+position = Vector2(0, 24)
+color = Color(1, 0.987667, 0.63, 1)
+polygon = PackedVector2Array(272, 144, 416, 128, 432, 272, 288, 288)
+
+[node name="Label" type="Label" parent="Deco/note"]
+offset_left = 280.0
+offset_top = 144.0
+offset_right = 408.0
+offset_bottom = 272.0
+rotation = -0.10472
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_mc8cs")
+theme_override_font_sizes/font_size = 14
+text = "EXTRA_Phone_Help"
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="Deco/note"]
+offset_left = 288.0
+offset_top = 208.0
+offset_right = 425.0
+offset_bottom = 336.0
+rotation = -0.10472
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_mc8cs")
+theme_override_font_sizes/font_size = 14
+text = "1-CALL- PHONE"
+autowrap_mode = 3
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Deco"]
+modulate = Color(0.9, 0.948333, 1, 1)
+offset_left = 480.0
+offset_top = 24.0
+offset_right = 736.0
+offset_bottom = 408.0
+texture = ExtResource("2_gypj6")
+region_rect = Rect2(0, 0, 48, 48)
+patch_margin_left = 32
+patch_margin_top = 32
+patch_margin_right = 32
+patch_margin_bottom = 32
+
+[node name="Sprite2D" type="Sprite2D" parent="Deco"]
+position = Vector2(504, 64)
+texture = ExtResource("3_1k31u")
+
+[node name="Keys" type="Node2D" parent="."]
+
+[node name="SecretKeyDisplay" parent="Keys" instance=ExtResource("6_1nmgk")]
+visible = false
+modulate = Color(0.75, 0.883333, 1, 1)
+position = Vector2(312, 344)
+key_id = &"questkey_0"
+
+[node name="SecretKeyDisplay2" parent="Keys" instance=ExtResource("6_1nmgk")]
+visible = false
+modulate = Color(0.725, 1, 0.7, 1)
+position = Vector2(360, 344)
+key_id = &"questkey_1"
+
+[node name="SecretKeyDisplay3" parent="Keys" instance=ExtResource("6_1nmgk")]
+visible = false
+modulate = Color(0.45, 1, 0.880833, 1)
+position = Vector2(408, 344)
+key_id = &"questkey_2"
+
+[node name="SecretKeyDisplay4" parent="Keys" instance=ExtResource("6_1nmgk")]
+visible = false
+modulate = Color(1, 0.935833, 0.45, 1)
+position = Vector2(312, 384)
+scale = Vector2(1.01361, 1)
+key_id = &"questkey_3"
+
+[node name="SecretKeyDisplay5" parent="Keys" instance=ExtResource("6_1nmgk")]
+visible = false
+modulate = Color(0.6873, 0.700993, 0.79, 1)
+position = Vector2(360, 384)
+key_id = &"questkey_4"
+
+[node name="SecretKeyDisplay6" parent="Keys" instance=ExtResource("6_1nmgk")]
+visible = false
+modulate = Color(0.758333, 0.75, 1, 1)
+position = Vector2(408, 384)
+key_id = &"questkey_5"
+
+[node name="SecretKeyDisplay7" parent="Keys" instance=ExtResource("6_1nmgk")]
+visible = false
+modulate = Color(1, 0.916667, 0, 0.529412)
+position = Vector2(312, 424)
+scale = Vector2(1, 1.00842)
+key_id = &"questkey_P"
+
+[node name="SecretKeyDisplay8" parent="Keys" instance=ExtResource("6_1nmgk")]
+visible = false
+modulate = Color(0.0500001, 1, 0, 0.529412)
+position = Vector2(360, 424)
+key_id = &"questkey_E"
+
+[node name="REALBackButton" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("2_cgp5q")]
+offset_left = 264.0
+offset_top = 8.0
+offset_right = 328.0
+offset_bottom = 40.0
+parent = NodePath("..")
+GO_TO = 13
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0.27451, 0.415686, 0.443137, 1)
+polygon = PackedVector2Array(512, 56, 512, 120, 704, 120, 704, 56)
+
+[node name="Label" type="Label" parent="Polygon2D"]
+offset_left = 520.0
+offset_top = 56.0
+offset_right = 696.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0, 0.176471, 0.231373, 1)
+theme_override_fonts/font = ExtResource("2_761qq")
+theme_override_font_sizes/font_size = 32
+text = "CALLING..."
+vertical_alignment = 1
+
+[node name="Screen Overlay" parent="." instance=ExtResource("3_nrsrv")]
+polygon = PackedVector2Array(512, 56, 704, 56, 704, 120, 512, 120)
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 64.0
+
+[node name="0" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 320.0
+offset_right = 616.0
+offset_bottom = 360.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("2_onyvg")
+texture_pressed = ExtResource("3_1mm65")
+
+[node name="1" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 128.0
+offset_right = 552.0
+offset_bottom = 168.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("4_n622r")
+texture_pressed = ExtResource("5_2scfq")
+
+[node name="2" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 128.0
+offset_right = 616.0
+offset_bottom = 168.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("6_rbwbr")
+texture_pressed = ExtResource("7_ualkc")
+
+[node name="3" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 128.0
+offset_right = 680.0
+offset_bottom = 168.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("8_c2mm7")
+texture_pressed = ExtResource("9_uyip1")
+
+[node name="4" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 192.0
+offset_right = 552.0
+offset_bottom = 232.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("10_nymhw")
+texture_pressed = ExtResource("11_xox0r")
+
+[node name="5" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 192.0
+offset_right = 616.0
+offset_bottom = 232.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("12_jfwxf")
+texture_pressed = ExtResource("13_8i4ot")
+
+[node name="6" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 192.0
+offset_right = 680.0
+offset_bottom = 232.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("14_4xyp6")
+texture_pressed = ExtResource("15_wmmtu")
+
+[node name="7" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 256.0
+offset_right = 552.0
+offset_bottom = 296.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("16_4du7m")
+texture_pressed = ExtResource("17_mqkcq")
+
+[node name="8" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 256.0
+offset_right = 616.0
+offset_bottom = 296.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("18_o117n")
+texture_pressed = ExtResource("19_isahn")
+
+[node name="9" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 256.0
+offset_right = 680.0
+offset_bottom = 296.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("20_nc70b")
+texture_pressed = ExtResource("21_qqrxs")
+
+[node name="delete" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 320.0
+offset_right = 552.0
+offset_bottom = 360.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("22_8qmck")
+texture_pressed = ExtResource("23_yg8d8")
+
+[node name="call" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 320.0
+offset_right = 680.0
+offset_bottom = 360.0
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("24_gxdu6")
+texture_pressed = ExtResource("25_algfg")
+
+[node name="Sounds" type="Node" parent="."]
+
+[node name="1" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 0.8
+bus = &"Sound"
+
+[node name="2" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 0.9
+bus = &"Sound"
+
+[node name="3" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+bus = &"Sound"
+
+[node name="4" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 1.1
+bus = &"Sound"
+
+[node name="5" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 1.2
+bus = &"Sound"
+
+[node name="6" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 1.32
+bus = &"Sound"
+
+[node name="7" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 1.47
+bus = &"Sound"
+
+[node name="8" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 1.6
+bus = &"Sound"
+
+[node name="9" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 1.8
+bus = &"Sound"
+
+[node name="delete" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 2.0
+bus = &"Sound"
+
+[node name="0" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("28_ubuyn")
+pitch_scale = 2.22
+bus = &"Sound"
+
+[node name="call" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("29_qh75m")
+bus = &"Sound"
+
+[node name="Static" type="AudioStreamPlayer" parent="Sounds"]
+stream = ExtResource("35_smfkk")
+volume_db = -80.0
+autoplay = true
+bus = &"Sound"
+parameters/looping = true
+
+[node name="Music" type="Node" parent="."]
+
+[node name="BG" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("26_algfg")
+autoplay = true
+bus = &"Music"
+
+[node name="Call" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("27_i2o43")
+volume_db = -80.0
+autoplay = true
+bus = &"Music"
+
+[node name="PhoneOutput" type="AudioStreamPlayer" parent="Music"]
+bus = &"Sound"
+
+[node name="Dialogue" type="Polygon2D" parent="."]
+visible = false
+color = Color(1, 1, 1, 0.803922)
+polygon = PackedVector2Array(760, 416, 760, 320, 752, 304, 744, 296, 728, 288, 424, 288, 440, 152, 400, 288, 296, 288, 280, 296, 272, 304, 264, 320, 264, 416, 272, 432, 280, 440, 296, 448, 728, 448, 744, 440, 752, 432)
+
+[node name="Label" type="RichTextLabel" parent="Dialogue"]
+offset_left = 272.0
+offset_top = 288.0
+offset_right = 752.0
+offset_bottom = 448.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("33_rr7ps")
+bbcode_enabled = true
+text = "Text goes here"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NextDialogue" type="TextureButton" parent="."]
+visible = false
+offset_left = 712.0
+offset_top = 456.0
+offset_right = 776.0
+offset_bottom = 520.0
+scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("38_mc8cs")
+
+[connection signal="pressed" from="NextDialogue" to="." method="_on_next_dialogue_pressed"]
