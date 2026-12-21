@@ -94,7 +94,7 @@ When float honing starts, the delay is locked in and doesn't vary anymore. You c
 
 Uses float honing, described above, around the given shot, continually increasing the radius around the given shot until it eventually finds a better one. Can take in a starting radius and a step to use. This does not need SearchParameters. And it does not vary delay.
 
-This is **VERY USEFUL**!! Often you don't want to set the float_honing radius in search_for_best very high, cause you'll be running it on a lot of different maxima. But if you want to focus in on one and check a bigger radius around it, this is the way to do it. When you're focusing on just one, you can search around it pretty fast. I've had a lot of really good results with this.
+This is **VERY USEFUL**!! Often you don't want to set the float_honing radius in search_for_best very high, cause you'll be running it on a lot of different maxima. But if you want to focus in on one and check a bigger radius around it, this is the way to do it. When you're focusing on just one, you can search around it pretty fast. I've had a lot of really good results with this. Whenever you get a result you like, it's often a good idea to just run this on it for a few minutes and see if it finds anything better.
 
 On chaotic levels, this is better than search_for_best. You can use search_for_best to find some shots that do what you need them to do and are around the right place, but then use this to actually look around it and find better shots.
 
